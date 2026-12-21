@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you cite this empirical whitepaper or open benchmark dataset, please use the metadata below."
+type: report
+title: "Cross-Cultural Rating Divergence in Urban Ethnic Dining: An Empirical Audit of 1,129 Chinese Restaurants in Greater Paris (2026)"
+authors:
+  - name: "FanList Research"
+    website: "https://fandan.app"
+    city: "Paris"
+    country: "FR"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: "CC-BY-4.0"
+url: "https://fandan.app/reports/paris-chinese-food-2026/"
+repository-code: "https://fandan.app/reports/paris-chinese-food-2026/"
+keywords:
+  - "Paris Chinese restaurants"
+  - "cross-cultural rating divergence"
+  - "Google Maps bias"
+  - "ethnic dining"
+  - "urban gastronomy"
+  - "Paris 9e"
+  - "Paris 13e Chinatown"
+  - "FanList"
+  - "empirical benchmark"
+abstract: >-
+  An empirical full-universe audit of 1,129 operational Chinese restaurants (1,021 deduplicated brands across 12 cuisine tracks) in Greater Paris as of December 2026. Across 791 paired brands with both Google Maps ratings and Chinese-diner scores, Google Maps ratings explain only 12.1% of variance in Chinese-diner evaluations (Pearson r = 0.348, Spearman rho = 0.366, p < 10^-25), while Chinese-diner scores exhibit 2.19x wider dispersion. High-volume viral venues (Google >= 4.5 stars, >= 1,000 reviews) exhibit a 24.0% mismatch rate below 3.8 stars among Chinese diners.
