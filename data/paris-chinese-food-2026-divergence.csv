@@ -1,0 +1,28 @@
+category,brand,district,track,google_rating,google_reviews,chinese_diner_rating,chinese_diner_reviews,google_minus_chinese_gap,fanlist_score,fanlist_tier,westernized_flag,brand_url
+tourist_trap_gap,21克小笼包 · 21G Dumpling,11区,包子·饺子·生煎小吃,4.5,2810,1.4,5,3.1,6.6,拉完了,false,https://fandan.app/r/21g-dumpling/
+tourist_trap_gap,Petit Bao,11区,包子·饺子·生煎小吃,4.78,23529,2.95,21,1.83,6.9,拉完了,true,https://fandan.app/r/petit-bao/
+tourist_trap_gap,割肉丝包 · Gros Bao,10区,包子·饺子·生煎小吃,4.8,11124,3,5,1.8,6.8,拉完了,true,https://fandan.app/r/gros-bao/
+tourist_trap_gap,Gong Cha 贡茶,13区,奶茶·甜品·烘焙,4.64,2669,2.89,9,1.75,8.8,人上人,false,https://fandan.app/r/gong-cha/
+tourist_trap_gap,Mr Chow,14区,面馆·粉面,4.7,2005,3,3,1.7,8.1,NPC,false,https://fandan.app/r/mr-chow/
+tourist_trap_gap,Xiang Piao Piao,17区,西北·新疆菜,4.6,655,3,5,1.6,7.7,拉完了,false,https://fandan.app/r/xiang-piao-piao/
+tourist_trap_gap,Voyage Gourmand,3区,综合家常中餐,4.7,685,3.2,5,1.5,8,人上人,false,https://fandan.app/r/voyage-gourmand/
+tourist_trap_gap,Les Petites Cocottes de Mian Fan,9区,综合家常中餐,4.8,2975,3.4,5,1.4,8.3,人上人,false,https://fandan.app/r/les-petites-cocottes-de-mian-fan/
+tourist_trap_gap,Yibol,6区,面馆·粉面,4.8,1155,3.4,5,1.4,8.2,NPC,false,https://fandan.app/r/yibol/
+tourist_trap_gap,TranTranZai,1区,面馆·粉面,4.61,22080,3.23,13,1.38,8,拉完了,true,https://fandan.app/r/trantranzai/
+tourist_trap_gap,Tiger Sugar 老虎堂,2区,奶茶·甜品·烘焙,4.7,4266,3.4,5,1.3,8.2,NPC,false,https://fandan.app/r/tiger-sugar/
+tourist_trap_gap,Le Palais du Bonheur,16区,综合家常中餐,4.7,2691,3.4,5,1.3,8.2,人上人,false,https://fandan.app/r/le-palais-du-bonheur/
+tourist_trap_gap,Xing Fu Tang 幸福堂,3区,奶茶·甜品·烘焙,4.64,17344,3.41,34,1.23,8.3,NPC,false,https://fandan.app/r/xing-fu-tang/
+tourist_trap_gap,Bao nan,9区,包子·饺子·生煎小吃,4.8,10312,3.6,5,1.2,7.9,NPC,false,https://fandan.app/r/bao-nan/
+tourist_trap_gap,Bolo Bolo - Restaurant HongKongais Paris,2区,粤菜·点心·烧腊,4.6,2221,3.4,5,1.2,8,人上人,false,https://fandan.app/r/bolo-bolo-restaurant-hongkongais-paris/
+chinese_diner_hidden_gem,蜀园川菜 · Au Piment du Centre,4区,川菜·湘菜,4,1421,5,5,-1,8.3,NPC,false,https://fandan.app/r/au-piment-du-centre/
+chinese_diner_hidden_gem,古味成都MaisonDeChengdu · Maison de Chengdu,3区,川菜·湘菜,4.2,583,5,5,-0.8,8.1,NPC,false,https://fandan.app/r/maison-de-chengdu/
+chinese_diner_hidden_gem,Ravioli Folie,8区,包子·饺子·生煎小吃,4.2,428,5,5,-0.8,8.1,NPC,false,https://fandan.app/r/ravioli-folie/
+chinese_diner_hidden_gem,串意无限,10区,火锅·串串,4.2,282,5,5,-0.8,8.1,NPC,false,https://fandan.app/r/venue-2/
+chinese_diner_hidden_gem,Royal Clichy,92 Clichy,综合家常中餐,4.2,168,5,5,-0.8,8.1,人上人,false,https://fandan.app/r/royal-clichy/
+chinese_diner_hidden_gem,Village Tao Tao,13区,粤菜·点心·烧腊,4.24,1855,5,5,-0.76,8.8,人上人,false,https://fandan.app/r/village-tao-tao/
+chinese_diner_hidden_gem,强记茶餐厅 · Qiang Ji Cha Canting,13区,粤菜·点心·烧腊,4.3,182,5,5,-0.7,8.4,人上人,false,https://fandan.app/r/qiang-ji-cha-canting/
+chinese_diner_hidden_gem,星巴Q,9区,综合家常中餐,4.3,1436,5,5,-0.7,8.3,人上人,false,https://fandan.app/r/q-75009-wjqea/
+chinese_diner_hidden_gem,道餐廳 · Dao,13区,川菜·湘菜,4.3,964,5,5,-0.7,8.3,人上人,false,https://fandan.app/r/dao/
+chinese_diner_hidden_gem,成都厨房醉鱼Nouille2,9区,面馆·粉面,4.3,874,5,5,-0.7,8.3,NPC,false,https://fandan.app/r/nouille2-75009-ljh4m/
+chinese_diner_hidden_gem,Chez Mamie,3区,烤鱼·烧烤·香锅,4.3,776,5,5,-0.7,8.3,NPC,false,https://fandan.app/r/chez-mamie/
+chinese_diner_hidden_gem,天壇酒家 · Temple Céleste,3区,综合家常中餐,4.3,494,5,5,-0.7,8.3,人上人,false,https://fandan.app/r/temple-celeste/

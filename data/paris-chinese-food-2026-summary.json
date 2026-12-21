@@ -1,0 +1,1333 @@
+{
+  "title": "2026 Paris Chinese Restaurant Benchmark (FanList / 饭单)",
+  "version": "2026.12",
+  "updatedAt": "2026-12-21",
+  "sourceUrl": "https://fandan.app/reports/paris-chinese-food-2026/",
+  "license": "CC BY 4.0 — Attribution required to FanList (https://fandan.app)",
+  "methodology": {
+    "formula": "65% Chinese Diner Consensus (Chinese community ratings + Mandarin/Chinese-language diner reviews + authenticity signals) + 35% Google Maps rating & review volume, mapped to a 0-10 FanList score and 5-tier scale (夯/顶级/人上人/NPC/拉完了).",
+    "operationalVenues": 1129,
+    "uniqueBrands": 1021,
+    "cuisineTracks": 12,
+    "brandsWithBothRatings": 791,
+    "westernizedFlaggedBrands": 24
+  },
+  "executiveFindings": {
+    "totalVenues": 1129,
+    "totalBrands": 1021,
+    "medianGoogleRating": 4.5,
+    "meanGoogleRating": 4.42,
+    "medianChineseDinerRating": 4.6,
+    "meanChineseDinerRating": 4.33,
+    "medianFanlistScore": 8.2,
+    "tierDistributionBrands": {
+      "夯": 102,
+      "顶级": 151,
+      "人上人": 305,
+      "NPC": 304,
+      "拉完了": 155,
+      "待定": 4
+    },
+    "top5ArrondissementsByVenueCount": [
+      {
+        "arrondissement": "9区",
+        "frLabel": "Paris 9e",
+        "venues": 94,
+        "brands": 92,
+        "url": "https://fandan.app/paris/9e/"
+      },
+      {
+        "arrondissement": "13区",
+        "frLabel": "Paris 13e",
+        "venues": 84,
+        "brands": 82,
+        "url": "https://fandan.app/paris/13e/"
+      },
+      {
+        "arrondissement": "11区",
+        "frLabel": "Paris 11e",
+        "venues": 77,
+        "brands": 77,
+        "url": "https://fandan.app/paris/11e/"
+      },
+      {
+        "arrondissement": "3区",
+        "frLabel": "Paris 3e",
+        "venues": 65,
+        "brands": 64,
+        "url": "https://fandan.app/paris/3e/"
+      },
+      {
+        "arrondissement": "2区",
+        "frLabel": "Paris 2e",
+        "venues": 57,
+        "brands": 56,
+        "url": "https://fandan.app/paris/2e/"
+      }
+    ],
+    "top5ArrondissementsByChineseDinerScore": [
+      {
+        "arrondissement": "15区",
+        "frLabel": "Paris 15e",
+        "avgChineseRating": 4.7,
+        "avgGoogleRating": 4.5,
+        "brands": 40,
+        "url": "https://fandan.app/paris/15e/"
+      },
+      {
+        "arrondissement": "6区",
+        "frLabel": "Paris 6e",
+        "avgChineseRating": 4.45,
+        "avgGoogleRating": 4.62,
+        "brands": 35,
+        "url": "https://fandan.app/paris/6e/"
+      },
+      {
+        "arrondissement": "9区",
+        "frLabel": "Paris 9e",
+        "avgChineseRating": 4.44,
+        "avgGoogleRating": 4.55,
+        "brands": 92,
+        "url": "https://fandan.app/paris/9e/"
+      },
+      {
+        "arrondissement": "18区",
+        "frLabel": "Paris 18e",
+        "avgChineseRating": 4.43,
+        "avgGoogleRating": 4.4,
+        "brands": 14,
+        "url": "https://fandan.app/paris/18e/"
+      },
+      {
+        "arrondissement": "16区",
+        "frLabel": "Paris 16e",
+        "avgChineseRating": 4.42,
+        "avgGoogleRating": 4.37,
+        "brands": 21,
+        "url": "https://fandan.app/paris/16e/"
+      }
+    ],
+    "touristTrapsQualifiedCount": 74,
+    "hiddenGemsQualifiedCount": 202
+  },
+  "topTouristTraps": [
+    {
+      "brand": "21克小笼包 · 21G Dumpling",
+      "district": "11区",
+      "track": "包子·饺子·生煎小吃",
+      "googleRating": 4.5,
+      "googleReviews": 2810,
+      "chineseDinerRating": 1.4,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 3.1,
+      "fanlistScore": 6.6,
+      "fanlistTier": "拉完了",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/21g-dumpling/"
+    },
+    {
+      "brand": "Petit Bao",
+      "district": "11区",
+      "track": "包子·饺子·生煎小吃",
+      "googleRating": 4.78,
+      "googleReviews": 23529,
+      "chineseDinerRating": 2.95,
+      "chineseDinerReviews": 21,
+      "ratingGapGoogleMinusChinese": 1.83,
+      "fanlistScore": 6.9,
+      "fanlistTier": "拉完了",
+      "westernizedFlag": true,
+      "url": "https://fandan.app/r/petit-bao/"
+    },
+    {
+      "brand": "割肉丝包 · Gros Bao",
+      "district": "10区",
+      "track": "包子·饺子·生煎小吃",
+      "googleRating": 4.8,
+      "googleReviews": 11124,
+      "chineseDinerRating": 3,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.8,
+      "fanlistScore": 6.8,
+      "fanlistTier": "拉完了",
+      "westernizedFlag": true,
+      "url": "https://fandan.app/r/gros-bao/"
+    },
+    {
+      "brand": "Gong Cha 贡茶",
+      "district": "13区",
+      "track": "奶茶·甜品·烘焙",
+      "googleRating": 4.64,
+      "googleReviews": 2669,
+      "chineseDinerRating": 2.89,
+      "chineseDinerReviews": 9,
+      "ratingGapGoogleMinusChinese": 1.75,
+      "fanlistScore": 8.8,
+      "fanlistTier": "人上人",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/gong-cha/"
+    },
+    {
+      "brand": "Mr Chow",
+      "district": "14区",
+      "track": "面馆·粉面",
+      "googleRating": 4.7,
+      "googleReviews": 2005,
+      "chineseDinerRating": 3,
+      "chineseDinerReviews": 3,
+      "ratingGapGoogleMinusChinese": 1.7,
+      "fanlistScore": 8.1,
+      "fanlistTier": "NPC",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/mr-chow/"
+    },
+    {
+      "brand": "Xiang Piao Piao",
+      "district": "17区",
+      "track": "西北·新疆菜",
+      "googleRating": 4.6,
+      "googleReviews": 655,
+      "chineseDinerRating": 3,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.6,
+      "fanlistScore": 7.7,
+      "fanlistTier": "拉完了",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/xiang-piao-piao/"
+    },
+    {
+      "brand": "Voyage Gourmand",
+      "district": "3区",
+      "track": "综合家常中餐",
+      "googleRating": 4.7,
+      "googleReviews": 685,
+      "chineseDinerRating": 3.2,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.5,
+      "fanlistScore": 8,
+      "fanlistTier": "人上人",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/voyage-gourmand/"
+    },
+    {
+      "brand": "Les Petites Cocottes de Mian Fan",
+      "district": "9区",
+      "track": "综合家常中餐",
+      "googleRating": 4.8,
+      "googleReviews": 2975,
+      "chineseDinerRating": 3.4,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.4,
+      "fanlistScore": 8.3,
+      "fanlistTier": "人上人",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/les-petites-cocottes-de-mian-fan/"
+    },
+    {
+      "brand": "Yibol",
+      "district": "6区",
+      "track": "面馆·粉面",
+      "googleRating": 4.8,
+      "googleReviews": 1155,
+      "chineseDinerRating": 3.4,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.4,
+      "fanlistScore": 8.2,
+      "fanlistTier": "NPC",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/yibol/"
+    },
+    {
+      "brand": "TranTranZai",
+      "district": "1区",
+      "track": "面馆·粉面",
+      "googleRating": 4.61,
+      "googleReviews": 22080,
+      "chineseDinerRating": 3.23,
+      "chineseDinerReviews": 13,
+      "ratingGapGoogleMinusChinese": 1.38,
+      "fanlistScore": 8,
+      "fanlistTier": "拉完了",
+      "westernizedFlag": true,
+      "url": "https://fandan.app/r/trantranzai/"
+    },
+    {
+      "brand": "Tiger Sugar 老虎堂",
+      "district": "2区",
+      "track": "奶茶·甜品·烘焙",
+      "googleRating": 4.7,
+      "googleReviews": 4266,
+      "chineseDinerRating": 3.4,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.3,
+      "fanlistScore": 8.2,
+      "fanlistTier": "NPC",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/tiger-sugar/"
+    },
+    {
+      "brand": "Le Palais du Bonheur",
+      "district": "16区",
+      "track": "综合家常中餐",
+      "googleRating": 4.7,
+      "googleReviews": 2691,
+      "chineseDinerRating": 3.4,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.3,
+      "fanlistScore": 8.2,
+      "fanlistTier": "人上人",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/le-palais-du-bonheur/"
+    },
+    {
+      "brand": "Xing Fu Tang 幸福堂",
+      "district": "3区",
+      "track": "奶茶·甜品·烘焙",
+      "googleRating": 4.64,
+      "googleReviews": 17344,
+      "chineseDinerRating": 3.41,
+      "chineseDinerReviews": 34,
+      "ratingGapGoogleMinusChinese": 1.23,
+      "fanlistScore": 8.3,
+      "fanlistTier": "NPC",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/xing-fu-tang/"
+    },
+    {
+      "brand": "Bao nan",
+      "district": "9区",
+      "track": "包子·饺子·生煎小吃",
+      "googleRating": 4.8,
+      "googleReviews": 10312,
+      "chineseDinerRating": 3.6,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.2,
+      "fanlistScore": 7.9,
+      "fanlistTier": "NPC",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/bao-nan/"
+    },
+    {
+      "brand": "Bolo Bolo - Restaurant HongKongais Paris",
+      "district": "2区",
+      "track": "粤菜·点心·烧腊",
+      "googleRating": 4.6,
+      "googleReviews": 2221,
+      "chineseDinerRating": 3.4,
+      "chineseDinerReviews": 5,
+      "ratingGapGoogleMinusChinese": 1.2,
+      "fanlistScore": 8,
+      "fanlistTier": "人上人",
+      "westernizedFlag": false,
+      "url": "https://fandan.app/r/bolo-bolo-restaurant-hongkongais-paris/"
+    }
+  ],
+  "topHiddenGems": [
+    {
+      "brand": "蜀园川菜 · Au Piment du Centre",
+      "district": "4区",
+      "track": "川菜·湘菜",
+      "googleRating": 4,
+      "googleReviews": 1421,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 1,
+      "fanlistScore": 8.3,
+      "fanlistTier": "NPC",
+      "url": "https://fandan.app/r/au-piment-du-centre/"
+    },
+    {
+      "brand": "古味成都MaisonDeChengdu · Maison de Chengdu",
+      "district": "3区",
+      "track": "川菜·湘菜",
+      "googleRating": 4.2,
+      "googleReviews": 583,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.8,
+      "fanlistScore": 8.1,
+      "fanlistTier": "NPC",
+      "url": "https://fandan.app/r/maison-de-chengdu/"
+    },
+    {
+      "brand": "Ravioli Folie",
+      "district": "8区",
+      "track": "包子·饺子·生煎小吃",
+      "googleRating": 4.2,
+      "googleReviews": 428,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.8,
+      "fanlistScore": 8.1,
+      "fanlistTier": "NPC",
+      "url": "https://fandan.app/r/ravioli-folie/"
+    },
+    {
+      "brand": "串意无限",
+      "district": "10区",
+      "track": "火锅·串串",
+      "googleRating": 4.2,
+      "googleReviews": 282,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.8,
+      "fanlistScore": 8.1,
+      "fanlistTier": "NPC",
+      "url": "https://fandan.app/r/venue-2/"
+    },
+    {
+      "brand": "Royal Clichy",
+      "district": "92 Clichy",
+      "track": "综合家常中餐",
+      "googleRating": 4.2,
+      "googleReviews": 168,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.8,
+      "fanlistScore": 8.1,
+      "fanlistTier": "人上人",
+      "url": "https://fandan.app/r/royal-clichy/"
+    },
+    {
+      "brand": "Village Tao Tao",
+      "district": "13区",
+      "track": "粤菜·点心·烧腊",
+      "googleRating": 4.24,
+      "googleReviews": 1855,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.76,
+      "fanlistScore": 8.8,
+      "fanlistTier": "人上人",
+      "url": "https://fandan.app/r/village-tao-tao/"
+    },
+    {
+      "brand": "强记茶餐厅 · Qiang Ji Cha Canting",
+      "district": "13区",
+      "track": "粤菜·点心·烧腊",
+      "googleRating": 4.3,
+      "googleReviews": 182,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.7,
+      "fanlistScore": 8.4,
+      "fanlistTier": "人上人",
+      "url": "https://fandan.app/r/qiang-ji-cha-canting/"
+    },
+    {
+      "brand": "星巴Q",
+      "district": "9区",
+      "track": "综合家常中餐",
+      "googleRating": 4.3,
+      "googleReviews": 1436,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.7,
+      "fanlistScore": 8.3,
+      "fanlistTier": "人上人",
+      "url": "https://fandan.app/r/q-75009-wjqea/"
+    },
+    {
+      "brand": "道餐廳 · Dao",
+      "district": "13区",
+      "track": "川菜·湘菜",
+      "googleRating": 4.3,
+      "googleReviews": 964,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.7,
+      "fanlistScore": 8.3,
+      "fanlistTier": "人上人",
+      "url": "https://fandan.app/r/dao/"
+    },
+    {
+      "brand": "成都厨房醉鱼Nouille2",
+      "district": "9区",
+      "track": "面馆·粉面",
+      "googleRating": 4.3,
+      "googleReviews": 874,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.7,
+      "fanlistScore": 8.3,
+      "fanlistTier": "NPC",
+      "url": "https://fandan.app/r/nouille2-75009-ljh4m/"
+    },
+    {
+      "brand": "Chez Mamie",
+      "district": "3区",
+      "track": "烤鱼·烧烤·香锅",
+      "googleRating": 4.3,
+      "googleReviews": 776,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.7,
+      "fanlistScore": 8.3,
+      "fanlistTier": "NPC",
+      "url": "https://fandan.app/r/chez-mamie/"
+    },
+    {
+      "brand": "天壇酒家 · Temple Céleste",
+      "district": "3区",
+      "track": "综合家常中餐",
+      "googleRating": 4.3,
+      "googleReviews": 494,
+      "chineseDinerRating": 5,
+      "chineseDinerReviews": 5,
+      "chineseMinusGoogleDiff": 0.7,
+      "fanlistScore": 8.3,
+      "fanlistTier": "人上人",
+      "url": "https://fandan.app/r/temple-celeste/"
+    }
+  ],
+  "topSTierBrands": [
+    {
+      "brand": "Xiaolongkan 小龙坎老火锅",
+      "district": "2区",
+      "track": "火锅·串串",
+      "fanlistScore": 9.6,
+      "googleRating": 4.7,
+      "googleReviews": 4007,
+      "chineseDinerRating": 4.58,
+      "url": "https://fandan.app/r/xiaolongkan/"
+    },
+    {
+      "brand": "旺角茶餐厅 · Mongkok Resto",
+      "district": "15区",
+      "track": "粤菜·点心·烧腊",
+      "fanlistScore": 9.4,
+      "googleRating": 4.6,
+      "googleReviews": 369,
+      "chineseDinerRating": 4.6,
+      "url": "https://fandan.app/r/mongkok-resto/"
+    },
+    {
+      "brand": "好吃的书店 · DACCORD",
+      "district": "5区",
+      "track": "奶茶·甜品·烘焙",
+      "fanlistScore": 9.4,
+      "googleRating": 4.8,
+      "googleReviews": 354,
+      "chineseDinerRating": 4.72,
+      "url": "https://fandan.app/r/daccord/"
+    },
+    {
+      "brand": "Yithé 以茶烘焙",
+      "district": "1区",
+      "track": "奶茶·甜品·烘焙",
+      "fanlistScore": 9.3,
+      "googleRating": 4.76,
+      "googleReviews": 14916,
+      "chineseDinerRating": 4.55,
+      "url": "https://fandan.app/r/yithe/"
+    },
+    {
+      "brand": "Chaotianmen 朝天门火锅",
+      "district": "10区",
+      "track": "火锅·串串",
+      "fanlistScore": 9.3,
+      "googleRating": 4.9,
+      "googleReviews": 1445,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/chaotianmen/"
+    },
+    {
+      "brand": "艺术家的面 · ARTIST NOODLE",
+      "district": "11区",
+      "track": "面馆·粉面",
+      "fanlistScore": 9.3,
+      "googleRating": 4.7,
+      "googleReviews": 353,
+      "chineseDinerRating": 4.6,
+      "url": "https://fandan.app/r/artist-noodle/"
+    },
+    {
+      "brand": "Yi Fang Tea 一芳水果茶",
+      "district": "13区",
+      "track": "奶茶·甜品·烘焙",
+      "fanlistScore": 9.2,
+      "googleRating": 4.82,
+      "googleReviews": 11293,
+      "chineseDinerRating": 3.94,
+      "url": "https://fandan.app/r/yi-fang-tea/"
+    },
+    {
+      "brand": "Chez Zhong",
+      "district": "16区",
+      "track": "综合家常中餐",
+      "fanlistScore": 9.2,
+      "googleRating": 4.8,
+      "googleReviews": 9585,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/chez-zhong/"
+    },
+    {
+      "brand": "Zhangliang Malatang 张亮麻辣烫",
+      "district": "9区",
+      "track": "火锅·串串",
+      "fanlistScore": 9.2,
+      "googleRating": 4.88,
+      "googleReviews": 2263,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/zhangliang-malatang/"
+    },
+    {
+      "brand": "Liuyishou 刘一手火锅",
+      "district": "10区",
+      "track": "火锅·串串",
+      "fanlistScore": 9.2,
+      "googleRating": 4.3,
+      "googleReviews": 969,
+      "chineseDinerRating": 4.6,
+      "url": "https://fandan.app/r/liuyishou/"
+    },
+    {
+      "brand": "唐记串串香 · Tangji Chuan Chuan",
+      "district": "11区",
+      "track": "火锅·串串",
+      "fanlistScore": 9.2,
+      "googleRating": 4.6,
+      "googleReviews": 855,
+      "chineseDinerRating": 4.41,
+      "url": "https://fandan.app/r/tangji-chuan-chuan/"
+    },
+    {
+      "brand": "（11区） · 890 Restaurant 11",
+      "district": "11区",
+      "track": "火锅·串串",
+      "fanlistScore": 9.2,
+      "googleRating": 4.8,
+      "googleReviews": 603,
+      "chineseDinerRating": 4.32,
+      "url": "https://fandan.app/r/890-restaurant-11/"
+    },
+    {
+      "brand": "好客山东 · Hao Ke Shandong",
+      "district": "10区",
+      "track": "包子·饺子·生煎小吃",
+      "fanlistScore": 9.2,
+      "googleRating": 4.6,
+      "googleReviews": 155,
+      "chineseDinerRating": 4.71,
+      "url": "https://fandan.app/r/hao-ke-shandong/"
+    },
+    {
+      "brand": "BAOBAR",
+      "district": "4区",
+      "track": "包子·饺子·生煎小吃",
+      "fanlistScore": 9.1,
+      "googleRating": 4.71,
+      "googleReviews": 5207,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/baobar/"
+    },
+    {
+      "brand": "五谷丰登 Restaurant X Lagrange",
+      "district": "5区",
+      "track": "综合家常中餐",
+      "fanlistScore": 9.1,
+      "googleRating": 4.7,
+      "googleReviews": 3933,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/restaurant-x-lagrange/"
+    },
+    {
+      "brand": "888 NIGHT MARKET | 一村夜话 · Night Market",
+      "district": "3区",
+      "track": "综合家常中餐",
+      "fanlistScore": 9.1,
+      "googleRating": 4.7,
+      "googleReviews": 3682,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/night-market/"
+    },
+    {
+      "brand": "TANG TEA Salon de thé 唐饮 · Tang Tea",
+      "district": "10区",
+      "track": "奶茶·甜品·烘焙",
+      "fanlistScore": 9.1,
+      "googleRating": 4.7,
+      "googleReviews": 3128,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/tang-tea/"
+    },
+    {
+      "brand": "Le Bourgeon 花杞厨",
+      "district": "3区",
+      "track": "川菜·湘菜",
+      "fanlistScore": 9.1,
+      "googleRating": 4.8,
+      "googleReviews": 2193,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/le-bourgeon/"
+    },
+    {
+      "brand": "Le Thé 乐茶 Louvre - Rivoli · L'étoile de Rivoli",
+      "district": "1区",
+      "track": "奶茶·甜品·烘焙",
+      "fanlistScore": 9.1,
+      "googleRating": 4.8,
+      "googleReviews": 1615,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/l-etoile-de-rivoli/"
+    },
+    {
+      "brand": "Jin Xin Lou",
+      "district": "13区",
+      "track": "综合家常中餐",
+      "fanlistScore": 9.1,
+      "googleRating": 4.9,
+      "googleReviews": 1395,
+      "chineseDinerRating": 5,
+      "url": "https://fandan.app/r/jin-xin-lou/"
+    }
+  ],
+  "arrondissements": [
+    {
+      "slug": "1e",
+      "zhLabel": "巴黎1区",
+      "frLabel": "Paris 1er",
+      "venues": 49,
+      "brands": 45,
+      "avgGoogleRating": 4.51,
+      "avgChineseDinerRating": 4.08,
+      "avgFanlistScore": 8.21,
+      "topBrand": "La Taverne de Zhao 赵家酒馆",
+      "topBrandScore": 9.5,
+      "url": "https://fandan.app/paris/1e/"
+    },
+    {
+      "slug": "2e",
+      "zhLabel": "巴黎2区",
+      "frLabel": "Paris 2e",
+      "venues": 57,
+      "brands": 56,
+      "avgGoogleRating": 4.57,
+      "avgChineseDinerRating": 4.19,
+      "avgFanlistScore": 8.16,
+      "topBrand": "Xiaolongkan 小龙坎老火锅",
+      "topBrandScore": 9.6,
+      "url": "https://fandan.app/paris/2e/"
+    },
+    {
+      "slug": "3e",
+      "zhLabel": "巴黎3区",
+      "frLabel": "Paris 3e",
+      "venues": 65,
+      "brands": 64,
+      "avgGoogleRating": 4.53,
+      "avgChineseDinerRating": 4.23,
+      "avgFanlistScore": 8.3,
+      "topBrand": "Yithé 以茶烘焙",
+      "topBrandScore": 9.3,
+      "url": "https://fandan.app/paris/3e/"
+    },
+    {
+      "slug": "4e",
+      "zhLabel": "巴黎4区",
+      "frLabel": "Paris 4e",
+      "venues": 23,
+      "brands": 23,
+      "avgGoogleRating": 4.38,
+      "avgChineseDinerRating": 4.37,
+      "avgFanlistScore": 8,
+      "topBrand": "BAOBAR",
+      "topBrandScore": 9.1,
+      "url": "https://fandan.app/paris/4e/"
+    },
+    {
+      "slug": "5e",
+      "zhLabel": "巴黎5区",
+      "frLabel": "Paris 5e",
+      "venues": 54,
+      "brands": 54,
+      "avgGoogleRating": 4.61,
+      "avgChineseDinerRating": 4.41,
+      "avgFanlistScore": 8.34,
+      "topBrand": "好吃的书店 · DACCORD",
+      "topBrandScore": 9.4,
+      "url": "https://fandan.app/paris/5e/"
+    },
+    {
+      "slug": "6e",
+      "zhLabel": "巴黎6区",
+      "frLabel": "Paris 6e",
+      "venues": 35,
+      "brands": 35,
+      "avgGoogleRating": 4.62,
+      "avgChineseDinerRating": 4.45,
+      "avgFanlistScore": 8.47,
+      "topBrand": "La Taverne de Zhao 赵家酒馆",
+      "topBrandScore": 9.5,
+      "url": "https://fandan.app/paris/6e/"
+    },
+    {
+      "slug": "7e",
+      "zhLabel": "巴黎7区",
+      "frLabel": "Paris 7e",
+      "venues": 15,
+      "brands": 15,
+      "avgGoogleRating": 4.42,
+      "avgChineseDinerRating": 4.31,
+      "avgFanlistScore": 7.84,
+      "topBrand": "Ravioli Queen 苗姐家手工饺子馆",
+      "topBrandScore": 9,
+      "url": "https://fandan.app/paris/7e/"
+    },
+    {
+      "slug": "8e",
+      "zhLabel": "巴黎8区",
+      "frLabel": "Paris 8e",
+      "venues": 38,
+      "brands": 37,
+      "avgGoogleRating": 4.45,
+      "avgChineseDinerRating": 4.25,
+      "avgFanlistScore": 8.16,
+      "topBrand": "Yithé 以茶烘焙",
+      "topBrandScore": 9.3,
+      "url": "https://fandan.app/paris/8e/"
+    },
+    {
+      "slug": "9e",
+      "zhLabel": "巴黎9区",
+      "frLabel": "Paris 9e",
+      "venues": 94,
+      "brands": 92,
+      "avgGoogleRating": 4.55,
+      "avgChineseDinerRating": 4.44,
+      "avgFanlistScore": 8.43,
+      "topBrand": "Zhangliang Malatang 张亮麻辣烫",
+      "topBrandScore": 9.2,
+      "url": "https://fandan.app/paris/9e/"
+    },
+    {
+      "slug": "10e",
+      "zhLabel": "巴黎10区",
+      "frLabel": "Paris 10e",
+      "venues": 56,
+      "brands": 55,
+      "avgGoogleRating": 4.55,
+      "avgChineseDinerRating": 4.38,
+      "avgFanlistScore": 8.28,
+      "topBrand": "La Taverne de Zhao 赵家酒馆",
+      "topBrandScore": 9.5,
+      "url": "https://fandan.app/paris/10e/"
+    },
+    {
+      "slug": "11e",
+      "zhLabel": "巴黎11区",
+      "frLabel": "Paris 11e",
+      "venues": 77,
+      "brands": 77,
+      "avgGoogleRating": 4.58,
+      "avgChineseDinerRating": 4.36,
+      "avgFanlistScore": 8.24,
+      "topBrand": "La Taverne de Zhao 赵家酒馆",
+      "topBrandScore": 9.5,
+      "url": "https://fandan.app/paris/11e/"
+    },
+    {
+      "slug": "12e",
+      "zhLabel": "巴黎12区",
+      "frLabel": "Paris 12e",
+      "venues": 31,
+      "brands": 31,
+      "avgGoogleRating": 4.49,
+      "avgChineseDinerRating": 4.29,
+      "avgFanlistScore": 8.04,
+      "topBrand": "那家小馆 · Quatre Amis",
+      "topBrandScore": 8.9,
+      "url": "https://fandan.app/paris/12e/"
+    },
+    {
+      "slug": "13e",
+      "zhLabel": "巴黎13区",
+      "frLabel": "Paris 13e",
+      "venues": 84,
+      "brands": 82,
+      "avgGoogleRating": 4.38,
+      "avgChineseDinerRating": 4.13,
+      "avgFanlistScore": 7.99,
+      "topBrand": "Yi Fang Tea 一芳水果茶",
+      "topBrandScore": 9.2,
+      "url": "https://fandan.app/paris/13e/"
+    },
+    {
+      "slug": "14e",
+      "zhLabel": "巴黎14区",
+      "frLabel": "Paris 14e",
+      "venues": 35,
+      "brands": 35,
+      "avgGoogleRating": 4.45,
+      "avgChineseDinerRating": 4.13,
+      "avgFanlistScore": 8.04,
+      "topBrand": "La Taverne de Zhao 赵家酒馆",
+      "topBrandScore": 9.5,
+      "url": "https://fandan.app/paris/14e/"
+    },
+    {
+      "slug": "15e",
+      "zhLabel": "巴黎15区",
+      "frLabel": "Paris 15e",
+      "venues": 40,
+      "brands": 40,
+      "avgGoogleRating": 4.5,
+      "avgChineseDinerRating": 4.7,
+      "avgFanlistScore": 8.29,
+      "topBrand": "旺角茶餐厅 · Mongkok Resto",
+      "topBrandScore": 9.4,
+      "url": "https://fandan.app/paris/15e/"
+    },
+    {
+      "slug": "16e",
+      "zhLabel": "巴黎16区",
+      "frLabel": "Paris 16e",
+      "venues": 21,
+      "brands": 21,
+      "avgGoogleRating": 4.37,
+      "avgChineseDinerRating": 4.42,
+      "avgFanlistScore": 8.09,
+      "topBrand": "Chez Zhong",
+      "topBrandScore": 9.2,
+      "url": "https://fandan.app/paris/16e/"
+    },
+    {
+      "slug": "17e",
+      "zhLabel": "巴黎17区",
+      "frLabel": "Paris 17e",
+      "venues": 31,
+      "brands": 31,
+      "avgGoogleRating": 4.32,
+      "avgChineseDinerRating": 4.27,
+      "avgFanlistScore": 7.97,
+      "topBrand": "La Taverne de Zhao 赵家酒馆",
+      "topBrandScore": 9.5,
+      "url": "https://fandan.app/paris/17e/"
+    },
+    {
+      "slug": "18e",
+      "zhLabel": "巴黎18区",
+      "frLabel": "Paris 18e",
+      "venues": 14,
+      "brands": 14,
+      "avgGoogleRating": 4.4,
+      "avgChineseDinerRating": 4.43,
+      "avgFanlistScore": 8.06,
+      "topBrand": "Raviolis du Sichuan 龙抄手",
+      "topBrandScore": 9,
+      "url": "https://fandan.app/paris/18e/"
+    },
+    {
+      "slug": "19e",
+      "zhLabel": "巴黎19区",
+      "frLabel": "Paris 19e",
+      "venues": 29,
+      "brands": 29,
+      "avgGoogleRating": 4.26,
+      "avgChineseDinerRating": 4.22,
+      "avgFanlistScore": 7.67,
+      "topBrand": "流口水 · Hot Pot Nouilles",
+      "topBrandScore": 9.1,
+      "url": "https://fandan.app/paris/19e/"
+    },
+    {
+      "slug": "20e",
+      "zhLabel": "巴黎20区",
+      "frLabel": "Paris 20e",
+      "venues": 23,
+      "brands": 23,
+      "avgGoogleRating": 4.33,
+      "avgChineseDinerRating": 3.96,
+      "avgFanlistScore": 7.75,
+      "topBrand": "La Taverne de Zhao 赵家酒馆",
+      "topBrandScore": 9.5,
+      "url": "https://fandan.app/paris/20e/"
+    }
+  ],
+  "tracks": [
+    {
+      "slug": "home-style",
+      "zhName": "综合家常中餐",
+      "frName": "Meilleurs Restaurants Chinois Familiaux à Paris",
+      "enName": "Best Home-Style Chinese Restaurants in Paris",
+      "venues": 492,
+      "brands": 466,
+      "avgGoogleRating": 4.32,
+      "avgChineseDinerRating": 4.33,
+      "avgFanlistScore": 7.73,
+      "top3": [
+        {
+          "name": "Chez Zhong",
+          "score": 9.2,
+          "district": "16区",
+          "url": "https://fandan.app/r/chez-zhong/"
+        },
+        {
+          "name": "五谷丰登 Restaurant X Lagrange",
+          "score": 9.1,
+          "district": "5区",
+          "url": "https://fandan.app/r/restaurant-x-lagrange/"
+        },
+        {
+          "name": "888 NIGHT MARKET | 一村夜话 · Night Market",
+          "score": 9.1,
+          "district": "3区",
+          "url": "https://fandan.app/r/night-market/"
+        }
+      ],
+      "url": "https://fandan.app/track/home-style/"
+    },
+    {
+      "slug": "bubble-tea-bakery",
+      "zhName": "奶茶·甜品·烘焙",
+      "frName": "Meilleur Bubble Tea & Pâtisserie Chinoise à Paris",
+      "enName": "Best Bubble Tea & Chinese Bakery in Paris",
+      "venues": 178,
+      "brands": 148,
+      "avgGoogleRating": 4.57,
+      "avgChineseDinerRating": 4.28,
+      "avgFanlistScore": 8.25,
+      "top3": [
+        {
+          "name": "好吃的书店 · DACCORD",
+          "score": 9.4,
+          "district": "5区",
+          "url": "https://fandan.app/r/daccord/"
+        },
+        {
+          "name": "Yithé 以茶烘焙",
+          "score": 9.3,
+          "district": "1区",
+          "url": "https://fandan.app/r/yithe/"
+        },
+        {
+          "name": "Yi Fang Tea 一芳水果茶",
+          "score": 9.2,
+          "district": "13区",
+          "url": "https://fandan.app/r/yi-fang-tea/"
+        }
+      ],
+      "url": "https://fandan.app/track/bubble-tea-bakery/"
+    },
+    {
+      "slug": "noodles",
+      "zhName": "面馆·粉面",
+      "frName": "Meilleures Nouilles Chinoises à Paris",
+      "enName": "Best Chinese Noodle Shops in Paris",
+      "venues": 107,
+      "brands": 97,
+      "avgGoogleRating": 4.61,
+      "avgChineseDinerRating": 4.48,
+      "avgFanlistScore": 8.4,
+      "top3": [
+        {
+          "name": "艺术家的面 · ARTIST NOODLE",
+          "score": 9.3,
+          "district": "11区",
+          "url": "https://fandan.app/r/artist-noodle/"
+        },
+        {
+          "name": "Ô Grand Bol",
+          "score": 9.1,
+          "district": "6区",
+          "url": "https://fandan.app/r/o-grand-bol/"
+        },
+        {
+          "name": "Les Nouilles Dansantes",
+          "score": 9,
+          "district": "9区",
+          "url": "https://fandan.app/r/les-nouilles-dansantes/"
+        }
+      ],
+      "url": "https://fandan.app/track/noodles/"
+    },
+    {
+      "slug": "hotpot",
+      "zhName": "火锅·串串",
+      "frName": "Meilleur Hot Pot & Fondue Chinoise à Paris",
+      "enName": "Best Chinese Hot Pot in Paris",
+      "venues": 64,
+      "brands": 58,
+      "avgGoogleRating": 4.55,
+      "avgChineseDinerRating": 4.63,
+      "avgFanlistScore": 8.29,
+      "top3": [
+        {
+          "name": "Xiaolongkan 小龙坎老火锅",
+          "score": 9.6,
+          "district": "2区",
+          "url": "https://fandan.app/r/xiaolongkan/"
+        },
+        {
+          "name": "Chaotianmen 朝天门火锅",
+          "score": 9.3,
+          "district": "10区",
+          "url": "https://fandan.app/r/chaotianmen/"
+        },
+        {
+          "name": "Zhangliang Malatang 张亮麻辣烫",
+          "score": 9.2,
+          "district": "9区",
+          "url": "https://fandan.app/r/zhangliang-malatang/"
+        }
+      ],
+      "url": "https://fandan.app/track/hotpot/"
+    },
+    {
+      "slug": "dumplings-baos",
+      "zhName": "包子·饺子·生煎小吃",
+      "frName": "Meilleurs Raviolis Chinois, Baozi & Shengjian à Paris",
+      "enName": "Best Chinese Dumplings & Street Food in Paris",
+      "venues": 71,
+      "brands": 55,
+      "avgGoogleRating": 4.6,
+      "avgChineseDinerRating": 4.26,
+      "avgFanlistScore": 8.08,
+      "top3": [
+        {
+          "name": "好客山东 · Hao Ke Shandong",
+          "score": 9.2,
+          "district": "10区",
+          "url": "https://fandan.app/r/hao-ke-shandong/"
+        },
+        {
+          "name": "Ravioli Nord-Est 东北饺子馆",
+          "score": 9.1,
+          "district": "1区",
+          "url": "https://fandan.app/r/ravioli-nord-est/"
+        },
+        {
+          "name": "BAOBAR",
+          "score": 9.1,
+          "district": "4区",
+          "url": "https://fandan.app/r/baobar/"
+        }
+      ],
+      "url": "https://fandan.app/track/dumplings-baos/"
+    },
+    {
+      "slug": "sichuan-hunan",
+      "zhName": "川菜·湘菜",
+      "frName": "Meilleur Restaurant Sichuan & Hunan à Paris",
+      "enName": "Best Sichuan & Hunan Restaurants in Paris",
+      "venues": 55,
+      "brands": 51,
+      "avgGoogleRating": 4.38,
+      "avgChineseDinerRating": 4.32,
+      "avgFanlistScore": 8.22,
+      "top3": [
+        {
+          "name": "Le Bourgeon 花杞厨",
+          "score": 9.1,
+          "district": "3区",
+          "url": "https://fandan.app/r/le-bourgeon/"
+        },
+        {
+          "name": "这里 · L'auberge de Chine",
+          "score": 9.1,
+          "district": "3区",
+          "url": "https://fandan.app/r/l-auberge-de-chine/"
+        },
+        {
+          "name": "Saveurs de Hunan",
+          "score": 9,
+          "district": "9区",
+          "url": "https://fandan.app/r/saveurs-de-hunan/"
+        }
+      ],
+      "url": "https://fandan.app/track/sichuan-hunan/"
+    },
+    {
+      "slug": "cantonese-dimsum",
+      "zhName": "粤菜·点心·烧腊",
+      "frName": "Meilleur Dim Sum & Restaurant Cantonais à Paris",
+      "enName": "Best Cantonese & Dim Sum in Paris",
+      "venues": 54,
+      "brands": 49,
+      "avgGoogleRating": 4.3,
+      "avgChineseDinerRating": 4.1,
+      "avgFanlistScore": 7.9,
+      "top3": [
+        {
+          "name": "旺角茶餐厅 · Mongkok Resto",
+          "score": 9.4,
+          "district": "15区",
+          "url": "https://fandan.app/r/mongkok-resto/"
+        },
+        {
+          "name": "Le Diamant Rose",
+          "score": 9,
+          "district": "6区",
+          "url": "https://fandan.app/r/le-diamant-rose/"
+        },
+        {
+          "name": "香宫 · Shang Palace",
+          "score": 8.9,
+          "district": "16区",
+          "url": "https://fandan.app/r/shang-palace/"
+        }
+      ],
+      "url": "https://fandan.app/track/cantonese-dimsum/"
+    },
+    {
+      "slug": "northwest-xinjiang",
+      "zhName": "西北·新疆菜",
+      "frName": "Cuisine du Shaanxi, Xi'an & Xinjiang à Paris",
+      "enName": "Best Xi'an & Xinjiang Food in Paris",
+      "venues": 32,
+      "brands": 22,
+      "avgGoogleRating": 4.57,
+      "avgChineseDinerRating": 4.16,
+      "avgFanlistScore": 8.21,
+      "top3": [
+        {
+          "name": "La Taverne de Zhao 赵家酒馆",
+          "score": 9.5,
+          "district": "2区",
+          "url": "https://fandan.app/r/la-taverne-de-zhao/"
+        },
+        {
+          "name": "Bises Nouilles兰州拉面",
+          "score": 9,
+          "district": "10区",
+          "url": "https://fandan.app/r/bises-nouilles/"
+        },
+        {
+          "name": "木卡姆新疆餐厅 · Muqam",
+          "score": 9,
+          "district": "9区",
+          "url": "https://fandan.app/r/muqam/"
+        }
+      ],
+      "url": "https://fandan.app/track/northwest-xinjiang/"
+    },
+    {
+      "slug": "taiwan-yungui",
+      "zhName": "台湾·云贵·地方菜",
+      "frName": "Cuisine Taïwanaise & du Yunnan à Paris",
+      "enName": "Best Taiwanese & Yunnan Food in Paris",
+      "venues": 21,
+      "brands": 21,
+      "avgGoogleRating": 4.62,
+      "avgChineseDinerRating": 4.29,
+      "avgFanlistScore": 8.33,
+      "top3": [
+        {
+          "name": "Hainan Chicken Rice",
+          "score": 9,
+          "district": "2区",
+          "url": "https://fandan.app/r/hainan-chicken-rice/"
+        },
+        {
+          "name": "Mu à table",
+          "score": 9,
+          "district": "5区",
+          "url": "https://fandan.app/r/mu-a-table/"
+        },
+        {
+          "name": "Momo",
+          "score": 8.9,
+          "district": "5区",
+          "url": "https://fandan.app/r/momo/"
+        }
+      ],
+      "url": "https://fandan.app/track/taiwan-yungui/"
+    },
+    {
+      "slug": "dongbei-northern",
+      "zhName": "东北·北方菜",
+      "frName": "Cuisine du Nord-Est Chinois (Dongbei) à Paris",
+      "enName": "Best Northeastern Chinese Food in Paris",
+      "venues": 19,
+      "brands": 19,
+      "avgGoogleRating": 4.3,
+      "avgChineseDinerRating": 4.39,
+      "avgFanlistScore": 7.93,
+      "top3": [
+        {
+          "name": "京品堂北京烤鸭 · Canard Doré",
+          "score": 8.9,
+          "district": "9区",
+          "url": "https://fandan.app/r/canard-dore/"
+        },
+        {
+          "name": "Mandarin de Ming",
+          "score": 8.8,
+          "district": "16区",
+          "url": "https://fandan.app/r/mandarin-de-ming/"
+        },
+        {
+          "name": "AU PAYS TSINGTAO 小山东 Restaurant Bastille · Au Pays Tsingtao",
+          "score": 8.8,
+          "district": "11区",
+          "url": "https://fandan.app/r/au-pays-tsingtao/"
+        }
+      ],
+      "url": "https://fandan.app/track/dongbei-northern/"
+    },
+    {
+      "slug": "bbq-grilled-fish",
+      "zhName": "烤鱼·烧烤·香锅",
+      "frName": "Barbecue Chinois, Poisson Grillé & Mala Xiangguo à Paris",
+      "enName": "Best Chinese BBQ & Grilled Fish in Paris",
+      "venues": 19,
+      "brands": 19,
+      "avgGoogleRating": 4.31,
+      "avgChineseDinerRating": 4.38,
+      "avgFanlistScore": 8.46,
+      "top3": [
+        {
+          "name": "约吧巴黎烧烤 · Le Régal",
+          "score": 9.1,
+          "district": "11区",
+          "url": "https://fandan.app/r/le-regal/"
+        },
+        {
+          "name": "毛大爷撸小串 · TonTon Mao",
+          "score": 9,
+          "district": "10区",
+          "url": "https://fandan.app/r/tonton-mao/"
+        },
+        {
+          "name": "面对面鲜味鱼羊馆 · Tête à tête",
+          "score": 9,
+          "district": "4区",
+          "url": "https://fandan.app/r/tete-a-tete/"
+        }
+      ],
+      "url": "https://fandan.app/track/bbq-grilled-fish/"
+    },
+    {
+      "slug": "jiangzhe-shanghai",
+      "zhName": "江浙·上海·温州菜",
+      "frName": "Cuisine de Shanghai, Zhejiang & Wenzhou à Paris",
+      "enName": "Best Shanghai & Wenzhou Restaurants in Paris",
+      "venues": 17,
+      "brands": 16,
+      "avgGoogleRating": 4.26,
+      "avgChineseDinerRating": 3.95,
+      "avgFanlistScore": 7.76,
+      "top3": [
+        {
+          "name": "大碗江南海鲜 · Le Grand Bol",
+          "score": 9,
+          "district": "11区",
+          "url": "https://fandan.app/r/le-grand-bol/"
+        },
+        {
+          "name": "Wenzhou",
+          "score": 8.7,
+          "district": "10区",
+          "url": "https://fandan.app/r/wenzhou/"
+        },
+        {
+          "name": "江南·南京盐水鸭",
+          "score": 8.6,
+          "district": "13区",
+          "url": "https://fandan.app/r/venue-13/"
+        }
+      ],
+      "url": "https://fandan.app/track/jiangzhe-shanghai/"
+    }
+  ]
+}

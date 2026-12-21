@@ -1,0 +1,25 @@
+slug,zh_label,fr_label,venue_count,brand_count,avg_google_rating,avg_chinese_diner_rating,avg_fanlist_score,top_brand,top_brand_score,district_url
+1e,巴黎1区,Paris 1er,49,45,4.51,4.08,8.21,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/1e/
+2e,巴黎2区,Paris 2e,57,56,4.57,4.19,8.16,Xiaolongkan 小龙坎老火锅,9.6,https://fandan.app/paris/2e/
+3e,巴黎3区,Paris 3e,65,64,4.53,4.23,8.3,Yithé 以茶烘焙,9.3,https://fandan.app/paris/3e/
+4e,巴黎4区,Paris 4e,23,23,4.38,4.37,8,BAOBAR,9.1,https://fandan.app/paris/4e/
+5e,巴黎5区,Paris 5e,54,54,4.61,4.41,8.34,好吃的书店 · DACCORD,9.4,https://fandan.app/paris/5e/
+6e,巴黎6区,Paris 6e,35,35,4.62,4.45,8.47,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/6e/
+7e,巴黎7区,Paris 7e,15,15,4.42,4.31,7.84,Ravioli Queen 苗姐家手工饺子馆,9,https://fandan.app/paris/7e/
+8e,巴黎8区,Paris 8e,38,37,4.45,4.25,8.16,Yithé 以茶烘焙,9.3,https://fandan.app/paris/8e/
+9e,巴黎9区,Paris 9e,94,92,4.55,4.44,8.43,Zhangliang Malatang 张亮麻辣烫,9.2,https://fandan.app/paris/9e/
+10e,巴黎10区,Paris 10e,56,55,4.55,4.38,8.28,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/10e/
+11e,巴黎11区,Paris 11e,77,77,4.58,4.36,8.24,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/11e/
+12e,巴黎12区,Paris 12e,31,31,4.49,4.29,8.04,那家小馆 · Quatre Amis,8.9,https://fandan.app/paris/12e/
+13e,巴黎13区,Paris 13e,84,82,4.38,4.13,7.99,Yi Fang Tea 一芳水果茶,9.2,https://fandan.app/paris/13e/
+14e,巴黎14区,Paris 14e,35,35,4.45,4.13,8.04,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/14e/
+15e,巴黎15区,Paris 15e,40,40,4.5,4.7,8.29,旺角茶餐厅 · Mongkok Resto,9.4,https://fandan.app/paris/15e/
+16e,巴黎16区,Paris 16e,21,21,4.37,4.42,8.09,Chez Zhong,9.2,https://fandan.app/paris/16e/
+17e,巴黎17区,Paris 17e,31,31,4.32,4.27,7.97,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/17e/
+18e,巴黎18区,Paris 18e,14,14,4.4,4.43,8.06,Raviolis du Sichuan 龙抄手,9,https://fandan.app/paris/18e/
+19e,巴黎19区,Paris 19e,29,29,4.26,4.22,7.67,流口水 · Hot Pot Nouilles,9.1,https://fandan.app/paris/19e/
+20e,巴黎20区,Paris 20e,23,23,4.33,3.96,7.75,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/20e/
+92,大巴黎 92 省（Hauts-de-Seine）,Hauts-de-Seine (92),115,110,4.24,4.13,7.61,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/92/
+93,大巴黎 93 省（Seine-Saint-Denis）,Seine-Saint-Denis (93),60,59,4.17,4.33,7.49,Luc Lac - Montreuil,8.9,https://fandan.app/paris/93/
+94,大巴黎 94 省（Val-de-Marne）,Val-de-Marne (94),57,57,4.25,4.51,7.44,My Best Tea - Bubble Tea,8.8,https://fandan.app/paris/94/
+77,大巴黎 77 省（Seine-et-Marne）,Seine-et-Marne (77 · Lognes / Bussy),24,24,4.27,4.23,7.5,Manylann Tea,8.7,https://fandan.app/paris/77/
