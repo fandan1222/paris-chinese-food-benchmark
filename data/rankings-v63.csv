@@ -1,0 +1,1036 @@
+rank,slug,brand_key,name,name_zh,arrondissement,cuisine,dish_subcategories,dining_format,v63_score,tier,google_rating,chinese_diner_rating,chinese_review_count,total_review_count,divergence_index,westernized_flag,is_hidden_gem,pending_chinese_verification,fandan_url
+1,xiaolongkan,xiaolongkan,XiaoLongKan,小龙坎老火锅,2区,火锅·串串,川渝老火锅;火锅,sit_down,9.46,夯,4.7,4.59,247,4248,-0.11,false,false,false,https://fandan.app/r/xiaolongkan/
+2,artist-noodle,artist-noodle,ARTIST NOODLE,艺术家的面,11区,面馆·粉面,川菜,casual_noodle,9.3,夯,4.7,4.6,346,693,-0.1,false,false,false,https://fandan.app/r/artist-noodle/
+3,le-regal,le-regal,Le Régal,约吧巴黎烧烤,11区,中式烧烤·烤串,炭火烤串;中式夜宵烧烤;烤串;锅包肉·溜肉段,sit_down,9.24,夯,4.4,4.5,529,1128,0.1,false,false,false,https://fandan.app/r/le-regal/
+4,chaotianmen,chaotianmen,Chaotianmen,朝天门火锅,10区,火锅·串串,川渝老火锅;火锅,sit_down,9.2,夯,4.9,4.84,10,1445,-0.06,false,false,false,https://fandan.app/r/chaotianmen/
+5,tangji-chuan-chuan,tangji-chuan-chuan,Tangji Chuan Chuan,唐记串串香,11区,火锅·串串,川渝老火锅;串串香;烤串;火锅,sit_down,9.13,夯,4.6,4.4,580,1423,-0.2,false,false,false,https://fandan.app/r/tangji-chuan-chuan/
+6,le-bourgeon,le-bourgeon,Le Bourgeon,花杞厨,3区,云贵·广西菜,云南米线·滇菜;米线·粉类,sit_down,9.06,夯,4.8,5,13,2198,0.2,false,false,false,https://fandan.app/r/le-bourgeon/
+7,890-restaurant-11,890-restaurant-11,890 Restaurant 11,890餐厅（11区）,11区,中式烧烤·烤串,烤串;锅包肉·溜肉段;烤鱼;麻辣香锅,casual_noodle,9.06,夯,4.8,4.31,158,749,-0.49,false,false,false,https://fandan.app/r/890-restaurant-11/
+8,o-grand-bol,o-grand-bol,Ô Grand Bol,大碗面,6区,面馆·粉面,面馆,sit_down,9.05,顶级,4.9,5,9,724,0.1,false,false,true,https://fandan.app/r/o-grand-bol/
+9,hao-ke-shandong,hao-ke-shandong,Hao Ke Shandong,好客山东,10区,鲁菜·山东菜,正宗鲁菜;青岛胶东菜,sit_down,9.03,夯,4.6,4.7,172,322,0.1,false,false,false,https://fandan.app/r/hao-ke-shandong/
+10,chez-qin,chez-qin,Chez Qin,,16区,川菜,综合家常中餐,sit_down,9.02,夯,4.9,5,11,1264,0.1,false,false,false,https://fandan.app/r/chez-qin/
+11,quatre-amis,quatre-amis,Quatre Amis,那家小馆,12区,川菜,江湖水煮·酸菜鱼;经典川菜,sit_down,9.02,夯,4.4,4.5,830,1253,0.1,false,false,false,https://fandan.app/r/quatre-amis/
+12,yuxiangting,yuxiangting,Yuxiangting,御香亭旋转小火锅,2区,火锅·串串,自助·小火锅;烤串;火锅,sit_down,9,夯,4.8,4.4,23,1528,-0.4,false,false,false,https://fandan.app/r/yuxiangting/
+13,yansai-75003,yansai,Yansai,,3区,台湾菜,台湾夜市小吃,sit_down,8.97,顶级,4.8,4.59,4,3687,-0.21,false,false,true,https://fandan.app/r/yansai/
+14,yansai,yansai,Yansai,,17区,台湾菜,台湾夜市小吃,sit_down,8.97,顶级,4.7,4.59,4,1736,-0.11,false,false,true,https://fandan.app/r/yansai/
+15,chongqing-liuyishou-hotpot,liuyishou,Chongqing Liuyishou Hotpot,刘一手重庆火锅,10区,火锅·串串,川渝老火锅;自助·小火锅;火锅,sit_down,8.95,夯,4.3,4.6,800,1759,0.3,false,false,false,https://fandan.app/r/liuyishou/
+16,cai-lin-ji,cai-lin-ji,Cai Lin Ji,蔡林记CaiLinJi,3区,面馆·粉面,地方特色面;特色粉面;小笼包·生煎,sit_down,8.94,顶级,4.8,4.89,12,1328,0.09,false,false,false,https://fandan.app/r/cai-lin-ji/
+17,sweet-raviolis,sweet-raviolis,Sweet raviolis,,2区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,casual_snack,8.94,顶级,4.9,4.64,2,708,-0.26,false,false,true,https://fandan.app/r/sweet-raviolis/
+18,venue-75015,wangjiao-chacanting,旺角茶餐厅,旺角茶餐厅,15区,港式烧腊·茶餐厅,港式茶餐厅;腊味煲仔饭,sit_down,8.93,顶级,4.4,4.6,12,701,0.2,false,false,false,https://fandan.app/r/wangjiao-chacanting/
+19,mongkok-resto,wangjiao-chacanting,Mongkok Resto,旺角茶餐厅,15区,港式烧腊·茶餐厅,港式茶餐厅;北京烤鸭;早茶点心,sit_down,8.93,顶级,4.6,4.6,210,572,0,false,false,false,https://fandan.app/r/wangjiao-chacanting/
+20,winner-s-noodles-face-noodles,winner-s-noodles-face-noodles,Winner's Noodles (Face Noodles),,9区,面馆·粉面,手工拉面;陕西/山西面食;手工面食,sit_down,8.92,顶级,4.8,5,10,1031,0.2,false,false,false,https://fandan.app/r/winner-s-noodles-face-noodles/
+21,hutong-paris,hutong-paris,HuTong Paris,,5区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;手工水饺,sit_down,8.91,顶级,4.9,5,6,635,0.1,false,false,true,https://fandan.app/r/hutong-paris/
+22,restaurant-x-lagrange,restaurant-x-lagrange,五谷丰登 Restaurant X Lagrange,五谷丰登 Restaurant X Lagrange,5区,综合家常中餐,综合家常中餐,sit_down,8.9,顶级,4.7,5,11,3947,0.3,false,false,false,https://fandan.app/r/restaurant-x-lagrange/
+23,night-market,night-market,Night Market,888  | 一村夜话,3区,中式烧烤·烤串,炭火烤串;烤串,sit_down,8.88,顶级,4.7,5,10,3687,0.3,false,false,false,https://fandan.app/r/night-market/
+24,tete-a-tete,tete-a-tete,Tête à tête,面对面鲜味鱼羊馆,4区,综合家常中餐,香辣干锅;烤串;锅包肉·溜肉段,sit_down,8.88,顶级,4.5,4.5,363,872,0,false,false,false,https://fandan.app/r/tete-a-tete/
+25,ba-fang,ba-fang,BA FANG,,9区,面馆·粉面,手工拉面;手工面食,sit_down,8.88,顶级,4.9,4.88,12,452,-0.02,false,false,false,https://fandan.app/r/ba-fang/
+26,mulan-nouilles-bar,mulan-nouilles-bar,MULAN Nouilles BAR 木蘭,MULAN Nouilles BAR 木蘭,4区,面馆·粉面,面馆,sit_down,8.87,顶级,4.8,5,5,1121,0.2,false,false,true,https://fandan.app/r/mulan-nouilles-bar/
+27,hainan-chicken-rice,hainan-chicken-rice,Hainan Chicken Rice,,2区,综合家常中餐,家常中餐,sit_down,8.86,顶级,4.9,5,11,423,0.1,false,false,false,https://fandan.app/r/hainan-chicken-rice/
+28,l-auberge-de-chine,l-auberge-de-chine,L'auberge de Chine,这里东北菜,3区,东北菜,锅包肉·溜肉段;东北炖菜;东北家常菜;麻辣香锅,sit_down,8.85,顶级,4.5,4.41,281,885,-0.09,false,false,false,https://fandan.app/r/l-auberge-de-chine/
+29,les-nouilles-dansantes,les-nouilles-dansantes,Les Nouilles Dansantes,,9区,面馆·粉面,手工拉面;陕西/山西面食;北京烤鸭;手工面食,casual_noodle,8.84,顶级,4.7,4.84,10,2487,0.14,false,false,false,https://fandan.app/r/les-nouilles-dansantes/
+30,saveurs-de-hunan,saveurs-de-hunan,Saveurs de Hunan,,9区,湘菜,正宗湘菜小炒,sit_down,8.84,顶级,4.8,5,12,708,0.2,false,false,false,https://fandan.app/r/saveurs-de-hunan/
+31,les-nouilles-dansantes-75008,les-nouilles-dansantes,Les Nouilles Dansantes,,8区,面馆·粉面,手工拉面;陕西/山西面食;北京烤鸭;手工面食,sit_down,8.84,顶级,4.9,4.84,8,562,-0.06,false,false,false,https://fandan.app/r/les-nouilles-dansantes/
+32,7-nouilles,7-nouilles,7 Nouilles,,7区,面馆·粉面,手工拉面;陕西/山西面食;手工面食,casual_noodle,8.82,顶级,4.8,4.59,10,1047,-0.21,false,false,false,https://fandan.app/r/7-nouilles/
+33,qiao-jiang-nan,qiao-jiang-nan,Qiao Jiang Nan,俏江南,9区,川菜,江湖水煮·酸菜鱼;川渝江湖菜;麻辣香锅,sit_down,8.82,顶级,4.5,4.5,205,763,0,false,false,false,https://fandan.app/r/qiao-jiang-nan/
+34,mu-a-table,mu-a-table,Mu à table,,5区,面馆·粉面,手工拉面,sit_down,8.82,顶级,4.9,5,10,407,0.1,false,false,false,https://fandan.app/r/mu-a-table/
+35,ke-chuan,ke-chuan,Ke Chuan,,11区,综合家常中餐,家常中餐,sit_down,8.81,顶级,4.9,5,2,471,0.1,false,false,true,https://fandan.app/r/ke-chuan/
+36,royal-dragon,royal-dragon,Royal Dragon,,14区,综合家常中餐,烤串,sit_down,8.8,顶级,4.7,4.69,10,10638,-0.01,false,false,false,https://fandan.app/r/royal-dragon/
+37,fondue-9,fondue-9,Fondue 9,蜀九香(13区店),13区,火锅·串串,川渝老火锅;火锅,sit_down,8.8,顶级,4.4,4.4,207,1276,0,false,false,false,https://fandan.app/r/fondue-9/
+38,shujiuxiang-fondue-9,fondue-9,Shujiuxiang / Fondue 9,蜀九香(2区总店),2区,火锅·串串,川渝老火锅;火锅,sit_down,8.8,顶级,4.3,4.4,619,1480,0.1,false,false,false,https://fandan.app/r/fondue-9/
+39,venue-17,venue-17,俞小面·重庆小面,俞小面·重庆小面,6区,面馆·粉面,地方特色面,sit_down,8.78,顶级,4.7,4.91,11,2225,0.21,false,false,false,https://fandan.app/r/venue-17/
+40,my-noodles,my-noodles,My Noodles,,6区,面馆·粉面,手工拉面;手工面食,casual_noodle,8.77,顶级,4.7,4.95,9,2595,0.25,false,false,true,https://fandan.app/r/my-noodles/
+41,mitao,mitao,Mitao,,9区,综合家常中餐,家常中餐,sit_down,8.77,顶级,4.9,4.39,3,675,-0.51,false,false,false,https://fandan.app/r/mitao/
+42,la-pate-a-nouilles,la-pate-a-nouilles,La pâte à nouilles,面面聚到,8区,面馆·粉面,手工拉面;烤串;手工面食,casual_noodle,8.76,顶级,4.7,4.37,10,2828,-0.33,false,false,false,https://fandan.app/r/la-pate-a-nouilles/
+43,dix-secondes-nouilles,dix-secondes-nouilles,Dix Secondes Nouilles,云南过桥米线,13区,云贵·广西菜,云南米线·滇菜;米线·粉类,casual_noodle,8.75,顶级,4.8,5,10,875,0.2,false,false,false,https://fandan.app/r/dix-secondes-nouilles/
+44,venue,venue,巴黎蜀大侠,巴黎蜀大侠,11区,火锅·串串,川渝老火锅;特色火锅;火锅,sit_down,8.74,顶级,4.8,4.79,9,660,-0.01,false,false,true,https://fandan.app/r/venue/
+45,la-legende-du-canard,la-legende-du-canard,La Légende du Canard,匠鸭传奇,8区,京菜·北京烤鸭,北京烤鸭,sit_down,8.73,顶级,4.8,4.59,13,673,-0.21,false,false,false,https://fandan.app/r/la-legende-du-canard/
+46,chez-haki-noodles-dumpling,chez-haki-noodles-dumpling,CHEZ HAKI Noodles & Dumpling,,3区,面馆·粉面,包子,sit_down,8.72,顶级,4.7,4.44,10,3741,-0.26,false,false,false,https://fandan.app/r/chez-haki-noodles-dumpling/
+47,dimdan-maidan,dimdan-maidan,DIMDAN MAIDAN 點單埋單,DIMDAN MAIDAN 點單埋單,2区,港式烧腊·茶餐厅,港式烧腊;港式茶餐厅,sit_down,8.72,顶级,4.7,4.89,11,1548,0.19,false,false,false,https://fandan.app/r/dimdan-maidan/
+48,tonton-mao,tonton-mao,TonTon Mao,毛大爷撸小串,10区,中式烧烤·烤串,炭火烤串;烤串,sit_down,8.72,顶级,4.7,5,12,1443,0.3,false,false,false,https://fandan.app/r/tonton-mao/
+49,la-maison-wu,la-maison-wu,La Maison Wu,大哥私房菜,9区,中式烧烤·烤串,炭火烤串;中式夜宵烧烤;烤串;早茶点心,sit_down,8.7,顶级,4.3,4.7,190,397,0.4,false,false,false,https://fandan.app/r/la-maison-wu/
+50,bao-nan,bao-nan,Bao nan,,9区,饺子·包子·生煎小吃,小笼包·生煎;早茶点心,casual_snack,8.69,顶级,4.8,3,2,10325,-1.8,false,false,false,https://fandan.app/r/bao-nan/
+51,coucou-ni,coucou-ni,Coucou Ni,,2区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,8.69,顶级,4.8,4.74,9,913,-0.06,false,false,true,https://fandan.app/r/coucou-ni/
+52,kike,kike,Kiké,,2区,台湾菜,台湾家常·便当,sit_down,8.69,顶级,4.9,4.8,10,410,-0.1,false,false,false,https://fandan.app/r/kike/
+53,azhen-pates,azhen-pates,Azhen pâtes,阿珍面馆(restaurant café azhen) Nouilles fraiches maison.,14区,面馆·粉面,家常中餐,sit_down,8.69,顶级,4.9,5,12,326,0.1,false,false,false,https://fandan.app/r/azhen-pates/
+54,tiger-tiger,tiger-tiger,Tiger Tiger,,10区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;北京烤鸭,sit_down,8.67,顶级,4.7,,0,3442,,false,false,true,https://fandan.app/r/tiger-tiger/
+55,wokantine,wokantine,Wokantine,,2区,综合家常中餐,米线·粉类,sit_down,8.67,顶级,4.8,5,8,846,0.2,false,false,true,https://fandan.app/r/wokantine/
+56,ravioli-queen-7e,ravioli-queen,Ravioli Queen (7e),苗姐家手工饺子馆,7区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,casual_snack,8.67,顶级,4.8,5,6,405,0.2,false,false,false,https://fandan.app/r/ravioli-queen/
+57,ravioli-queen,ravioli-queen,Ravioli Queen,苗姐家手工饺子馆,5区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,8.67,顶级,4.9,5,6,349,0.1,false,false,false,https://fandan.app/r/ravioli-queen/
+58,mian-75009,mian-75009,Mian (面),Mian (面),9区,面馆·粉面,综合家常中餐,sit_down,8.66,顶级,4.9,5,6,395,0.1,false,false,true,https://fandan.app/r/mian-75009/
+59,saveurs-de-mo,saveurs-de-mo,Saveurs de MO 墨香,Saveurs de MO 墨香,11区,川菜,江湖水煮·酸菜鱼;经典川菜,sit_down,8.66,顶级,4.9,5,10,217,0.1,false,false,false,https://fandan.app/r/saveurs-de-mo/
+60,yithe-boulangerie-1er,yithe,Yithé Boulangerie (1er),以茶,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,8.65,顶级,4.7,4.59,178,7870,-0.11,false,false,false,https://fandan.app/r/yithe/
+61,yithe-marais,yithe,Yithé Marais 以茶,以茶,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,8.65,顶级,4.8,4.59,10,5245,-0.21,false,false,false,https://fandan.app/r/yithe/
+62,don-t-yell-at-me,don-t-yell-at-me,Don't Yell at Me,,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.65,顶级,4.9,4.92,10,1165,0.02,false,false,false,https://fandan.app/r/don-t-yell-at-me/
+63,yithe-palais-royal,yithe,Yithé Palais-Royal 以茶,以茶,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,8.65,顶级,4.9,4.59,6,1134,-0.31,false,false,false,https://fandan.app/r/yithe/
+64,yithe,yithe,Yithé,以茶,8区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,8.65,顶级,4.8,4.59,6,842,-0.21,false,false,false,https://fandan.app/r/yithe/
+65,l-impulsif,l-impulsif,L’impulsif 爆灶粉面,L’impulsif 爆灶粉面,13区,面馆·粉面,手工拉面;特色粉面;手工水饺;手工面食,sit_down,8.65,顶级,4.8,5,10,553,0.2,false,false,false,https://fandan.app/r/l-impulsif/
+66,daccord,daccord,DACCORD,好吃的书店,5区,奶茶·甜品·中式烘焙,中式烘焙·糕点,tea_dessert,8.65,顶级,4.8,4.71,84,426,-0.09,false,false,false,https://fandan.app/r/daccord/
+67,noo,noo,Noo,,9区,面馆·粉面,陕西/山西面食;手工面食,sit_down,8.64,顶级,4.7,4.87,7,951,0.17,false,false,true,https://fandan.app/r/noo/
+68,miyan-paris-9,miyan-paris-9,MIYAN Paris 9,,9区,面馆·粉面,经典川菜;早茶点心;手工面食,sit_down,8.64,顶级,4.9,5,5,275,0.1,false,false,false,https://fandan.app/r/miyan-paris-9/
+69,nouilles-danseuses,nouilles-danseuses,Nouilles danseuses,,15区,面馆·粉面,手工拉面;陕西/山西面食;手工面食,casual_noodle,8.63,顶级,4.8,4.9,8,703,0.1,false,false,true,https://fandan.app/r/nouilles-danseuses/
+70,l-etoile-de-rivoli,l-etoile-de-rivoli,L'étoile de Rivoli,Le Thé 乐茶 Louvre - Rivoli,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品;中式烘焙·糕点,sit_down,8.61,顶级,4.8,4.76,10,1625,-0.04,false,false,false,https://fandan.app/r/l-etoile-de-rivoli/
+71,da-long-yi-hot-pot,da-long-yi-hot-pot,Da Long Yi hot pot,大龙燚火锅,3区,火锅·串串,川渝老火锅;火锅,sit_down,8.59,顶级,4.7,4.56,11,1405,-0.14,false,false,false,https://fandan.app/r/da-long-yi-hot-pot/
+72,momo,momo,Momo,,5区,台湾菜,台湾家常·便当,sit_down,8.59,顶级,4.8,4.87,12,543,0.07,false,false,false,https://fandan.app/r/momo/
+73,raviolis-de-notre-dame,raviolis-de-notre-dame,Raviolis de Notre-Dame,,5区,饺子·包子·生煎小吃,手工水饺·锅贴;早茶点心,sit_down,8.59,顶级,4.9,5,10,365,0.1,false,false,false,https://fandan.app/r/raviolis-de-notre-dame/
+74,potes-ravioli,potes-ravioli,Potes & Ravioli,,11区,饺子·包子·生煎小吃,手工水饺·锅贴,casual_snack,8.59,顶级,4.9,5,2,277,0.1,false,false,false,https://fandan.app/r/potes-ravioli/
+75,huoyanyan,huoyanyan,HuoYanYan,,2区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;烤串,sit_down,8.58,顶级,4.9,4.91,7,291,0.01,false,false,false,https://fandan.app/r/huoyanyan/
+76,mian-fan,mian-fan,Mian Fan,,14区,综合家常中餐,早茶点心,sit_down,8.57,顶级,4.7,4.31,5,4816,-0.39,false,false,false,https://fandan.app/r/mian-fan/
+77,mian-fan-dumpling-factory-paris-2,mian-fan,Mian Fan Dumpling Factory Paris 2,,2区,综合家常中餐,早茶点心,sit_down,8.57,顶级,4.7,4.31,7,4730,-0.39,false,false,false,https://fandan.app/r/mian-fan/
+78,mian-fan-2,mian-fan,Mian Fan,,9区,综合家常中餐,早茶点心,sit_down,8.57,顶级,4.7,4.31,2,2714,-0.39,false,false,false,https://fandan.app/r/mian-fan/
+79,mian-fan-dumpling-factory,mian-fan,Mian Fan Dumpling Factory,,9区,综合家常中餐,早茶点心,sit_down,8.57,顶级,4.8,4.31,6,2446,-0.49,false,false,false,https://fandan.app/r/mian-fan/
+80,hao-noodle,hao-noodle,Hao noodle,,92 Clichy,面馆·粉面,陕西/山西面食;手工面食,sit_down,8.57,顶级,4.9,5,3,286,0.1,false,false,false,https://fandan.app/r/hao-noodle/
+81,la-taverne-de-zhao-louvre,la-taverne-de-zhao,La Taverne de Zhao - Louvre,赵家酒馆 · Opéra,2区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.8,4.41,10,6897,-0.39,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+82,la-taverne-de-zhao-6e,la-taverne-de-zhao,La Taverne de Zhao,赵家酒馆 · Opéra,6区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.9,4.41,8,4526,-0.49,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+83,mala-town-paris,mala-town,Mala Town Paris,俏厨娘麻辣烫,3区,麻辣烫·麻辣香锅,自选麻辣烫;成都冒菜;火锅,casual_noodle,8.55,顶级,4.8,4.94,15,3971,0.14,false,false,false,https://fandan.app/r/mala-town/
+84,mala-mala,li-er-jia-mala,MALA MALA,李二家麻辣烫·烤鱼,3区,麻辣烫·麻辣香锅,自选麻辣烫;麻辣香锅;成都冒菜;烤鱼,casual_noodle,8.55,顶级,4.8,4.89,11,3901,0.09,false,false,false,https://fandan.app/r/li-er-jia-mala/
+85,la-taverne-de-zhao-1e,la-taverne-de-zhao,La Taverne de Zhao,赵家酒馆 · Opéra,1区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.8,4.41,10,3417,-0.39,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+86,la-taverne-de-zhao,la-taverne-de-zhao,La Taverne de Zhao,赵家酒馆 · Opéra,2区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.8,4.41,12,3388,-0.39,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+87,la-taverne-de-zhao-10e,la-taverne-de-zhao,La Taverne de Zhao,赵家酒馆 · Opéra,10区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.8,4.41,7,3154,-0.39,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+88,la-taverne-de-zhao-bastille,la-taverne-de-zhao,La Taverne De ZHAO_Bastille,赵家酒馆 · Opéra,11区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,sit_down,8.55,顶级,4.9,4.41,5,2982,-0.49,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+89,raviolis-nord-est,ravioli-nord-est,Raviolis Nord Est,东北饺子馆,1区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;手工水饺,casual_snack,8.55,顶级,4.6,4.45,7,2593,-0.15,false,false,false,https://fandan.app/r/ravioli-nord-est/
+90,la-taverne-de-zhao-14e,la-taverne-de-zhao,La Taverne de Zhao,赵家酒馆 · Opéra,14区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.8,4.41,9,2580,-0.39,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+91,panda-panda,panda-panda,Panda Panda,,10区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食,sit_down,8.55,顶级,4.7,,0,2392,,false,false,true,https://fandan.app/r/panda-panda/
+92,la-taverne-de-zhao-20e,la-taverne-de-zhao,La Taverne de Zhao,赵家酒馆 · Opéra,20区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.9,4.41,5,2382,-0.49,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+93,zhangliang-malatang,zhangliang-malatang,Zhangliang Malatang,张亮麻辣烫,9区,麻辣烫·麻辣香锅,自选麻辣烫;麻辣香锅;成都冒菜;火锅,casual_noodle,8.55,顶级,4.9,5,14,1866,0.1,false,false,false,https://fandan.app/r/zhangliang-malatang/
+94,la-taverne-de-zhao-idf,la-taverne-de-zhao,La taverne de Zhao,赵家酒馆 · Opéra,92 Boulogne-Billancourt,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.9,4.41,7,1770,-0.49,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+95,la-taverne-de-zhao-17e,la-taverne-de-zhao,La Taverne de Zhao,赵家酒馆 · Opéra,17区,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,casual_noodle,8.55,顶级,4.9,4.41,5,1613,-0.49,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+96,ravioli-nord-est-9e,ravioli-nord-est,Ravioli Nord-Est (9e),东北饺子王(9区),9区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;手工水饺,casual_snack,8.55,顶级,4.6,4.45,10,1493,-0.15,false,false,false,https://fandan.app/r/ravioli-nord-est/
+97,13-mala-mala,li-er-jia-mala,13 MALA MALA,李二家麻辣烫13区店,13区,麻辣烫·麻辣香锅,自选麻辣烫;麻辣香锅;成都冒菜;烤鱼,casual_noodle,8.55,顶级,4.8,4.89,12,1246,0.09,false,false,false,https://fandan.app/r/li-er-jia-mala/
+98,ravioli-nord-est-10e,ravioli-nord-est,Ravioli Nord-Est (10e),东北饺子王(10区),10区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;手工水饺,casual_snack,8.55,顶级,4.4,4.45,6,949,0.05,false,false,false,https://fandan.app/r/ravioli-nord-est/
+99,la-taverne-de-zhao-levallois,la-taverne-de-zhao,La Taverne De ZHAO_Levallois,赵家酒馆 · Opéra,92 Levallois-Perret,面馆·粉面,陕西/山西面食;小笼包·生煎;手工面食;米线·粉类,sit_down,8.55,顶级,4.8,4.41,6,804,-0.39,false,false,false,https://fandan.app/r/la-taverne-de-zhao/
+100,ravioli-nord-est-14e,ravioli-nord-est,Ravioli Nord-Est,东北饺子馆,14区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;手工水饺,casual_snack,8.55,顶级,4.9,4.45,2,733,-0.45,false,false,false,https://fandan.app/r/ravioli-nord-est/
+101,mala-xiangguo-mala-mala,li-er-jia-mala,Mala Xiangguo Mala Mala,李二家麻辣香锅,3区,麻辣烫·麻辣香锅,自选麻辣烫;麻辣香锅;烤鱼;火锅,sit_down,8.55,顶级,4.8,4.89,13,733,0.09,false,false,false,https://fandan.app/r/li-er-jia-mala/
+102,baby-gam,baby-gam,Baby Gam,,13区,饺子·包子·生煎小吃,手工水饺·锅贴;中式饼类小吃;手工面食,sit_down,8.55,顶级,4.8,4.49,8,636,-0.31,false,false,false,https://fandan.app/r/baby-gam/
+103,niuniu-hot-pot,niuniu-hot-pot,NiuNiu Hot Pot 洪记,洪记潮汕牛肉火锅,3区,火锅·串串,特色火锅;火锅,sit_down,8.55,顶级,4.7,5,13,634,0.3,false,false,false,https://fandan.app/r/niuniu-hot-pot/
+104,mala-town,mala-town,Mala Town,俏厨娘麻辣烫,5区,麻辣烫·麻辣香锅,自选麻辣烫;成都冒菜;火锅,casual_noodle,8.55,顶级,4.9,4.94,10,532,0.04,false,false,false,https://fandan.app/r/mala-town/
+105,zhangliang-malatang-paris,zhangliang-malatang,Zhangliang Malatang Paris,张亮麻辣烫,8区,麻辣烫·麻辣香锅,自选麻辣烫;麻辣香锅;成都冒菜;火锅,sit_down,8.55,顶级,4.8,5,6,401,0.2,false,false,false,https://fandan.app/r/zhangliang-malatang/
+106,ravioli-nord-est,ravioli-nord-est,Ravioli nord est,东北饺子馆,17区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;手工水饺,casual_snack,8.55,顶级,4.8,4.45,6,399,-0.35,false,false,false,https://fandan.app/r/ravioli-nord-est/
+107,chez-ann,chez-ann,Chez Ann,,10区,饺子·包子·生煎小吃,手工水饺·锅贴;早茶点心,sit_down,8.54,顶级,4.7,,0,1124,,false,false,true,https://fandan.app/r/chez-ann/
+108,nouilles-raviolis-bar,nouilles-raviolis-bar,Nouilles Raviolis Bar,,11区,饺子·包子·生煎小吃,手工水饺·锅贴;中式饼类小吃;馄饨·抄手,sit_down,8.54,顶级,4.8,5,4,576,0.2,false,false,true,https://fandan.app/r/nouilles-raviolis-bar/
+109,delice-des-milles-saveurs,delice-des-milles-saveurs,Délice des Milles Saveurs 味之缘,Délice des Milles Saveurs 味之缘,20区,温州·福建·潮汕菜,烤串;米线·粉类,sit_down,8.53,顶级,4.9,5,5,238,0.1,false,false,false,https://fandan.app/r/delice-des-milles-saveurs/
+110,le-831,le-831,Le 831,火焱山,2区,西北·新疆菜,新疆清真菜;烤串,sit_down,8.52,顶级,4.6,4.94,10,1605,0.34,false,false,false,https://fandan.app/r/le-831/
+111,chez-ann-paradis,chez-ann-paradis,Chez Ann Paradis,,10区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;早茶点心,sit_down,8.52,顶级,4.8,4.25,2,583,-0.55,false,false,false,https://fandan.app/r/chez-ann-paradis/
+112,le-diamant-rose,le-diamant-rose,Le Diamant Rose,,6区,川菜,江湖水煮·酸菜鱼;经典川菜;烤串,sit_down,8.52,顶级,4.8,5,5,469,0.2,false,false,true,https://fandan.app/r/le-diamant-rose/
+113,bobun-210,bobun-210,Bobun 210&巴蜀韵味,Bobun 210&巴蜀韵味,5区,川菜,江湖水煮·酸菜鱼;经典川菜;麻辣香锅,sit_down,8.52,顶级,4.8,4.88,9,411,0.08,false,false,true,https://fandan.app/r/bobun-210/
+114,chez-ravioli-chen-chen,chez-ravioli-chen-chen,Chez Ravioli Chen Chen,,11区,饺子·包子·生煎小吃,手工水饺·锅贴,casual_snack,8.51,顶级,4.8,4.91,8,450,0.11,false,false,true,https://fandan.app/r/chez-ravioli-chen-chen/
+115,mama-lin,mama-lin,Mama Lin,Pâtisserie & Bubble tea - 以佳甜品,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品;中式烘焙·糕点,sit_down,8.51,顶级,4.9,5,1,447,0.1,false,false,false,https://fandan.app/r/mama-lin/
+116,black-sweet,black-sweet,Black Sweet,,2区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,8.5,顶级,4.9,5,9,345,0.1,false,false,false,https://fandan.app/r/black-sweet/
+117,au-pays-de-confucius,au-pays-de-confucius,Au Pays de Confucius,Au délice de Confucius 面都,13区,面馆·粉面,手工拉面;手工面食,sit_down,8.48,顶级,4.7,5,7,542,0.3,false,false,true,https://fandan.app/r/au-pays-de-confucius/
+118,yangmingyu,yangmingyu,Yangmingyu,杨铭宇黄焖鸡米饭,8区,综合家常中餐,综合家常中餐,sit_down,8.48,顶级,4.9,4.97,12,507,0.07,false,false,false,https://fandan.app/r/yangmingyu/
+119,bao-addict,bao-addict,Bao Addict,,3区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手,sit_down,8.47,顶级,4.9,5,2,246,0.1,false,false,false,https://fandan.app/r/bao-addict/
+120,ygf-malatang-9e,ygf-malatang-9e,YGF Malatang (9e),杨国福麻辣烫(9区),9区,麻辣烫·麻辣香锅,自选麻辣烫;火锅,casual_noodle,8.46,顶级,4.8,4.68,12,828,-0.12,false,false,false,https://fandan.app/r/ygf-malatang-9e/
+121,fu-wei,fu-wei,Fu Wei 闊以,闊以,5区,川菜,经典川菜,sit_down,8.45,顶级,4.8,4.85,8,475,0.05,false,false,true,https://fandan.app/r/fu-wei/
+122,fushi-tang-les-saveurs-du-fujian,fushi-tang-les-saveurs-du-fujian,Fushi Tang 福食堂 Les Saveurs du Fujian,Fushi Tang 福食堂 Les Saveurs du Fujian,1区,温州·福建·潮汕菜,福建·客家菜,sit_down,8.45,顶级,4.8,4.83,12,317,0.03,false,false,false,https://fandan.app/r/fushi-tang-les-saveurs-du-fujian/
+123,noigris,noigris,Noigris,,8区,综合家常中餐,手工面食,sit_down,8.45,顶级,4.9,5,10,184,0.1,false,false,false,https://fandan.app/r/noigris/
+124,foodi-jia-ba-buay,foodi-jia-ba-buay,Foodi Jia-Ba-Buay,呷饱未台湾菜,2区,台湾菜,台湾菜;卤肉饭;盐酥鸡,sit_down,8.44,顶级,4.7,4.91,9,797,0.21,false,false,true,https://fandan.app/r/foodi-jia-ba-buay/
+125,viva-ravioli,viva-ravioli,viva ravioli,,9区,川菜,手工面食,casual_snack,8.44,顶级,4.7,5,11,515,0.3,false,false,false,https://fandan.app/r/viva-ravioli/
+126,a-little-tea,a-little-tea,A Little Tea,,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.43,顶级,4.9,4.62,10,888,-0.28,false,false,false,https://fandan.app/r/a-little-tea/
+127,tang-tea,tang-tea,Tang Tea,Salon de thé 唐饮,10区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品;中式烘焙·糕点,tea_dessert,8.42,顶级,4.7,4.45,10,3130,-0.25,false,false,false,https://fandan.app/r/tang-tea/
+128,mandarin-de-ming,mandarin-de-ming,Mandarin de Ming,,16区,京菜·北京烤鸭,北京烤鸭·京菜,sit_down,8.42,顶级,4.6,4.86,10,2202,0.26,false,false,false,https://fandan.app/r/mandarin-de-ming/
+129,bises-nouilles,bises-nouilles,Bises Nouilles兰州拉面,Bises Nouilles兰州拉面,10区,面馆·粉面,手工拉面;烤串;手工面食,sit_down,8.42,顶级,4.7,4.84,8,1775,0.14,false,false,true,https://fandan.app/r/bises-nouilles/
+130,etoile-gourmet,etoile-gourmet,Etoile Gourmet 聚福楼,Etoile Gourmet 聚福楼,5区,粤菜·早茶点心,小笼包·生煎,sit_down,8.42,顶级,4.7,4.76,10,1046,0.06,false,false,false,https://fandan.app/r/etoile-gourmet/
+131,liang-sui,liang-sui,Liang Sui,,2区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.42,顶级,4.8,4.92,11,843,0.12,false,false,false,https://fandan.app/r/liang-sui/
+132,fondue-zhangge-19e,fondue-zhangge-19e,Fondue Zhangge 19e,涨格重庆老火锅(19区),19区,火锅·串串,川渝老火锅;火锅,sit_down,8.42,顶级,4.9,5,6,178,0.1,false,true,false,https://fandan.app/r/fondue-zhangge-19e/
+133,so-noodles,so-noodles,So Noodles,,9区,面馆·粉面,地方特色面,sit_down,8.41,顶级,4.8,4.27,6,668,-0.53,false,false,false,https://fandan.app/r/so-noodles/
+134,best-bread-boba,best-bread-boba,Best Bread Boba,,10区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.4,顶级,4.9,5,7,327,0.1,false,false,false,https://fandan.app/r/best-bread-boba/
+135,un-bol-d-amour,un-bol-d-amour,Un Bol d'Amour,,15区,综合家常中餐,综合家常中餐,sit_down,8.4,顶级,4.9,5,1,200,0.1,false,false,false,https://fandan.app/r/un-bol-d-amour/
+136,ycy,ycy,YCY,,9区,饺子·包子·生煎小吃,馄饨·抄手,sit_down,8.4,顶级,4.9,5,5,197,0.1,false,false,false,https://fandan.app/r/ycy/
+137,sanchuan,sanchuan,Sanchuan (三川),三川,5区,川菜,家常中餐,sit_down,8.4,顶级,4.9,4.8,8,185,-0.1,false,false,false,https://fandan.app/r/sanchuan/
+138,chez-ajia,chez-ajia,Chez Ajia,愛呷,4区,台湾菜,台湾菜,sit_down,8.39,顶级,4.7,4.23,10,1728,-0.47,false,false,false,https://fandan.app/r/chez-ajia/
+139,la-cuisine-de-chez-moi,la-cuisine-de-chez-moi,La Cuisine de Chez Moi,,9区,饺子·包子·生煎小吃,小笼包·生煎,sit_down,8.39,顶级,4.7,4.56,10,721,-0.14,false,false,false,https://fandan.app/r/la-cuisine-de-chez-moi/
+140,le-palais-de-la-griserie,le-palais-de-la-griserie,Le palais de la griserie,,5区,川菜,江湖水煮·酸菜鱼;经典川菜;米线·粉类,sit_down,8.39,顶级,4.7,4.76,11,660,0.06,false,false,false,https://fandan.app/r/le-palais-de-la-griserie/
+141,lim-sept,lim-sept,LIM SEPT,,19区,川菜,江湖水煮·酸菜鱼;经典川菜,sit_down,8.39,顶级,4.8,5,5,462,0.2,false,false,true,https://fandan.app/r/lim-sept/
+142,fat-belly,fat-belly,Fat Belly,,3区,综合家常中餐,家常中餐,sit_down,8.38,顶级,4.7,4.47,5,923,-0.23,false,false,false,https://fandan.app/r/fat-belly/
+143,nouilles-en-folie,nouilles-en-folie,Nouilles en folie,,12区,面馆·粉面,手工拉面;手工面食,casual_noodle,8.38,顶级,4.8,5,3,350,0.2,false,false,true,https://fandan.app/r/nouilles-en-folie/
+144,raviolis-du-sichuan-1e,raviolis-du-sichuan,Raviolis du Sichuan,龙抄手Ravioli du Sichuan Châtelet,1区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,casual_snack,8.36,顶级,4.8,5,8,457,0.2,false,false,false,https://fandan.app/r/raviolis-du-sichuan/
+145,saturne,saturne,Saturne,巴鄉悦語,15区,川菜,江湖水煮·酸菜鱼;锅包肉·溜肉段;北京烤鸭,sit_down,8.36,顶级,4.3,4.41,256,650,0.11,false,false,false,https://fandan.app/r/saturne/
+146,canard-dore,jingpintang,Canard Doré,京品堂北京烤鸭,9区,京菜·北京烤鸭,北京烤鸭;小笼包·生煎,sit_down,8.36,顶级,4.7,4.97,9,391,0.27,false,false,false,https://fandan.app/r/jingpintang/
+147,raviolis-du-sichuan,raviolis-du-sichuan,Raviolis du Sichuan,龙抄手Ravioli du Sichuan Châtelet,11区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,casual_snack,8.36,顶级,4.9,5,5,367,0.1,false,false,false,https://fandan.app/r/raviolis-du-sichuan/
+148,wenzhou,wenzhou,Wenzhou,,10区,温州·福建·潮汕菜,温州风味,sit_down,8.36,顶级,4.8,4.79,9,239,-0.01,false,false,false,https://fandan.app/r/wenzhou/
+149,le-bol-gourmand,jingpintang,京品堂 Le Bol Gourmand,京品堂 Le Bol Gourmand,94 Vitry-sur-Seine,京菜·北京烤鸭,北京烤鸭,sit_down,8.36,顶级,4.5,4.97,14,189,0.47,false,false,false,https://fandan.app/r/jingpintang/
+150,raviolis-du-sichuan-18,raviolis-du-sichuan,Raviolis du Sichuan 18,龙抄手Ravioli du Sichuan Châtelet,18区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,8.36,顶级,4.9,5,6,76,0.1,false,false,false,https://fandan.app/r/raviolis-du-sichuan/
+151,mr-zhang,mr-zhang,Mr Zhang,,16区,综合家常中餐,家常中餐,sit_down,8.35,顶级,4.7,5,11,893,0.3,false,false,false,https://fandan.app/r/mr-zhang/
+152,au-pays-tsingtao,au-pays-tsingtao,Au Pays Tsingtao,小山东 Restaurant Bastille,11区,鲁菜·山东菜,正宗鲁菜;青岛胶东菜;北京烤鸭,sit_down,8.35,顶级,4.7,4.91,6,615,0.21,false,false,true,https://fandan.app/r/au-pays-tsingtao/
+153,mia-mia-kitchen,mia-mia-kitchen,MIA MIA kitchen,米雅米雅,8区,台湾菜,台湾,sit_down,8.35,顶级,4.9,5,12,147,0.1,false,true,false,https://fandan.app/r/mia-mia-kitchen/
+154,siseng,siseng,Siseng,,10区,综合家常中餐,综合家常中餐,sit_down,8.34,顶级,4.6,4.55,7,1902,-0.05,false,false,false,https://fandan.app/r/siseng/
+155,crazy-noodles,crazy-noodles,Crazy Noodles,,13区,面馆·粉面,陕西/山西面食;手工面食,sit_down,8.34,顶级,4.6,4.91,11,1592,0.31,false,false,false,https://fandan.app/r/crazy-noodles/
+156,aletinetine-cuisine-chinoise-moderne-restaurant-,aletinetine-cuisine-chinoise-moderne-restaurant-,Aletinetine - Cuisine Chinoise Moderne - Restaurant Paris,,6区,面馆·粉面,面馆,sit_down,8.34,顶级,4.7,5,6,852,0.3,false,false,true,https://fandan.app/r/aletinetine-cuisine-chinoise-moderne-restaurant-/
+157,delice-de-condorcet,delice-de-condorcet,Délice de condorcet,,9区,综合家常中餐,手工面食,sit_down,8.34,顶级,4.7,4.82,8,574,0.12,false,false,true,https://fandan.app/r/delice-de-condorcet/
+158,mei-xi,mei-xi,Mei Xi,美西,12区,综合家常中餐,港式烧腊,sit_down,8.33,顶级,4.8,5,7,305,0.2,false,false,true,https://fandan.app/r/mei-xi/
+159,fuchill,fuchill,FUCHILL,,2区,港式烧腊·茶餐厅,腊味煲仔饭,sit_down,8.33,顶级,4.8,5,5,289,0.2,false,false,false,https://fandan.app/r/fuchill/
+160,tran-tran-zai,tran-tran-zai,Tran Tran Zai,,5区,饺子·包子·生煎小吃,馄饨·抄手,casual_noodle,8.32,顶级,4.7,4.06,9,3309,-0.64,false,false,false,https://fandan.app/r/tran-tran-zai/
+161,j-ai-pain-patissiere-salon-de-the,j-ai-pain-patissiere-salon-de-the,J’ai pain 呷胖 Pâtissière & Salon de thé,J’ai pain 呷胖 Pâtissière & Salon de thé,2区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,tea_dessert,8.32,顶级,4.8,4.85,10,462,0.05,false,false,false,https://fandan.app/r/j-ai-pain-patissiere-salon-de-the/
+162,ca-roule,ca-roule,Ça Roule !! 強強滾,Ça Roule !! 強強滾,8区,台湾菜,台湾家常·便当,sit_down,8.32,顶级,4.8,4.86,10,227,0.06,false,false,false,https://fandan.app/r/ca-roule/
+163,asia-room,asia-room,Asia Room 川香阁,Asia Room 川香阁,5区,川菜,江湖水煮·酸菜鱼;经典川菜;烤鱼,sit_down,8.31,顶级,4.6,4.67,15,999,0.07,false,false,false,https://fandan.app/r/asia-room/
+164,venue-4,venue-4,巴山蜀水中餐馆,巴山蜀水中餐馆,9区,川菜,经典川菜;川渝江湖菜;烤鱼,sit_down,8.31,顶级,4.6,5,11,922,0.4,false,false,false,https://fandan.app/r/venue-4/
+165,hot-pot-noodle-pantheon,hot-pot-noodle-pantheon,Hot Pot Noodle Pantheon,重庆火锅米线(5区),5区,火锅·串串,川渝老火锅;米线·粉类;火锅,casual_noodle,8.31,顶级,4.7,5,10,497,0.3,false,false,false,https://fandan.app/r/hot-pot-noodle-pantheon/
+166,maison-nouilles-12,maison-nouilles-12,Maison nouilles 12,一碗情深,12区,面馆·粉面,手工拉面;北京烤鸭;手工面食,casual_noodle,8.3,顶级,4.7,4.59,10,550,-0.11,false,false,false,https://fandan.app/r/maison-nouilles-12/
+167,lucky,lucky,Lucky,人间烟火,3区,综合家常中餐,家常中餐,sit_down,8.3,顶级,4.7,4.62,9,429,-0.08,false,false,true,https://fandan.app/r/lucky/
+168,chez-orange,chez-orange,Chez Orange,橙都 Chez Orange,9区,川菜,经典川菜;火锅,sit_down,8.3,顶级,4.6,4.98,13,420,0.38,false,false,false,https://fandan.app/r/chez-orange/
+169,ding-tea,ding-tea,Ding Tea,薡茶,4区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品;中式烘焙·糕点,tea_dessert,8.29,顶级,4.6,5,5,4708,0.4,false,false,false,https://fandan.app/r/ding-tea/
+170,lanzhou-nouille,lanzhou-nouille,LanZhou Nouille 兰州纯汤牛肉面,LanZhou Nouille 兰州纯汤牛肉面,20区,面馆·粉面,手工拉面;火锅,sit_down,8.29,顶级,4.8,4.69,8,325,-0.11,false,false,true,https://fandan.app/r/lanzhou-nouille/
+171,magic-noodles,magic-noodles,Magic Noodles,,15区,面馆·粉面,手工拉面;陕西/山西面食;手工面食,sit_down,8.29,顶级,4.8,5,9,209,0.2,false,false,false,https://fandan.app/r/magic-noodles/
+172,chez-lin,chez-lin,Chez Lin,,92 Boulogne-Billancourt,综合家常中餐,家常中餐,sit_down,8.29,顶级,4.9,5,5,140,0.1,false,true,false,https://fandan.app/r/chez-lin/
+173,kim-yang,kim-yang,Kim Yang,,10区,综合家常中餐,家常中餐,sit_down,8.28,顶级,4.7,4.5,6,588,-0.2,false,false,true,https://fandan.app/r/kim-yang/
+174,yi-bowl-noodle-13e,yi-bowl-noodle,Yi Bowl Noodle,小黃碗胡辣湯·羊湯,13区,面馆·粉面,烤串;火锅,casual_noodle,8.28,顶级,4.7,4.9,10,460,0.2,false,false,false,https://fandan.app/r/yi-bowl-noodle/
+175,bao-zai,bao-zai,BAO ZAI,,1区,港式烧腊·茶餐厅,腊味煲仔饭,sit_down,8.28,顶级,4.8,5,6,205,0.2,false,false,false,https://fandan.app/r/bao-zai/
+176,muqam,muqam,Muqam,木卡姆新疆餐厅,9区,西北·新疆菜,新疆清真菜;烤串,sit_down,8.27,顶级,4.6,4.65,10,1310,0.05,false,false,false,https://fandan.app/r/muqam/
+177,hua-resto,hua-resto,Hua Resto,,13区,温州·福建·潮汕菜,福建·客家菜;烤串;米线·粉类,sit_down,8.27,顶级,4.8,4.04,10,1272,-0.76,false,false,false,https://fandan.app/r/hua-resto/
+178,wukong-the-grand-master,wukong-the-grand-master,Wukong The Grand Master,,10区,综合家常中餐,家常中餐,sit_down,8.27,顶级,4.7,5,1,538,0.3,false,false,true,https://fandan.app/r/wukong-the-grand-master/
+179,restaurant-yanhuo,restaurant-yanhuo,Restaurant Yanhuo 烟伙,烟伙中式烧烤,2区,中式烧烤·烤串,烤串;烤鱼,sit_down,8.27,顶级,4.8,5,7,250,0.2,false,false,false,https://fandan.app/r/restaurant-yanhuo/
+180,etoiles-dorees-cuisine-chinoise-authentique-pari,etoiles-dorees-cuisine-chinoise-authentique-pari,Étoiles Dorées (香锅里辣)– Cuisine chinoise authentique Paris 11e,Étoiles Dorées (香锅里辣)– Cuisine chinoise authentique Paris 11e,11区,饺子·包子·生煎小吃,手工水饺·锅贴;中式饼类小吃;馄饨·抄手;火锅,sit_down,8.27,顶级,4.9,4.68,5,145,-0.22,false,true,false,https://fandan.app/r/etoiles-dorees-cuisine-chinoise-authentique-pari/
+181,ada-anna,ada-anna,Ada & Anna,四月,5区,奶茶·甜品·中式烘焙,中式甜品,tea_dessert,8.26,顶级,4.7,4.38,38,469,-0.32,false,false,false,https://fandan.app/r/ada-anna/
+182,raviolis-maman,raviolis-maman,Raviolis Maman,,11区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,8.26,顶级,4.8,5,1,321,0.2,false,false,true,https://fandan.app/r/raviolis-maman/
+183,aloha-poke,aloha-poke,ALOHA POKE 馄饨 水饺,ALOHA POKE 馄饨 水饺,7区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手,sit_down,8.26,顶级,4.9,4.91,9,260,0.01,false,false,false,https://fandan.app/r/aloha-poke/
+184,kakou-wang,kakou-wang,Kakou Wang,小食代,13区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,8.26,顶级,4.9,5,7,130,0.1,false,true,false,https://fandan.app/r/kakou-wang/
+185,dimdimsum,dimdimsum,DimDimSum,,3区,粤菜·早茶点心,广式早茶点心;小笼包·生煎;早茶点心,sit_down,8.24,人上人,4.6,4.41,6,2226,-0.19,false,false,false,https://fandan.app/r/dimdimsum/
+186,dnoodles-70,dnoodles-70,DNoodles 70,D noodles 70 ( 娣小面）,3区,面馆·粉面,特色粉面,casual_noodle,8.24,人上人,4.6,4.87,11,742,0.27,false,false,false,https://fandan.app/r/dnoodles-70/
+187,c-est-chouette,c-est-chouette,C'est Chouette,枭居,1区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼;早茶点心;火锅,sit_down,8.24,人上人,4.6,4.53,18,412,-0.07,false,false,false,https://fandan.app/r/c-est-chouette/
+188,dosla,dosla,Dosla,,92 Boulogne-Billancourt,川菜,北京烤鸭;早茶点心,sit_down,8.24,人上人,4.8,5,1,236,0.2,false,false,false,https://fandan.app/r/dosla/
+189,o-ble-chinese-canteen,o-ble-chinese-canteen,O'Blé Chinese Canteen,食光小厨,1区,东北菜,锅包肉·溜肉段;东北家常菜;北京烤鸭,sit_down,8.24,人上人,4.8,4.9,10,195,0.1,false,false,false,https://fandan.app/r/o-ble-chinese-canteen/
+190,sokcho,sokcho,SOKCHO 牛者,SOKCHO 牛者,2区,综合家常中餐,综合家常中餐,sit_down,8.23,人上人,4.6,4.31,8,1840,-0.29,false,false,false,https://fandan.app/r/sokcho/
+191,bubble-tea-3e55d,bubble-tea-3e55d,Bubble tea 幸福食光,幸福食光,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;米线·粉类,tea_dessert,8.23,人上人,4.7,5,10,715,0.3,false,false,false,https://fandan.app/r/bubble-tea-3e55d/
+192,gong,gong,Gong,,10区,火锅·串串,川渝老火锅;特色火锅;火锅,sit_down,8.23,人上人,4.6,4.98,15,398,0.38,false,false,false,https://fandan.app/r/gong/
+193,suzie-wong,suzie-wong,Suzie Wong,,11区,面馆·粉面,地方特色面;早茶点心,sit_down,8.22,人上人,4.8,1.51,2,2600,-3.29,false,false,false,https://fandan.app/r/suzie-wong/
+194,fat-bao,fat-bao,Fat Bao,,9区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴,casual_snack,8.22,人上人,4.8,3.21,2,775,-1.59,false,false,false,https://fandan.app/r/fat-bao/
+195,bopome,bopome,Bopome,,10区,台湾菜,台湾家常·便当,sit_down,8.22,人上人,4.7,4.87,10,427,0.17,false,false,false,https://fandan.app/r/bopome/
+196,guo-yin,guo-yin,GUO YIN 一面巴黎,GUO YIN 一面巴黎,9区,中式烧烤·烤串,炭火烤串;烤串;火锅,sit_down,8.22,人上人,4.9,5,7,103,0.1,false,true,false,https://fandan.app/r/guo-yin/
+197,hibao,hibao,Hibao,,11区,面馆·粉面,地方特色面,casual_snack,8.21,人上人,4.7,4.71,10,516,0.01,false,false,false,https://fandan.app/r/hibao/
+198,nouille-shop,nouille-shop,Nouille Shop,,11区,面馆·粉面,地方特色面,sit_down,8.21,人上人,4.7,4.57,7,514,-0.13,false,false,true,https://fandan.app/r/nouille-shop/
+199,nouilles-vivante,nouilles-vivante,Nouilles Vivante,,9区,面馆·粉面,手工拉面;手工面食,sit_down,8.21,人上人,4.7,5,10,359,0.3,false,false,false,https://fandan.app/r/nouilles-vivante/
+200,yum-sakebar,yum-sakebar,Yum Sakebar,,9区,综合家常中餐,综合家常中餐,sit_down,8.21,人上人,4.8,4.52,5,255,-0.28,false,false,false,https://fandan.app/r/yum-sakebar/
+201,pavillon-aux-pivoines,pavillon-aux-pivoines,Pavillon aux pivoines,,20区,综合家常中餐,家常中餐,sit_down,8.21,人上人,4.8,4,1,241,-0.8,false,false,false,https://fandan.app/r/pavillon-aux-pivoines/
+202,steam-bar,steam-bar,Steam Bar,,6区,粤菜·早茶点心,广式早茶点心;早茶点心;港式烧腊,sit_down,8.2,人上人,4.6,4.3,4,1436,-0.3,false,false,false,https://fandan.app/r/steam-bar/
+203,mian-bar,mian-bar,MIAN BAR,面吧,8区,奶茶·甜品·中式烘焙,手工面食;米线·粉类,casual_noodle,8.2,人上人,4.9,4.31,10,553,-0.59,false,false,false,https://fandan.app/r/mian-bar/
+204,madame-guan-voltaire,madame-guan-voltaire,MADAME GUAN关太煎饼-Voltaire,MADAME GUAN关太煎饼-Voltaire,11区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;中式饼类小吃,sit_down,8.2,人上人,4.8,4.41,7,243,-0.39,false,false,false,https://fandan.app/r/madame-guan-voltaire/
+205,noodle-house,noodle-house,Noodle House 好面坊,Noodle House 好面坊,4区,面馆·粉面,陕西/山西面食;手工面食,sit_down,8.2,人上人,4.8,5,6,163,0.2,false,true,false,https://fandan.app/r/noodle-house/
+206,jin-xiu,jin-xiu,Jin Xiu,JINXIU RESTAURANT(锦绣）,12区,饺子·包子·生煎小吃,中式饼类小吃;手工面食,sit_down,8.2,人上人,4.8,5,7,160,0.2,false,true,false,https://fandan.app/r/jin-xiu/
+207,momoda,momoda,MOMODA,,6区,饺子·包子·生煎小吃,手工水饺·锅贴;中式饼类小吃,sit_down,8.2,人上人,4.9,5,8,94,0.1,false,true,false,https://fandan.app/r/momoda/
+208,au-bourgeon-d-or,au-bourgeon-d-or,Au Bourgeon d'Or,椿记小馆,13区,川菜,江湖水煮·酸菜鱼;经典川菜;烤串;小笼包·生煎,sit_down,8.19,人上人,4.6,4.95,11,1132,0.35,false,false,false,https://fandan.app/r/au-bourgeon-d-or/
+209,hot-pot-nouilles,hot-pot-nouilles,Hot Pot Nouilles,流口水,19区,火锅·串串,自助·小火锅;米线·粉类;火锅,casual_noodle,8.19,人上人,5,5,10,629,0,false,false,false,https://fandan.app/r/hot-pot-nouilles/
+210,b-b-l-est,b-b-l-est,B&B L'EST 大吃二喝,B&B L'EST 大吃二喝,10区,东北菜,锅包肉·溜肉段;东北炖菜;东北家常菜;东北烤串,sit_down,8.19,人上人,4.6,4.87,12,446,0.27,false,false,false,https://fandan.app/r/b-b-l-est/
+211,ravi-ravioli,ravi-ravioli,Ravi Ravioli,,92 Levallois,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,casual_snack,8.19,人上人,4.8,5,8,173,0.2,false,true,false,https://fandan.app/r/ravi-ravioli/
+212,me-time-bubble-tea,me-time-bubble-tea,Me Time Bubble Tea,,12区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.18,人上人,4.8,5,1,433,0.2,false,false,false,https://fandan.app/r/me-time-bubble-tea/
+213,le-pavillon-de-jade,le-pavillon-de-jade,Le Pavillon de Jade,碧玉亭,16区,综合家常中餐,早茶点心,sit_down,8.18,人上人,4.7,5,6,387,0.3,false,false,true,https://fandan.app/r/le-pavillon-de-jade/
+214,dimsum-nouilles,dimsum-nouilles,Dimsum Nouilles 见一面,Dimsum Nouilles 见一面,13区,面馆·粉面,小笼包·生煎;早茶点心;米线·粉类,sit_down,8.18,人上人,4.9,5,7,93,0.1,false,true,false,https://fandan.app/r/dimsum-nouilles/
+215,les-trois-royaumes,les-trois-royaumes,Les Trois Royaumes,诸葛江湖,10区,火锅·串串,特色火锅;火锅,sit_down,8.17,人上人,4.5,4.1,704,1404,-0.4,false,false,false,https://fandan.app/r/les-trois-royaumes/
+216,shin-ye,shin-ye,Shin Ye,,15区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴,sit_down,8.17,人上人,4.7,5,11,487,0.3,false,false,false,https://fandan.app/r/shin-ye/
+217,dandan,dandan,DanDan,,2区,面馆·粉面,地方特色面,casual_noodle,8.17,人上人,4.8,4.33,8,466,-0.47,false,false,false,https://fandan.app/r/dandan/
+218,taiwan-dumpling,taiwan-dumpling,Taïwan dumpling,,11区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,8.17,人上人,5,5,5,400,0,false,false,false,https://fandan.app/r/taiwan-dumpling/
+219,comme-a-la-maison,comme-a-la-maison,Comme à la maison,,11区,综合家常中餐,综合家常中餐,sit_down,8.17,人上人,4.7,5,3,396,0.3,false,false,true,https://fandan.app/r/comme-a-la-maison/
+220,le-jardin-de-clichy,le-jardin-de-clichy,Le Jardin de Clichy,,92 Clichy,综合家常中餐,家常中餐,sit_down,8.17,人上人,4.8,5,3,222,0.2,false,false,false,https://fandan.app/r/le-jardin-de-clichy/
+221,xin-gainian,xin-gainian,Xin Gainian,,6区,港式烧腊·茶餐厅,早茶点心,sit_down,8.16,人上人,4.6,4.93,10,1373,0.33,false,false,false,https://fandan.app/r/xin-gainian/
+222,atelier-mala-paris-pigalle,atelier-mala-paris-pigalle,Atelier Mala Paris Pigalle,,9区,火锅·串串,火锅,sit_down,8.16,人上人,4.7,4.83,5,712,0.13,false,false,true,https://fandan.app/r/atelier-mala-paris-pigalle/
+223,meng-zi-yuan,meng-zi-yuan,Meng Zi Yuan,蒙自源过桥米线,3区,云贵·广西菜,云南米线·滇菜;贵州酸汤·黔菜;米线·粉类,sit_down,8.16,人上人,4.7,5,6,367,0.3,false,false,true,https://fandan.app/r/meng-zi-yuan/
+224,ly,ly,Ly,,11区,综合家常中餐,综合家常中餐,sit_down,8.16,人上人,5,5,7,237,0,false,false,false,https://fandan.app/r/ly/
+225,bamboo-sum,bamboo-sum,Bamboo & Sum,,93 Montreuil,综合家常中餐,综合家常中餐,sit_down,8.15,人上人,4.7,5,2,464,0.3,false,false,true,https://fandan.app/r/bamboo-sum/
+226,folie-piment,folie-piment,Folie piment,,11区,川菜,川菜,sit_down,8.15,人上人,4.7,5,9,381,0.3,false,false,true,https://fandan.app/r/folie-piment/
+227,guli,guli,GuLi,La Seine湖南米粉,1区,面馆·粉面,特色粉面,sit_down,8.14,人上人,4.8,4.72,10,766,-0.08,false,false,false,https://fandan.app/r/guli/
+228,mr-box-tea,mr-box-tea,Mr. Box Tea,,2区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,8.14,人上人,4.9,5,5,233,0.1,false,false,false,https://fandan.app/r/mr-box-tea/
+229,delices-des-acacias,delices-des-acacias,Délices des Acacias,味初鲜,17区,东北菜,炭火烤串;烤串;锅包肉·溜肉段,sit_down,8.14,人上人,4.5,4.64,36,254,0.14,false,false,false,https://fandan.app/r/delices-des-acacias/
+230,guli-1e,guli,GuLi,La Seine湖南米粉,1区,面馆·粉面,特色粉面,sit_down,8.14,人上人,4.9,4.72,7,220,-0.18,false,false,false,https://fandan.app/r/guli/
+231,fei-fei,fei-fei,Fei Fei,,94 Vincennes,综合家常中餐,家常中餐,sit_down,8.14,人上人,4.9,5,1,121,0.1,false,true,false,https://fandan.app/r/fei-fei/
+232,shang-palace,shang-palace,Shang Palace,香宫,16区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼;北京烤鸭;港式烧腊,sit_down,8.13,人上人,4.5,4.39,56,592,-0.11,false,false,false,https://fandan.app/r/shang-palace/
+233,kelbol,kelbol,Kelbol,,92 Courbevoie,综合家常中餐,综合家常中餐,sit_down,8.12,人上人,4.7,3.99,5,1038,-0.71,false,false,false,https://fandan.app/r/kelbol/
+234,chez-cay,chez-cay,Chez Cay,,3区,面馆·粉面,手工拉面;特色粉面;手工面食,sit_down,8.12,人上人,4.6,4.95,10,824,0.35,false,false,false,https://fandan.app/r/chez-cay/
+235,ebis,ebis,Ebis,,1区,台湾菜,台湾,sit_down,8.12,人上人,4.6,4.89,9,798,0.29,false,false,false,https://fandan.app/r/ebis/
+236,wong-heng,wong-heng,Wong Heng,,13区,综合家常中餐,港式烧腊,sit_down,8.12,人上人,4.6,4.78,9,736,0.18,false,false,false,https://fandan.app/r/wong-heng/
+237,maison-yu,maison-yu,Maison YU,,8区,综合家常中餐,北京烤鸭,sit_down,8.12,人上人,5,5,5,153,0,false,false,false,https://fandan.app/r/maison-yu/
+238,mian-mian-cool,miam-miam-cool,Mian Mian Cool,面酷重庆小面,9区,面馆·粉面,地方特色面;特色粉面;米线·粉类,casual_noodle,8.11,人上人,4.4,4.86,9,984,0.46,false,false,false,https://fandan.app/r/miam-miam-cool/
+239,new-paradis-du-parc,new-paradis-du-parc,New Paradis du Parc,,92 近郊,综合家常中餐,家常中餐,sit_down,8.11,人上人,4.7,2,1,503,-2.7,false,false,false,https://fandan.app/r/new-paradis-du-parc/
+240,petits-raviolis,petits-raviolis,Petits raviolis,,19区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手;早茶点心,casual_snack,8.11,人上人,4.7,,0,407,,false,false,true,https://fandan.app/r/petits-raviolis/
+241,miam-miam-cool-5fc53,miam-miam-cool,Miam-Miam Cool 面酷,面酷 - 重爱小面,12区,面馆·粉面,地方特色面;特色粉面;米线·粉类,casual_noodle,8.11,人上人,4.7,4.86,7,223,0.16,false,false,false,https://fandan.app/r/miam-miam-cool/
+242,miam-miam-cool,miam-miam-cool,Miam Miam Cool,面酷重庆小面,13区,面馆·粉面,地方特色面;特色粉面;米线·粉类,casual_noodle,8.11,人上人,4.8,4.86,6,208,0.06,false,false,false,https://fandan.app/r/miam-miam-cool/
+243,a-revenir,a-revenir,À Revenir,,14区,川菜,经典川菜,sit_down,8.11,人上人,5,5,3,132,0,false,false,false,https://fandan.app/r/a-revenir/
+244,petite-ile,petite-ile,Petite île,,3区,奶茶·甜品·中式烘焙,中式烘焙·糕点,sit_down,8.1,人上人,4.7,4.9,9,558,0.2,false,false,false,https://fandan.app/r/petite-ile/
+245,wok-cantine,wok-cantine,Wok Cantine,,93 Saint-Ouen,火锅·串串,火锅,sit_down,8.1,人上人,4.9,,0,231,,false,false,false,https://fandan.app/r/wok-cantine/
+246,fu-dim,fu-dim,Fu Dim,,92 Levallois,粤菜·早茶点心,小笼包·生煎,sit_down,8.1,人上人,5,5,2,143,0,false,false,false,https://fandan.app/r/fu-dim/
+247,noom-tea,noom-tea,Noom Tea,,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.09,人上人,4.7,4,1,1857,-0.7,false,false,false,https://fandan.app/r/noom-tea/
+248,call-of-eat-food-trouble-maker,call-of-eat-food-trouble-maker,Call of Eat Food Trouble Maker,麻烦制造,9区,面馆·粉面,港式烧腊,tea_dessert,8.09,人上人,4.7,4.83,9,477,0.13,false,false,false,https://fandan.app/r/call-of-eat-food-trouble-maker/
+249,le-gout-de-taiwan,le-gout-de-taiwan,Le Goût de Taïwan,台灣味,6区,台湾菜,台湾家常·便当;小笼包·生煎,sit_down,8.09,人上人,4.7,4.95,10,359,0.25,false,false,false,https://fandan.app/r/le-gout-de-taiwan/
+250,wabi,wabi,Wabi,,13区,综合家常中餐,家常中餐,sit_down,8.09,人上人,4.7,5,1,311,0.3,false,false,true,https://fandan.app/r/wabi/
+251,tin-tin-11e,tin-tin-11e,Tin Tin,,11区,饺子·包子·生煎小吃,港式烧腊,sit_down,8.09,人上人,4.7,5,3,252,0.3,false,false,false,https://fandan.app/r/tin-tin-11e/
+252,restaurant-asian-wen-s-food,restaurant-asian-wen-s-food,Restaurant asian wen's food,,19区,综合家常中餐,综合家常中餐,sit_down,8.09,人上人,4.8,5,2,218,0.2,false,false,false,https://fandan.app/r/restaurant-asian-wen-s-food/
+253,au-ti-resto,au-ti-resto,Au Ti Resto,,17区,综合家常中餐,家常中餐,sit_down,8.08,人上人,5,,0,124,,false,false,false,https://fandan.app/r/au-ti-resto/
+254,yum,yum,Yum,,92 Montrouge,综合家常中餐,综合家常中餐,sit_down,8.07,人上人,4.6,5,6,748,0.4,false,false,false,https://fandan.app/r/yum/
+255,hui-lau-shan,hui-lau-shan,Hui Lau Shan,許留山,13区,奶茶·甜品·中式烘焙,港台糖水·甜品;早茶点心;港式烧腊,tea_dessert,8.07,人上人,4.7,4.89,9,704,0.19,false,false,false,https://fandan.app/r/hui-lau-shan/
+256,shan,shan,Shan,山城手作 nouille et salon de thé,3区,奶茶·甜品·中式烘焙,港台糖水·甜品,sit_down,8.07,人上人,4.7,5,5,361,0.3,false,false,false,https://fandan.app/r/shan/
+257,mian,mian,Mian!,,10区,面馆·粉面,小笼包·生煎;早茶点心,casual_noodle,8.07,人上人,4.8,5,8,139,0.2,false,true,false,https://fandan.app/r/mian/
+258,ubud,ubud,UBUD,,94 Vincennes,火锅·串串,火锅,sit_down,8.06,人上人,4.6,4,2,833,-0.6,false,false,false,https://fandan.app/r/ubud/
+259,kongfu-pate,kongfu-pate,Kongfu Pâte,KONGFU PATE 功夫刀削面 总店,2区,面馆·粉面,陕西/山西面食;手工水饺;手工面食,casual_noodle,8.06,人上人,4.7,4.25,10,755,-0.45,false,false,false,https://fandan.app/r/kongfu-pate/
+260,fou-lo,fou-lo,Fou Lo,,92 近郊,火锅·串串,早茶点心,sit_down,8.06,人上人,4.6,5,2,727,0.4,false,false,false,https://fandan.app/r/fou-lo/
+261,imperial-treasure,imperial-treasure,Imperial Treasure,,8区,综合家常中餐,小笼包·生煎,sit_down,8.06,人上人,4.6,4.36,7,694,-0.24,false,false,false,https://fandan.app/r/imperial-treasure/
+262,lim-s-kitchen,lim-s-kitchen,Lim's kitchen,,8区,川菜,经典川菜,sit_down,8.06,人上人,4.7,5,10,218,0.3,false,false,false,https://fandan.app/r/lim-s-kitchen/
+263,feel-ling-la-table,feel-ling-la-table,Feel Ling - La Table,Feel Ling精致广府菜,16区,粤菜·早茶点心,广式早茶点心;早茶点心;港式烧腊,sit_down,8.06,人上人,4.8,5,3,155,0.2,false,true,false,https://fandan.app/r/feel-ling-la-table/
+264,kongfu-pate-9e,kongfu-pate,Kongfu Pâte,KONGFU PATE 功夫刀削面老佛爷店,9区,面馆·粉面,陕西/山西面食;手工水饺;手工面食,casual_noodle,8.06,人上人,4.6,4.25,9,139,-0.35,false,false,false,https://fandan.app/r/kongfu-pate/
+265,tasty-nouilles,tasty-nouilles,Tasty Nouilles,,5区,面馆·粉面,手工拉面;手工面食,sit_down,8.05,人上人,4.6,4.41,5,1159,-0.19,false,false,false,https://fandan.app/r/tasty-nouilles/
+266,mandarin-dunois,mandarin-dunois,Mandarin Dunois,大中華酒樓,13区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼;小笼包·生煎;早茶点心,sit_down,8.05,人上人,4.6,4.96,11,513,0.36,false,false,false,https://fandan.app/r/mandarin-dunois/
+267,le-delice-nouille,le-delice-nouille,LE DELICE 香约小馆（焖面馆 Nouille）,LE DELICE 香约小馆（焖面馆 Nouille）,11区,面馆·粉面,小笼包·生煎;手工水饺,sit_down,8.05,人上人,4.9,5,7,80,0.1,false,true,false,https://fandan.app/r/le-delice-nouille/
+268,wing-heng,wing-heng,Wing Heng,,77 Lognes,综合家常中餐,综合家常中餐,sit_down,8.04,人上人,4.6,4.53,4,691,-0.07,false,false,false,https://fandan.app/r/wing-heng/
+269,chez-tonton,chez-tonton,Chez Tonton,,15区,东北菜,东北菜;沈阳家常菜,sit_down,8.04,人上人,4.8,4.35,2,225,-0.45,false,false,false,https://fandan.app/r/chez-tonton/
+270,nouilles-dans-le-vent,nouilles-dans-le-vent,"风闻有你, Nouilles dans le vent","风闻有你, Nouilles dans le vent",93 Bobigny,面馆·粉面,面馆,sit_down,8.04,人上人,4.9,5,6,130,0.1,false,true,false,https://fandan.app/r/nouilles-dans-le-vent/
+271,auciel-charonne,auciel,Auciel (Charonne),锅色天香(11区),11区,火锅·串串,自助·小火锅;烤串;麻辣香锅;火锅,sit_down,8.03,人上人,4.4,4.12,898,2407,-0.28,false,false,false,https://fandan.app/r/auciel/
+272,auciel-republique,auciel,Auciel (République),锅色天香(3区),10区,火锅·串串,自助·小火锅;烤串;麻辣香锅;火锅,sit_down,8.03,人上人,4.4,4.12,328,1746,-0.28,false,false,false,https://fandan.app/r/auciel/
+273,horiz,horiz,Horiz,,3区,川菜,北京烤鸭,sit_down,8.03,人上人,4.7,4,6,1008,-0.7,false,false,false,https://fandan.app/r/horiz/
+274,herb-tea,herb-tea,Herb-Tea 草本茶集,Herb-Tea 草本茶集,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.03,人上人,4.7,4.82,10,888,0.12,false,false,false,https://fandan.app/r/herb-tea/
+275,le-resto-des-amis,le-resto-des-amis,Le Resto des Amis,Resto des amis 友滋友味,15区,川菜,万州·炭火烤鱼;锅包肉·溜肉段;烤鱼,sit_down,8.03,人上人,4.6,4.84,12,409,0.24,false,false,false,https://fandan.app/r/le-resto-des-amis/
+276,alai-nouilles,alai-nouilles,Alai Nouilles,,15区,面馆·粉面,手工拉面;北京烤鸭;手工面食,casual_noodle,8.03,人上人,4.7,4.65,9,295,-0.05,false,false,false,https://fandan.app/r/alai-nouilles/
+277,trois-saveurs-chinese-fondue,trois-saveurs-chinese-fondue,Trois Saveurs Chinese Fondue,蜀宗三味老火锅,4区,火锅·串串,川渝老火锅;火锅,sit_down,8.02,人上人,4.3,4.32,84,1452,0.02,false,false,false,https://fandan.app/r/trois-saveurs-chinese-fondue/
+278,bao-bao,bao-bao,Bao Bao,,11区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;手工面食;火锅,casual_snack,8.02,人上人,4.6,4.95,4,613,0.35,false,false,false,https://fandan.app/r/bao-bao/
+279,panda-style,panda-style,Panda Style,,11区,饺子·包子·生煎小吃,手工水饺·锅贴;中式饼类小吃,sit_down,8.02,人上人,4.8,5,2,167,0.2,false,true,false,https://fandan.app/r/panda-style/
+280,la-maison-des-nouilles-8e,la-maison-des-nouilles,La Maison des Nouilles,,8区,面馆·粉面,面食·小吃,casual_noodle,8.01,人上人,4.5,4.13,6,1979,-0.37,false,false,false,https://fandan.app/r/la-maison-des-nouilles/
+281,les-raviolis-de-grand-mere,les-raviolis-de-grand-mere,Les Raviolis de Grand-Mère,北方小馆,9区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,casual_snack,8.01,人上人,4.6,4.49,2,623,-0.11,false,false,false,https://fandan.app/r/les-raviolis-de-grand-mere/
+282,my-best-tea-bubble-tea,my-best-tea-bubble-tea,My Best Tea - Bubble Tea,,94 Vitry-sur-Seine,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.01,人上人,4.8,,0,325,,false,false,false,https://fandan.app/r/my-best-tea-bubble-tea/
+283,partea,partea,Partea,,11区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,8.01,人上人,4.9,5,5,213,0.1,false,false,false,https://fandan.app/r/partea/
+284,la-maison-des-nouilles,la-maison-des-nouilles,La Maison des nouilles,,92 Montrouge,面馆·粉面,面食·小吃,casual_noodle,8.01,人上人,5,4.13,2,176,-0.87,false,false,false,https://fandan.app/r/la-maison-des-nouilles/
+285,baobar-marais-restaurant-chinois,baobar,BAOBAR MARAIS - Restaurant Chinois,,4区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,8,人上人,4.7,3.82,9,4630,-0.88,false,false,false,https://fandan.app/r/baobar/
+286,nouilles-fraiches,nouilles-fraiches,Nouilles Fraiches,,15区,面馆·粉面,面食·小吃,casual_noodle,8,人上人,4.6,4.28,4,706,-0.32,false,false,false,https://fandan.app/r/nouilles-fraiches/
+287,baobar-faubourg-restaurant-chinois,baobar,BAOBAR FAUBOURG - Restaurant chinois,,9区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,8,人上人,4.8,3.82,0,582,-0.98,false,false,false,https://fandan.app/r/baobar/
+288,mian-guan,mian-guan,Mian Guan,面馆 Belleville,20区,面馆·粉面,陕西/山西面食;手工面食,casual_noodle,7.99,人上人,4.6,4.48,5,1063,-0.12,false,false,false,https://fandan.app/r/mian-guan/
+289,xi-an,xi-an,Xi'an,,9区,西北·新疆菜,陕西西安菜;小笼包·生煎;手工面食,sit_down,7.99,人上人,4.6,4.32,9,534,-0.28,false,false,false,https://fandan.app/r/xi-an/
+290,jia-2-tea,jia-2-tea,JIA 2 TEA,,77 近郊,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,7.99,人上人,4.8,5,1,285,0.2,false,false,false,https://fandan.app/r/jia-2-tea/
+291,shu-yuan-trois-saveurs,shu-yuan-trois-saveurs,Shu Yuan Trois Saveurs,蜀园三味老火锅(2区),2区,火锅·串串,川渝老火锅;特色火锅;烤串;麻辣香锅,sit_down,7.98,人上人,4.5,5,11,3020,0.5,false,false,false,https://fandan.app/r/shu-yuan-trois-saveurs/
+292,le-palais-du-bonheur,le-palais-du-bonheur,Le Palais du Bonheur,,16区,综合家常中餐,综合家常中餐,sit_down,7.98,人上人,4.7,3.35,5,2691,-1.35,false,false,false,https://fandan.app/r/le-palais-du-bonheur/
+293,doriimu-9e,doriimu,Doriimu,多瑞姆,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.98,人上人,4.5,5,5,1429,0.5,false,false,false,https://fandan.app/r/doriimu/
+294,bubbleteacup,bubbleteacup,Bubbleteacup,,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.98,人上人,4.8,,0,515,,false,false,false,https://fandan.app/r/bubbleteacup/
+295,doriimu,doriimu,Doriimu,多瑞姆,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.98,人上人,4.7,5,5,441,0.3,false,false,false,https://fandan.app/r/doriimu/
+296,saveur-de-guizhou,saveur-de-guizhou,黔山 Saveur de Guizhou,黔山 Saveur de Guizhou,92 Levallois-Perret,云贵·广西菜,云南米线·滇菜;贵州酸汤·黔菜;米线·粉类,sit_down,7.98,人上人,4.9,5,7,75,0.1,false,true,false,https://fandan.app/r/saveur-de-guizhou/
+297,tiger-sugar-2e,tiger-sugar,Tiger Sugar,,2区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.97,人上人,4.7,3.88,5,4267,-0.82,false,false,false,https://fandan.app/r/tiger-sugar/
+298,sin-from-heaven,sin-from-heaven,Sin From Heaven,,11区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.97,人上人,4.7,,0,801,,false,false,false,https://fandan.app/r/sin-from-heaven/
+299,lychee,lychee,Lychee,,12区,川菜,江湖水煮·酸菜鱼;经典川菜,sit_down,7.97,人上人,4.6,4.71,5,681,0.11,false,false,false,https://fandan.app/r/lychee/
+300,momo-house,momo-house,MoMo House,,2区,饺子·包子·生煎小吃,馄饨·抄手,sit_down,7.97,人上人,4.6,,0,615,,false,false,false,https://fandan.app/r/momo-house/
+301,le-bon-moment,le-bon-moment,Le bon moment,,5区,奶茶·甜品·中式烘焙,中式烘焙·糕点,tea_dessert,7.96,人上人,4.6,5,9,786,0.4,false,false,false,https://fandan.app/r/le-bon-moment/
+302,xiang-mei-zi,xiang-mei-zi,Xiang Mei Zi,,13区,湘菜,长沙风味;火锅,sit_down,7.95,人上人,4.6,5,6,399,0.4,false,false,false,https://fandan.app/r/xiang-mei-zi/
+303,gongfu-raviolis,gongfu-raviolis,Gongfu Raviolis - 巴黎点心小屋,Gongfu Raviolis - 巴黎点心小屋,20区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,7.95,人上人,4.8,,0,182,,false,false,false,https://fandan.app/r/gongfu-raviolis/
+304,le-sing-chuen,le-sing-chuen,Le Sing Chuen,,92 近郊,综合家常中餐,家常中餐,sit_down,7.95,人上人,4.8,,0,143,,false,true,false,https://fandan.app/r/le-sing-chuen/
+305,l-atelier-des-nouilles,l-atelier-des-nouilles,L’Atelier des Nouilles,初次见面,6区,面馆·粉面,手工拉面;小笼包·生煎;早茶点心;手工面食,sit_down,7.94,人上人,4.6,5,7,331,0.4,false,false,false,https://fandan.app/r/l-atelier-des-nouilles/
+306,gourmets-gourmands,gourmets-gourmands,Gourmets Gourmands,,15区,综合家常中餐,家常中餐,sit_down,7.94,人上人,4.6,5,5,316,0.4,false,false,false,https://fandan.app/r/gourmets-gourmands/
+307,ttea,ttea,Ttea,,14区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.94,人上人,4.8,4,1,238,-0.8,false,false,false,https://fandan.app/r/ttea/
+308,restaurant-confluence,restaurant-confluence,Restaurant confluence,,11区,综合家常中餐,综合家常中餐,sit_down,7.94,人上人,4.8,5,1,181,0.2,false,false,false,https://fandan.app/r/restaurant-confluence/
+309,les-petites-cocottes-de-mian-fan,les-petites-cocottes-de-mian-fan,Les Petites Cocottes de Mian Fan,,9区,面馆·粉面,手工拉面;手工面食,sit_down,7.93,人上人,4.8,3.48,8,2984,-1.32,false,false,false,https://fandan.app/r/les-petites-cocottes-de-mian-fan/
+310,restaurant-sichuan-75009,restaurant-sichuan-75009,Restaurant Sichuan 川里川外,Restaurant Sichuan 川里川外,9区,川菜,江湖水煮·酸菜鱼;经典川菜;烤鱼,sit_down,7.93,人上人,4.4,4.1,677,1397,-0.3,false,false,false,https://fandan.app/r/restaurant-sichuan-75009/
+311,agatto,agatto,Agatto,,11区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,7.93,人上人,5,,0,673,,false,false,false,https://fandan.app/r/agatto/
+312,chez-guo,chez-guo,Chez Guo,,93 Noisy-le-Grand,综合家常中餐,北京烤鸭,sit_down,7.93,人上人,4.6,1,1,411,-3.6,false,false,false,https://fandan.app/r/chez-guo/
+313,fong-lai,fong-lai,Fong Lai,蓬莱,11区,综合家常中餐,早茶点心,sit_down,7.93,人上人,4.8,4.12,4,194,-0.68,false,false,false,https://fandan.app/r/fong-lai/
+314,lanthe,lanthe,LanThé 镧记,LanThé 镧记,17区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.92,人上人,5,5,5,527,0,false,false,false,https://fandan.app/r/lanthe/
+315,food-tea,food-tea,Food Tea,FOOD&TEA 食茶,5区,饺子·包子·生煎小吃,中式奶茶·茶饮,tea_dessert,7.92,人上人,5,5,5,410,0,false,false,false,https://fandan.app/r/food-tea/
+316,hong-bao-cantine-chinoise-la-defense,hong-bao-cantine-chinoise-la-defense,Hong Bao - Cantine Chinoise - La Défense,,92 近郊,面馆·粉面,陕西/山西面食;手工面食,sit_down,7.91,人上人,4.6,3.61,6,3947,-0.99,false,false,false,https://fandan.app/r/hong-bao-cantine-chinoise-la-defense/
+317,royal-plaisance,royal-plaisance,Royal Plaisance,,93 近郊,综合家常中餐,综合家常中餐,sit_down,7.91,人上人,4.6,,0,602,,false,false,false,https://fandan.app/r/royal-plaisance/
+318,boutique-yam-tcha,boutique-yam-tcha,Boutique yam'Tcha,,1区,饺子·包子·生煎小吃,早茶点心,sit_down,7.91,人上人,4.6,4.5,2,476,-0.1,false,false,false,https://fandan.app/r/boutique-yam-tcha/
+319,crazy-about-tea-75012,crazy-about-tea,Crazy About Tea,,12区,奶茶·甜品·中式烘焙,奶茶,tea_dessert,7.91,人上人,4.9,2.44,2,422,-2.46,false,false,false,https://fandan.app/r/crazy-about-tea/
+320,big-bowl-ramen,big-bowl-ramen,big bowl ramen大碗拉面,big bowl ramen大碗拉面,93 Montreuil,面馆·粉面,手工拉面;手工面食,sit_down,7.91,人上人,4.6,5,2,410,0.4,false,false,false,https://fandan.app/r/big-bowl-ramen/
+321,sweet-orchidee,sweet-orchidee,Sweet Orchidée,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.91,人上人,4.8,5,3,322,0.2,false,false,false,https://fandan.app/r/sweet-orchidee/
+322,l-arequier,l-arequier,L'Arequier,,14区,综合家常中餐,家常中餐,sit_down,7.91,人上人,4.8,5,3,269,0.2,false,false,false,https://fandan.app/r/l-arequier/
+323,aurore-asian-food,aurore-asian-food,Aurore Asian Food,,92 Issy-les-Moulineaux,综合家常中餐,烤串,sit_down,7.91,人上人,4.7,,0,209,,false,false,false,https://fandan.app/r/aurore-asian-food/
+324,bubble-tea-bar,bubble-tea-bar,Bubble tea bar,,92 Issy-les-Moulineaux,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.9,人上人,4.7,,0,402,,false,false,false,https://fandan.app/r/bubble-tea-bar/
+325,china-lee-levallois,china-lee-levallois,China lee Levallois,,92 Levallois-Perret,综合家常中餐,综合家常中餐,sit_down,7.9,人上人,4.6,,0,395,,false,false,false,https://fandan.app/r/china-lee-levallois/
+326,chao-patisserie,chao-patisserie,Chāo Pâtisserie 巴黎超.甜坊,Chāo Pâtisserie 巴黎超.甜坊,3区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,tea_dessert,7.9,人上人,5,5,5,281,0,false,false,false,https://fandan.app/r/chao-patisserie/
+327,l-infini,l-infini,L'INFINI 无限车轮饼,无限车轮饼,3区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,sit_down,7.9,人上人,4.8,5,5,224,0.2,false,false,false,https://fandan.app/r/l-infini/
+328,atelier-mala,atelier-mala,Atelier Mala,,20区,火锅·串串,家常中餐,sit_down,7.9,人上人,4.8,,0,160,,false,true,false,https://fandan.app/r/atelier-mala/
+329,freres-zhou,freres-zhou,Frères Zhou,,92 Boulogne-Billancourt,综合家常中餐,家常中餐,sit_down,7.89,人上人,4.6,5,3,489,0.4,false,false,false,https://fandan.app/r/freres-zhou/
+330,kungfu-nouilles,kungfu-nouilles,Kungfu Nouilles,,8区,面馆·粉面,地方特色面,sit_down,7.89,人上人,4.7,4.57,4,220,-0.13,false,false,false,https://fandan.app/r/kungfu-nouilles/
+331,miaou-mian,miaou-mian,有面儿 Miaou Mian,有面儿 Miaou Mian,5区,面馆·粉面,陕西/山西面食;地方特色面;手工面食,sit_down,7.89,人上人,4.7,4.71,5,180,0.01,false,false,false,https://fandan.app/r/miaou-mian/
+332,bund,bund,BUND,,2区,综合家常中餐,上海本帮菜,sit_down,7.89,人上人,4.8,4.47,5,139,-0.33,false,true,false,https://fandan.app/r/bund/
+333,duang-duang-75002-_h2j0,duang-duang-75002-_h2j0,Duang Duang 陳李記,Duang Duang 陳李記,2区,面馆·粉面,,casual_dining,7.89,人上人,4.9,5,4,76,0.1,false,true,false,https://fandan.app/r/duang-duang-75002-_h2j0/
+334,mwok-nouilles-chinoises,mwok-nouilles-chinoises,MWOK-Nouilles Chinoises,,11区,面馆·粉面,陕西/山西面食;手工面食,sit_down,7.88,人上人,4.9,5,3,68,0.1,false,true,false,https://fandan.app/r/mwok-nouilles-chinoises/
+335,nouilles-yaoji,nouilles-yaoji,Nouilles Yaoji,七彩云南幺鸡砂锅菜,2区,云贵·广西菜,云南米线·滇菜;米线·粉类,casual_noodle,7.87,人上人,4.6,4.29,5,369,-0.31,false,false,false,https://fandan.app/r/nouilles-yaoji/
+336,yibol,yibol,Yibol,,6区,面馆·粉面,手工拉面;手工面食,sit_down,7.86,人上人,4.8,3.59,8,1156,-1.21,false,false,false,https://fandan.app/r/yibol/
+337,yumie-yumie,yumie-yumie,Yumie-Yumie,,4区,综合家常中餐,综合家常中餐,sit_down,7.86,人上人,4.6,5,5,480,0.4,false,false,false,https://fandan.app/r/yumie-yumie/
+338,ke-tea,ke-tea,Ke Tea,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.86,人上人,4.9,5,3,129,0.1,false,false,false,https://fandan.app/r/ke-tea/
+339,totoro-bubble-house,totoro-bubble-house,Totoro Bubble House,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.85,人上人,4.7,4.57,5,531,-0.13,false,false,false,https://fandan.app/r/totoro-bubble-house/
+340,canting,canting,Canting,,9区,综合家常中餐,家常中餐,sit_down,7.85,人上人,4.8,,0,208,,false,false,false,https://fandan.app/r/canting/
+341,luthe-salon-de-the-bien-etre,luthe-salon-de-the-bien-etre,LUTHÉ 陸茶 | Salon de thé bien-être,LUTHÉ 陸茶 | Salon de thé bien-être,3区,奶茶·甜品·中式烘焙,奶茶,tea_dessert,7.85,人上人,5,5,5,148,0,false,false,false,https://fandan.app/r/luthe-salon-de-the-bien-etre/
+342,madame-guan,madame-guan,Madame Guan 关太•一家煎饼果子 奶茶店,Madame Guan 关太•一家煎饼果子 奶茶店,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.85,人上人,4.9,5,5,118,0.1,false,false,false,https://fandan.app/r/madame-guan/
+343,au-bonheur,au-bonheur,Au Bonheur,,9区,综合家常中餐,家常中餐,sit_down,7.84,人上人,4.6,5,1,374,0.4,false,false,false,https://fandan.app/r/au-bonheur/
+344,tea-fans,tea-fans,Tea Fans,将进茶,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品;中式烘焙·糕点,tea_dessert,7.84,人上人,4.7,4.54,5,300,-0.16,false,false,false,https://fandan.app/r/tea-fans/
+345,mandarin-courcelles,mandarin-courcelles,Mandarin Courcelles,,17区,综合家常中餐,综合家常中餐,sit_down,7.84,人上人,4.7,,0,171,,false,true,false,https://fandan.app/r/mandarin-courcelles/
+346,la-cuisine-d-eva,la-cuisine-d-eva,LA CUISINE D'EVA - 龙江手工饺子面,LA CUISINE D'EVA - 龙江手工饺子面,11区,饺子·包子·生煎小吃,手工水饺·锅贴,sit_down,7.84,人上人,4.7,5,7,136,0.3,false,true,false,https://fandan.app/r/la-cuisine-d-eva/
+347,sevenbus,sevenbus,Sevenbus,,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.83,人上人,4.7,4.33,5,866,-0.37,false,false,false,https://fandan.app/r/sevenbus/
+348,gutea,gutea,GuTea,,13区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,7.83,人上人,4.7,,0,411,,false,false,false,https://fandan.app/r/gutea/
+349,fouxing,fouxing,Fouxing,,5区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手,sit_down,7.83,人上人,4.6,5,5,366,0.4,false,false,false,https://fandan.app/r/fouxing/
+350,ma-cuisine-privee,ma-cuisine-privee,Ma Cuisine Privée,,92 Boulogne-Billancourt,川菜,江湖水煮·酸菜鱼;经典川菜;锅包肉·溜肉段,sit_down,7.83,人上人,4.7,4.83,5,191,0.13,false,false,false,https://fandan.app/r/ma-cuisine-privee/
+351,venue-75010,venue-75010,东北铁锅炖,东北铁锅炖,10区,东北菜,锅包肉·溜肉段;东北炖菜;东北烤串;烤串,sit_down,7.83,人上人,4.6,5,6,185,0.4,false,false,false,https://fandan.app/r/venue-75010/
+352,little-shao,little-shao,Little Shao,,8区,饺子·包子·生煎小吃,小笼包·生煎,sit_down,7.82,人上人,4.5,5,5,1071,0.5,false,false,false,https://fandan.app/r/little-shao/
+353,salabao,salabao,salabao - 老潼关肉夹馍 牛肉拉面,salabao - 老潼关肉夹馍 牛肉拉面,17区,饺子·包子·生煎小吃,手工水饺·锅贴;中式饼类小吃;馄饨·抄手;早茶点心,sit_down,7.82,人上人,4.7,4.56,6,144,-0.14,false,true,false,https://fandan.app/r/salabao/
+354,l-orient-d-or,l-orient-d-or,L'Orient d'Or,金东方湘菜,9区,湘菜,长沙风味;锅包肉·溜肉段;早茶点心;米线·粉类,sit_down,7.81,人上人,4.7,4.01,222,1118,-0.69,false,false,false,https://fandan.app/r/l-orient-d-or/
+355,la-ruelle-de-peipei,la-ruelle-de-peipei,La Ruelle de PeïPeï,食光,92 近郊,面馆·粉面,陕西/山西面食;手工面食;火锅,sit_down,7.81,人上人,4.7,5,1,161,0.3,false,true,false,https://fandan.app/r/la-ruelle-de-peipei/
+356,guchai,guchai,Guchaï,Guchai古茶,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.81,人上人,4.9,5,5,141,0.1,false,false,false,https://fandan.app/r/guchai/
+357,le-royal-china,le-royal-china,Le Royal China,大中国巴黎,3区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼;北京烤鸭;小笼包·生煎,sit_down,7.8,人上人,4.3,4.35,45,2520,0.05,false,false,false,https://fandan.app/r/le-royal-china/
+358,le-37m2,le-37m2,Le 37m²,,2区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.8,人上人,4.6,4.51,5,1448,-0.09,false,false,false,https://fandan.app/r/le-37m2/
+359,l-art-du-hot-pot,l-art-du-hot-pot,L'art du Hot Pot,哎呀麻呀麻辣烫 L’ art du hot pot,3区,麻辣烫·麻辣香锅,自选麻辣烫;火锅,sit_down,7.8,人上人,4.7,5,6,311,0.3,false,false,false,https://fandan.app/r/l-art-du-hot-pot/
+360,h-h-bubble-tea,h-h-bubble-tea,H&H bubble tea,,12区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.8,人上人,4.9,5,1,114,0.1,false,false,false,https://fandan.app/r/h-h-bubble-tea/
+361,liziba-chongqing-chicken-pot,liziba-liangshanji,Liziba Chongqing Chicken Pot,李子坝梁山鸡（老店）ChongQing Chicken Pot,9区,川菜,万州·炭火烤鱼;香辣干锅;烤鱼;火锅,sit_down,7.79,人上人,4.5,5,7,767,0.5,false,false,false,https://fandan.app/r/liziba-liangshanji/
+362,paris-yum,paris-yum,三羊开泰 Paris yum,三羊开泰 Paris yum,9区,综合家常中餐,综合家常中餐,sit_down,7.79,人上人,4.5,5,6,520,0.5,false,false,false,https://fandan.app/r/paris-yum/
+363,sunflower,sunflower,SunFlower,,15区,面馆·粉面,手工拉面;手工面食,sit_down,7.79,人上人,4.6,4.52,5,388,-0.08,false,false,false,https://fandan.app/r/sunflower/
+364,la-perle-de-dalian,la-perle-de-dalian,La Perle de Dalian,溢香居,11区,东北菜,锅包肉·溜肉段;东北炖菜,sit_down,7.79,人上人,4.5,4.1,61,263,-0.4,false,false,false,https://fandan.app/r/la-perle-de-dalian/
+365,lamian-latian,lamian-latian,Lamian Latian,,5区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点;手工面食,casual_noodle,7.78,人上人,4.8,3.55,4,651,-1.25,false,false,false,https://fandan.app/r/lamian-latian/
+366,nouille-vivante,nouille-vivante,Nouille Vivante,,2区,面馆·粉面,面食·小吃,casual_noodle,7.78,人上人,4.7,3.33,5,645,-1.37,false,false,false,https://fandan.app/r/nouille-vivante/
+367,yifang-fruit-tea-pyramides,yifang-fruit-tea-pyramides,YiFang Fruit Tea Pyramides,,1区,奶茶·甜品·中式烘焙,奶茶,tea_dessert,7.77,人上人,4.7,3.88,5,3924,-0.82,false,false,false,https://fandan.app/r/yifang-fruit-tea-pyramides/
+368,le-bonheur-de-chine,le-bonheur-de-chine,Le Bonheur de Chine,,92 近郊,京菜·北京烤鸭,北京烤鸭,sit_down,7.77,人上人,4.6,3.92,5,623,-0.68,false,false,false,https://fandan.app/r/le-bonheur-de-chine/
+369,apsara-chez-lili,apsara-chez-lili,Apsara - Chez Lili,,93 Montreuil,综合家常中餐,家常中餐,sit_down,7.77,人上人,4.8,,0,108,,false,false,false,https://fandan.app/r/apsara-chez-lili/
+370,manylann-tea,manylann-tea,Manylann Tea,,77 近郊,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.77,人上人,5,,0,101,,false,false,false,https://fandan.app/r/manylann-tea/
+371,le-lac-de-l-ouest,le-lac-de-l-ouest,Le Lac de l'Ouest,西湖老派川菜,3区,川菜,江湖水煮·酸菜鱼;经典川菜,sit_down,7.76,人上人,4.2,4.3,313,744,0.1,false,false,false,https://fandan.app/r/le-lac-de-l-ouest/
+372,retro,retro,Rétro,繁花 Salon de thé & Galerie,4区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.76,人上人,4.7,5,5,243,0.3,false,false,false,https://fandan.app/r/retro/
+373,chef-le-chat,chef-le-chat,Chef le Chat,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.76,人上人,4.8,5,3,163,0.2,false,false,false,https://fandan.app/r/chef-le-chat/
+374,chez-liqi,chez-liqi,Chez Liqi,,16区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,7.76,人上人,4.7,5,5,159,0.3,false,true,false,https://fandan.app/r/chez-liqi/
+375,anar-restaurant-ouighour,anar-restaurant-ouighour,Anar Restaurant Ouïghour,,9区,西北·新疆菜,新疆清真菜;烤串;米线·粉类,sit_down,7.76,人上人,4.7,4.4,5,151,-0.3,false,true,false,https://fandan.app/r/anar-restaurant-ouighour/
+376,le-panda,le-panda,Le Panda 熊猫打包店,Le Panda 熊猫打包店,92 近郊,综合家常中餐,综合家常中餐,sit_down,7.76,人上人,4.7,,0,143,,false,true,false,https://fandan.app/r/le-panda/
+377,aux-mandarins-de-belleville,aux-mandarins-de-belleville,Aux mandarins de Belleville,食全食美,19区,东北菜,东北烤串;烤串;小笼包·生煎,sit_down,7.75,人上人,4.6,3.82,8,938,-0.78,false,false,false,https://fandan.app/r/aux-mandarins-de-belleville/
+378,royal-etoile,royal-etoile,Royal Étoile,盐帮江湖,17区,川菜,经典川菜;川渝江湖菜,sit_down,7.75,人上人,4.5,5,5,558,0.5,false,false,false,https://fandan.app/r/royal-etoile/
+379,crea-tea,crea-tea,Crea tea,,12区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.75,人上人,4.7,5,5,402,0.3,false,false,false,https://fandan.app/r/crea-tea/
+380,yum-teahouse,yum-teahouse,Yum Teahouse,,14区,台湾菜,台湾家常·便当,sit_down,7.75,人上人,4.7,4.13,5,362,-0.57,false,false,false,https://fandan.app/r/yum-teahouse/
+381,delice-creadif,delice-creadif,DELICE CREADIF,巴黎美食,19区,川菜,江湖水煮·酸菜鱼,sit_down,7.75,人上人,4.2,4.7,78,271,0.5,false,false,false,https://fandan.app/r/delice-creadif/
+382,drima-grill,drima-grill,DRIMA GRILL,,93 Bobigny,综合家常中餐,综合家常中餐,sit_down,7.74,人上人,4.5,5,0,5611,0.5,false,false,false,https://fandan.app/r/drima-grill/
+383,boba-fruits,boba-fruits,Boba fruits,,15区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.74,人上人,4.7,,0,289,,false,false,false,https://fandan.app/r/boba-fruits/
+384,pavillon-de-jade,pavillon-de-jade,Pavillon de Jade,,6区,综合家常中餐,综合家常中餐,sit_down,7.74,人上人,4.8,5,5,92,0.2,false,true,false,https://fandan.app/r/pavillon-de-jade/
+385,yun,yun,Yún,Noodles ·望云,14区,云贵·广西菜,云南米线·滇菜;烤串;米线·粉类,sit_down,7.74,人上人,4.9,5,5,47,0.1,false,true,false,https://fandan.app/r/yun/
+386,tien-hiang,tien-hiang,Tien Hiang,,10区,综合家常中餐,综合家常中餐,sit_down,7.73,人上人,4.5,3.72,2,2324,-0.78,false,false,false,https://fandan.app/r/tien-hiang/
+387,le-grand-bol,le-grand-bol,Le Grand Bol,大碗江南海鲜,11区,上海·江浙本帮菜,浙江菜;江南海鲜,sit_down,7.73,人上人,4.6,4.84,5,536,0.24,false,false,false,https://fandan.app/r/le-grand-bol/
+388,le-mekong-clichy,le-mekong-clichy,Le Mékong Clichy,,92 Clichy,综合家常中餐,综合家常中餐,sit_down,7.73,人上人,4.7,5,1,263,0.3,false,false,false,https://fandan.app/r/le-mekong-clichy/
+389,venue-13,venue-13,江南·南京盐水鸭,江南·南京盐水鸭,13区,上海·江浙本帮菜,小笼包·生煎;米线·粉类,sit_down,7.73,人上人,4.6,5,5,187,0.4,false,false,false,https://fandan.app/r/venue-13/
+390,o-bol-d-or,o-bol-d-or,O'BOL D'OR,,94 Vitry-sur-Seine,火锅·串串,烤串,sit_down,7.72,人上人,4.6,,0,246,,false,false,false,https://fandan.app/r/o-bol-d-or/
+391,shun-lai,shun-lai,Shun Lai,,9区,综合家常中餐,早茶点心,sit_down,7.71,人上人,4.8,5,1,100,0.2,false,true,false,https://fandan.app/r/shun-lai/
+392,k13-hot-pot,k13-hot-pot,K13 hot pot,K13蜀一蜀二火锅,13区,火锅·串串,自助·小火锅;烤串;火锅,sit_down,7.7,人上人,4.5,4.12,5,1281,-0.38,false,false,false,https://fandan.app/r/k13-hot-pot/
+393,kok-ping,kok-ping,Kok Ping,,8区,综合家常中餐,家常中餐,sit_down,7.7,人上人,4.5,4.46,5,967,-0.04,false,false,false,https://fandan.app/r/kok-ping/
+394,au-soleil-levant,au-soleil-levant,Au Soleil Levant,,92 近郊,综合家常中餐,家常中餐,sit_down,7.7,人上人,4.5,,0,711,,false,false,false,https://fandan.app/r/au-soleil-levant/
+395,goutea,goutea,Goütea,,4区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.7,人上人,4.7,5,1,475,0.3,false,false,false,https://fandan.app/r/goutea/
+396,nouilles-ban-ban,nouilles-ban-ban,Nouilles Ban Ban,得闲嗦面,2区,面馆·粉面,特色粉面,sit_down,7.69,人上人,4.6,3.54,5,1140,-1.06,false,false,false,https://fandan.app/r/nouilles-ban-ban/
+397,au-bol-de-riz,au-bol-de-riz,Au Bol de Riz,,94 Saint-Mandé,综合家常中餐,综合家常中餐,sit_down,7.69,人上人,4.5,5,2,796,0.5,false,false,false,https://fandan.app/r/au-bol-de-riz/
+398,panda,panda,Panda,,18区,综合家常中餐,北京烤鸭,sit_down,7.69,人上人,4.7,4.67,6,520,-0.03,false,false,false,https://fandan.app/r/panda/
+399,panda-92000,panda,PANDA,,92 Nanterre,综合家常中餐,北京烤鸭,sit_down,7.69,人上人,4.1,4.67,0,98,0.57,false,false,false,https://fandan.app/r/panda/
+400,l-oisillon,l-oisillon,L'Oisillon,l’Oisillon 雛,11区,川菜,经典川菜,sit_down,7.69,待观察,5,5,1,41,0,false,false,false,https://fandan.app/r/l-oisillon/
+401,tea-ke-your-time,tea-ke-your-time,Tea’ke your time栖息甜品奶茶店,Tea’ke your time栖息甜品奶茶店,10区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.68,人上人,4.6,4.92,6,3858,0.32,false,false,false,https://fandan.app/r/tea-ke-your-time/
+402,mamasans,mamasans,Mamasans,,2区,台湾菜,台湾家常·便当,sit_down,7.68,人上人,4.8,3.98,2,103,-0.82,false,false,false,https://fandan.app/r/mamasans/
+403,chez-yang-878,chez-yang-878,Chez Yang 878,,94 近郊,综合家常中餐,家常中餐,sit_down,7.68,人上人,4.9,5,1,51,0.1,false,true,false,https://fandan.app/r/chez-yang-878/
+404,manger-a-la-maison,manger-a-la-maison,Manger à la maison 回家吃饭,Manger à la maison 回家吃饭,9区,川菜,经典川菜,sit_down,7.67,人上人,4.5,4.81,6,453,0.31,false,false,false,https://fandan.app/r/manger-a-la-maison/
+405,1995,1995,1995,,2区,综合家常中餐,奶茶·果茶,tea_dessert,7.67,人上人,4.5,4.33,55,406,-0.17,false,false,false,https://fandan.app/r/1995/
+406,le-jardin-des-phenix,le-jardin-des-phenix,Le Jardin des Phenix,,94 Vitry-sur-Seine,综合家常中餐,综合家常中餐,sit_down,7.67,人上人,4.7,,0,114,,false,true,false,https://fandan.app/r/le-jardin-des-phenix/
+407,elim,elim,Elim,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.66,人上人,4.9,5,2,77,0.1,false,false,false,https://fandan.app/r/elim/
+408,delices-de-qingdao,delices-de-qingdao,Délices de Qingdao,青岛美食屋,9区,鲁菜·山东菜,青岛胶东菜,sit_down,7.65,人上人,4.5,5,5,484,0.5,false,false,false,https://fandan.app/r/delices-de-qingdao/
+409,chacha-wonton,chacha-wonton,CHACHA WONTON 恰恰馄饨,CHACHA WONTON 恰恰馄饨,12区,饺子·包子·生煎小吃,馄饨·抄手,sit_down,7.65,人上人,4.7,5,4,114,0.3,false,true,false,https://fandan.app/r/chacha-wonton/
+410,nouilles-ceintures-poissonniere,nouilles-ceintures,Nouilles Ceintures Poissonnière,,9区,面馆·粉面,面馆,sit_down,7.64,人上人,4.6,3.59,6,1006,-1.01,false,false,false,https://fandan.app/r/nouilles-ceintures/
+411,mer-de-chine,mer-de-chine,Mer de Chine - 北海,北海酒家,13区,粤菜·早茶点心,粤菜海鲜酒楼,sit_down,7.64,人上人,4.5,4.93,9,532,0.43,false,false,false,https://fandan.app/r/mer-de-chine/
+412,nouilles-ceintures-75009,nouilles-ceintures,Nouilles Ceintures,,9区,面馆·粉面,面馆,sit_down,7.64,人上人,4.7,3.59,5,361,-1.11,false,false,false,https://fandan.app/r/nouilles-ceintures/
+413,nouilles-ceintures,nouilles-ceintures,Nouilles ceintures,,17区,面馆·粉面,面馆,casual_noodle,7.64,人上人,4.7,3.59,2,217,-1.11,false,false,false,https://fandan.app/r/nouilles-ceintures/
+414,boken,boken,Boken,,20区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.63,人上人,4.5,,0,2391,,false,false,false,https://fandan.app/r/boken/
+415,restaurant-issy-l-asie,restaurant-issy-l-asie,Restaurant Issy l'Asie,,92 Issy-les-Moulineaux,粤菜·早茶点心,综合家常中餐,sit_down,7.63,人上人,4.5,5,2,624,0.5,false,false,false,https://fandan.app/r/restaurant-issy-l-asie/
+416,chez-shan,chez-shan,Chez Shan,,92 近郊,综合家常中餐,综合家常中餐,sit_down,7.63,人上人,4.7,,0,224,,false,false,false,https://fandan.app/r/chez-shan/
+417,hitea,hitea,Hitea,,10区,东北菜,东北家常菜,sit_down,7.63,人上人,4.6,5,6,156,0.4,false,false,false,https://fandan.app/r/hitea/
+418,chez-janny,chez-janny,Chez Janny,,17区,综合家常中餐,烤串,sit_down,7.63,人上人,4.7,5,0,150,0.3,false,true,false,https://fandan.app/r/chez-janny/
+419,les-nouilles-de-jiangnan-75015-caohc,les-nouilles-de-jiangnan-75015-caohc,南京小食堂 Les nouilles De jiangnan,南京小食堂 Les nouilles De jiangnan,15区,面馆·粉面,陕西/山西面食;手工水饺;手工面食,casual_dining,7.62,人上人,4.5,4.33,5,748,-0.17,false,false,false,https://fandan.app/r/les-nouilles-de-jiangnan-75015-caohc/
+420,da-pai-dang,da-pai-dang,DA PAI DANG 大排档,DA PAI DANG 大排档,13区,川菜,江湖水煮·酸菜鱼;经典川菜;火锅,sit_down,7.62,人上人,4.5,5,8,371,0.5,false,false,false,https://fandan.app/r/da-pai-dang/
+421,au-comptoir-de-nouilles,au-comptoir-de-nouilles,Au Comptoir de Nouilles,,2区,面馆·粉面,面馆,sit_down,7.61,人上人,4.6,5,4,247,0.4,false,false,false,https://fandan.app/r/au-comptoir-de-nouilles/
+422,frost-june,frost-june,Frost June,,4区,综合家常中餐,综合家常中餐,sit_down,7.61,人上人,4.7,5,6,99,0.3,false,true,false,https://fandan.app/r/frost-june/
+423,phoenix-restaurant,phoenix-restaurant,Phoenix Restaurant,孔雀川菜,9区,川菜,江湖水煮·酸菜鱼;经典川菜;川渝江湖菜;火锅,sit_down,7.6,人上人,4.4,5,9,507,0.6,false,false,false,https://fandan.app/r/phoenix-restaurant/
+424,saveurs-de-printemps,saveurs-de-printemps,Saveurs de Printemps,,12区,综合家常中餐,综合家常中餐,sit_down,7.6,人上人,4.6,,0,293,,false,false,false,https://fandan.app/r/saveurs-de-printemps/
+425,chez-toye,chez-toye,Chez Toye,,2区,综合家常中餐,手工面食;米线·粉类,sit_down,7.59,人上人,4.5,5,5,719,0.5,false,false,false,https://fandan.app/r/chez-toye/
+426,jia-wei,jia-wei,Jia Wei,,12区,综合家常中餐,家常中餐,sit_down,7.59,人上人,4.6,4.84,4,207,0.24,false,false,false,https://fandan.app/r/jia-wei/
+427,les-longues-nouilles,les-longues-nouilles,Les Longues Nouilles,,11区,面馆·粉面,手工拉面;手工面食,casual_noodle,7.59,人上人,4.7,5,2,105,0.3,false,true,false,https://fandan.app/r/les-longues-nouilles/
+428,machi-machi-10e,machi-machi,Machi machi,,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.58,人上人,4.7,3.87,10,5349,-0.83,false,false,false,https://fandan.app/r/machi-machi/
+429,machi-machi,machi-machi,Machi machi,,2区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.58,人上人,4.7,3.87,10,5040,-0.83,false,false,false,https://fandan.app/r/machi-machi/
+430,machi-machi-printemps,machi-machi,machi machi Printemps,,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.58,人上人,4.8,3.87,10,3456,-0.93,false,false,false,https://fandan.app/r/machi-machi/
+431,genki,genki,Genki,元気,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,7.58,人上人,4.6,4.17,8,2698,-0.43,false,false,false,https://fandan.app/r/genki/
+432,machi-machi-13e,machi-machi,Machi machi,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.58,人上人,4.8,3.87,7,2587,-0.93,false,false,false,https://fandan.app/r/machi-machi/
+433,machi-machi-3e,machi-machi,Machi machi,,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.58,人上人,4.8,3.87,7,753,-0.93,false,false,false,https://fandan.app/r/machi-machi/
+434,tea-house,tea-house,Tea House,有间茶舍,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.58,人上人,4.5,4.14,38,702,-0.36,false,false,false,https://fandan.app/r/tea-house/
+435,l-autre-the,l-autre-the,L'Autre Thé,,11区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;中式烘焙·糕点,tea_dessert,7.58,人上人,4.7,,0,222,,false,false,false,https://fandan.app/r/l-autre-the/
+436,chongqing-noodles-75001-f2rwk,chongqing-noodles,Chongqing Noodles,,1区,面馆·粉面,地方特色面;烤串,casual_dining,7.57,人上人,4.6,3.82,4,3641,-0.78,false,false,false,https://fandan.app/r/chongqing-noodles/
+437,happy-nouilles,happy-nouilles,Happy Nouilles,开心面馆,3区,面馆·粉面,手工拉面;陕西/山西面食;手工水饺;手工面食,casual_noodle,7.57,人上人,4.4,4.58,5,2920,0.18,false,false,false,https://fandan.app/r/happy-nouilles/
+438,red-katz,red-katz,Red Katz,现代中餐,2区,综合家常中餐,小笼包·生煎,sit_down,7.57,人上人,4.5,4.22,5,757,-0.28,false,false,false,https://fandan.app/r/red-katz/
+439,chongqing-noodles,chongqing-noodles,Chongqing Noodles,,1区,面馆·粉面,地方特色面;烤串,sit_down,7.57,人上人,4.3,3.82,5,562,-0.48,false,false,false,https://fandan.app/r/chongqing-noodles/
+440,bubble-house,bubble-house,Bubble House,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.56,人上人,4.7,3.45,9,2608,-1.25,false,false,false,https://fandan.app/r/bubble-house/
+441,bolo-bolo-restaurant-hongkongais-paris,bolo-bolo-restaurant-hongkongais-paris,Bolo Bolo - Restaurant HongKongais Paris,,2区,港式烧腊·茶餐厅,港式茶餐厅;腊味煲仔饭,sit_down,7.56,人上人,4.6,3.46,5,2224,-1.14,false,false,false,https://fandan.app/r/bolo-bolo-restaurant-hongkongais-paris/
+442,le-lotus-imperial,le-lotus-imperial,Le Lotus Imperial,,92 Neuilly-sur-Seine,综合家常中餐,综合家常中餐,sit_down,7.56,人上人,4.5,5,1,2164,0.5,false,false,false,https://fandan.app/r/le-lotus-imperial/
+443,chapanda,chapanda,ChaPanda,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.56,人上人,4.6,4.13,5,800,-0.47,false,false,false,https://fandan.app/r/chapanda/
+444,chez-yong,chez-yong,Chez Yong 鼎鼎香,鼎鼎香,13区,综合家常中餐,家常中餐,sit_down,7.56,人上人,4.5,4.59,5,609,0.09,false,false,false,https://fandan.app/r/chez-yong/
+445,maison-nouilles,maison-nouilles,Maison Nouilles,,11区,面馆·粉面,手工拉面;手工面食,casual_noodle,7.56,人上人,4.5,4.81,4,531,0.31,false,false,false,https://fandan.app/r/maison-nouilles/
+446,l-osmanthe,l-osmanthe,L'Osmanthe,,12区,奶茶·甜品·中式烘焙,奶茶,tea_dessert,7.56,人上人,4.6,4.82,5,493,0.22,false,false,false,https://fandan.app/r/l-osmanthe/
+447,chongqing-cuisine,chongqing-cuisine,Chongqing Cuisine川厨川味,Chongqing Cuisine川厨川味,9区,川菜,经典川菜,sit_down,7.56,人上人,4.5,4.9,6,422,0.4,false,false,false,https://fandan.app/r/chongqing-cuisine/
+448,mian-mian,mian-mian,Mian Mian,,15区,面馆·粉面,手工拉面;手工面食,casual_noodle,7.55,人上人,4.6,5,5,201,0.4,false,false,false,https://fandan.app/r/mian-mian/
+449,chez-nouilles,chez-nouilles,Chez Nouilles,,11区,面馆·粉面,特色粉面,casual_noodle,7.54,人上人,4.5,5,0,671,0.5,false,false,false,https://fandan.app/r/chez-nouilles/
+450,delices-lepic,delices-lepic,Délices Lepic,,18区,综合家常中餐,综合家常中餐,sit_down,7.53,人上人,4.5,4.13,5,1127,-0.37,false,false,false,https://fandan.app/r/delices-lepic/
+451,petite-cantine,petite-cantine,Petite Cantine,,7区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,7.53,人上人,4.9,5,5,71,0.1,false,false,false,https://fandan.app/r/petite-cantine/
+452,lac-de-l-ouest,lac-de-l-ouest,Lac de l'Ouest,,5区,综合家常中餐,综合家常中餐,sit_down,7.52,人上人,4.7,2,2,397,-2.7,false,false,false,https://fandan.app/r/lac-de-l-ouest/
+453,palais-d-orleans,palais-d-orleans,Palais d'Orléans,,14区,综合家常中餐,家常中餐,sit_down,7.52,人上人,4.6,5,4,201,0.4,false,false,false,https://fandan.app/r/palais-d-orleans/
+454,maison-guo,maison-guo,Maison Guo,郭氏夫妻肺片,15区,川菜,江湖水煮·酸菜鱼;经典川菜,sit_down,7.52,人上人,4.7,4.85,8,114,0.15,false,true,false,https://fandan.app/r/maison-guo/
+455,le-grand-aigle,le-grand-aigle,Le Grand Aigle,,93 近郊,综合家常中餐,综合家常中餐,sit_down,7.51,人上人,4.4,4,1,5379,-0.4,false,false,false,https://fandan.app/r/le-grand-aigle/
+456,mr-chow,mr-chow,Mr Chow,,14区,面馆·粉面,小笼包·生煎,sit_down,7.51,人上人,4.7,2.13,3,2009,-2.57,false,false,false,https://fandan.app/r/mr-chow/
+457,little-7-tea,little-7-tea,Little 7 Tea,,4区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.51,人上人,4.8,3.68,2,148,-1.12,false,false,false,https://fandan.app/r/little-7-tea/
+458,j-suis-la,j-suis-la,J'suis là,,11区,综合家常中餐,烤串;小笼包·生煎,sit_down,7.5,人上人,4.6,3.44,5,703,-1.16,false,false,false,https://fandan.app/r/j-suis-la/
+459,chez-line,chez-line,Chez Line,,7区,综合家常中餐,综合家常中餐,sit_down,7.5,人上人,4.9,,0,39,,false,true,false,https://fandan.app/r/chez-line/
+460,runxinyuan,runxinyuan,Runxinyuan,润心缘,15区,综合家常中餐,家常中餐,sit_down,7.5,人上人,4.9,5,5,39,0.1,false,true,false,https://fandan.app/r/runxinyuan/
+461,tian-xiang-ge-saveurs-wuthentiques,tian-xiang-ge-saveurs-wuthentiques,TIAN XIANG GE Saveurs WUthentiques,,94 Gentilly,综合家常中餐,西北,sit_down,7.5,待观察,5,,0,28,,false,false,false,https://fandan.app/r/tian-xiang-ge-saveurs-wuthentiques/
+462,whale-tea,whale-tea,Whale Tea,,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.49,人上人,4.7,5,3,183,0.3,false,false,false,https://fandan.app/r/whale-tea/
+463,cam-ly-49-93300--twy8,cam-ly-49-93300--twy8,Cam Ly 49,,93 Aubervilliers,火锅·串串,,casual_dining,7.49,人上人,4.8,,0,55,,false,true,false,https://fandan.app/r/cam-ly-49-93300--twy8/
+464,han-shi-fang,han-shi-fang,Han Shi Fang,,10区,奶茶·甜品·中式烘焙,港台糖水·甜品;烤串;火锅,tea_dessert,7.48,人上人,4.5,4,321,2012,-0.5,false,false,false,https://fandan.app/r/han-shi-fang/
+465,teayammi,teayammi,TeaYammi,,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.48,人上人,4.5,4.3,5,1258,-0.2,false,false,false,https://fandan.app/r/teayammi/
+466,mandarin-pontault-77340-qkwiy,mandarin-pontault-77340-qkwiy,Mandarin Pontault,,77 近郊,综合家常中餐,,casual_dining,7.48,人上人,4.6,,0,147,,false,false,false,https://fandan.app/r/mandarin-pontault-77340-qkwiy/
+467,sanmao-75019-mg-5w,sanmao-75019-mg-5w,sanmao 三毛,sanmao 三毛,19区,综合家常中餐,,casual_dining,7.48,人上人,4.9,4.43,5,53,-0.47,false,false,false,https://fandan.app/r/sanmao-75019-mg-5w/
+468,chez-haki,chez-haki,CHEZ HAKI,,8区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,7.47,人上人,4.7,2.58,3,912,-2.12,false,false,false,https://fandan.app/r/chez-haki/
+469,les-5-saisons,les-5-saisons,Les 5 Saisons,,13区,综合家常中餐,家常中餐,sit_down,7.47,人上人,4.6,5,1,159,0.4,false,false,false,https://fandan.app/r/les-5-saisons/
+470,ben-long,ben-long,Ben Long,,10区,综合家常中餐,综合家常中餐,sit_down,7.47,人上人,4.7,,0,126,,false,true,false,https://fandan.app/r/ben-long/
+471,chef-ravioli,chef-ravioli,Chef Ravioli,,2区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;手工水饺,casual_snack,7.46,人上人,4.6,3.59,5,409,-1.01,false,false,false,https://fandan.app/r/chef-ravioli/
+472,madame-piment,madame-piment,Madame Piment,成都厨房,9区,川菜,米线·粉类;火锅,sit_down,7.46,人上人,4.2,4.22,116,347,0.02,false,false,false,https://fandan.app/r/madame-piment/
+473,zaoka,zaoka,Zaoka,,5区,台湾菜,台湾菜,sit_down,7.45,人上人,4.6,5,2,186,0.4,false,false,false,https://fandan.app/r/zaoka/
+474,restaurant-bayan,restaurant-bayan,Restaurant Bayan,,4区,川菜,经典川菜;北京烤鸭;烤鱼,sit_down,7.44,NPC,4.4,4.42,7,969,0.02,false,false,false,https://fandan.app/r/restaurant-bayan/
+475,coco-lafayette,coco-lafayette,Coco Lafayette,,9区,台湾菜,台湾家常·便当,sit_down,7.44,NPC,4.6,4.09,5,245,-0.51,false,false,false,https://fandan.app/r/coco-lafayette/
+476,asia-gourmets,asia-gourmets,Asia Gourmets,,15区,综合家常中餐,综合家常中餐,sit_down,7.43,NPC,4.5,5,1,410,0.5,false,false,false,https://fandan.app/r/asia-gourmets/
+477,la-tour-de-jade,la-tour-de-jade,La Tour de Jade,,2区,综合家常中餐,家常中餐,sit_down,7.43,NPC,4.5,,0,364,,false,false,false,https://fandan.app/r/la-tour-de-jade/
+478,tree-tea,tree-tea,Tree Tea,树茶,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.43,NPC,4.5,4.13,86,416,-0.37,false,false,false,https://fandan.app/r/tree-tea/
+479,shinjuku,shinjuku,Shinjuku,,94 Ivry-sur-Seine,综合家常中餐,综合家常中餐,sit_down,7.41,NPC,4.4,4.72,5,3031,0.32,false,false,false,https://fandan.app/r/shinjuku/
+480,red-dumpling-saint-germain,red-dumpling-saint-germain,RED DUMPLING Saint-Germain,,6区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手,sit_down,7.4,NPC,4.5,5,1,375,0.5,false,false,false,https://fandan.app/r/red-dumpling-saint-germain/
+481,panda-geant,panda-geant,Panda Géant,大熊猫快餐,92 Issy-les-Moulineaux,综合家常中餐,综合家常中餐,sit_down,7.4,NPC,4.5,4.5,5,304,0,false,false,false,https://fandan.app/r/panda-geant/
+482,red-fafa,red-fafa,Red Fafa,,10区,综合家常中餐,家常中餐,sit_down,7.4,NPC,4.5,5,5,267,0.5,false,false,false,https://fandan.app/r/red-fafa/
+483,venue-15,venue-15,一碗拉面,一碗拉面,9区,面馆·粉面,手工拉面;手工面食,sit_down,7.38,NPC,4.4,5,5,660,0.6,false,false,false,https://fandan.app/r/venue-15/
+484,pink-bubbles,pink-bubbles,Pink bubbles,,15区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.38,NPC,4.7,5,5,164,0.3,false,false,false,https://fandan.app/r/pink-bubbles/
+485,royal-tching-tao,royal-tching-tao,Royal Tching Tao,,12区,综合家常中餐,火锅,sit_down,7.38,NPC,4.6,5,1,135,0.4,false,false,false,https://fandan.app/r/royal-tching-tao/
+486,pink-bubbles-idf,pink-bubbles,Pink Bubbles,,92 Boulogne-Billancourt,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.38,NPC,4.6,5,0,65,0.4,false,false,false,https://fandan.app/r/pink-bubbles/
+487,ji-bai-he,ji-bai-he,Ji Bai He,吉百合饺子馆,15区,饺子·包子·生煎小吃,手工水饺·锅贴;锅包肉·溜肉段,casual_snack,7.37,NPC,4.5,3.82,5,693,-0.68,false,false,false,https://fandan.app/r/ji-bai-he/
+488,panda-bowls-la-vache-noire,panda-bowls-la-vache-noire,PANDA BOWLS La Vache Noire,,94 Arcueil,综合家常中餐,综合家常中餐,sit_down,7.37,NPC,4.6,,0,164,,false,false,false,https://fandan.app/r/panda-bowls-la-vache-noire/
+489,la-petite-cuisine,la-petite-cuisine,La Petite Cuisine 扬州小厨房,La Petite Cuisine 扬州小厨房,8区,上海·江浙本帮菜,上海本帮菜;江浙杭帮菜,sit_down,7.37,NPC,4.6,4.37,5,141,-0.23,false,false,false,https://fandan.app/r/la-petite-cuisine/
+490,madame-fan,madame-fan,Madame Fan,,17区,综合家常中餐,家常中餐,sit_down,7.36,NPC,4.5,3.38,5,1833,-1.12,false,false,false,https://fandan.app/r/madame-fan/
+491,bubble-tea-dau-b,bubble-tea-dau-b,Bubble Tea Dau B,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.36,NPC,4.6,5,1,493,0.4,false,false,false,https://fandan.app/r/bubble-tea-dau-b/
+492,patisserie-rendez-vous-sucre,patisserie-rendez-vous-sucre,Pâtisserie Rendez-vous sucré,圆圆蛋糕坊,11区,奶茶·甜品·中式烘焙,中式烘焙·糕点,tea_dessert,7.36,NPC,4.9,4.2,10,77,-0.7,false,false,false,https://fandan.app/r/patisserie-rendez-vous-sucre/
+493,tutu,tutu,Tutu,小馆,11区,综合家常中餐,烤串,sit_down,7.35,NPC,4.6,3.77,5,338,-0.83,false,false,false,https://fandan.app/r/tutu/
+494,l-art-des-nouilles,l-art-des-nouilles,L'Art des Nouilles,l'art des nouillles 面宴,3区,面馆·粉面,手工水饺,casual_noodle,7.35,NPC,4.6,4.25,5,155,-0.35,false,false,false,https://fandan.app/r/l-art-des-nouilles/
+495,2ne1-to-any-one,2ne1-to-any-one,2Ne1 To any one,,15区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.34,NPC,4.6,4.17,5,362,-0.43,false,false,false,https://fandan.app/r/2ne1-to-any-one/
+496,bang-king,bang-king,Bang King,,92 Issy-les-Moulineaux,综合家常中餐,家常中餐,sit_down,7.34,NPC,4.5,,0,254,,false,false,false,https://fandan.app/r/bang-king/
+497,goku-restaurant-asiatique-burgers-paris-republiq,goku-restaurant-asiatique-burgers-paris-republiq,Goku | Restaurant Asiatique & Burgers | Paris République Marais,,3区,火锅·串串,火锅,sit_down,7.33,NPC,4.4,,0,2322,,false,false,false,https://fandan.app/r/goku-restaurant-asiatique-burgers-paris-republiq/
+498,sereni-the-paris-yinlu,sereni-the-paris-yinlu,Séréni'Thé Paris 隐庐 YinLu,Séréni'Thé Paris 隐庐 YinLu,8区,综合家常中餐,综合家常中餐,sit_down,7.33,NPC,4.7,3.45,5,240,-1.25,false,false,false,https://fandan.app/r/sereni-the-paris-yinlu/
+499,restaurant-sichuan-cuisine-de-chong-qing,restaurant-sichuan-cuisine-de-chong-qing,Restaurant Sichuan - Cuisine de Chong Qing (海納百川),Restaurant Sichuan - Cuisine de Chong Qing (海納百川),9区,川菜,江湖水煮·酸菜鱼;经典川菜;北京烤鸭,sit_down,7.33,NPC,4.5,4.37,6,199,-0.13,false,false,false,https://fandan.app/r/restaurant-sichuan-cuisine-de-chong-qing/
+500,venue-75006,venue-75006,食味真火,食味真火,6区,东北菜,锅包肉·溜肉段;东北家常菜;东北烤串;烤串,sit_down,7.32,NPC,4.4,5,7,210,0.6,false,false,false,https://fandan.app/r/venue-75006/
+501,rice-noodle,rice-noodle,Rice & Noodle,,6区,面馆·粉面,面食·小吃,casual_noodle,7.32,NPC,4.5,4.73,6,181,0.23,false,false,false,https://fandan.app/r/rice-noodle/
+502,sun-the,sun-the,Sun Thé,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.32,NPC,4.7,,0,105,,false,false,false,https://fandan.app/r/sun-the/
+503,restaurant-hibar-bar-brasserie,restaurant-hibar-bar-brasserie,Restaurant Hibar (嗨锅) Bar brasserie,Restaurant Hibar (嗨锅) Bar brasserie,77 Bussy-Saint-Georges,火锅·串串,自助·小火锅;早茶点心;手工面食;火锅,sit_down,7.3,NPC,4.4,4.93,5,498,0.53,false,false,false,https://fandan.app/r/restaurant-hibar-bar-brasserie/
+504,chez-wang,chez-wang,Chez Wang,,11区,综合家常中餐,手工水饺,sit_down,7.3,NPC,4.5,4.76,5,294,0.26,false,false,false,https://fandan.app/r/chez-wang/
+505,cinq-bonheurs,cinq-bonheurs,Cinq Bonheurs,,92 Boulogne-Billancourt,综合家常中餐,综合家常中餐,sit_down,7.3,NPC,4.7,,0,69,,false,false,false,https://fandan.app/r/cinq-bonheurs/
+506,siu-yu,siu-yu,Siu Yu,,15区,综合家常中餐,家常中餐,sit_down,7.29,NPC,4.5,5,5,254,0.5,false,false,false,https://fandan.app/r/siu-yu/
+507,asie-douceur,asie-douceur,Asie Douceur,,94 Vincennes,综合家常中餐,家常中餐,sit_down,7.29,NPC,4.5,,0,250,,false,false,false,https://fandan.app/r/asie-douceur/
+508,afa,afa,AFA,阿发餐馆,93 Aubervilliers,综合家常中餐,综合家常中餐,sit_down,7.29,NPC,4.6,4.34,5,110,-0.26,false,false,false,https://fandan.app/r/afa/
+509,aux-bonheurs,aux-bonheurs,Aux bonheurs,,12区,综合家常中餐,家常中餐,sit_down,7.29,NPC,4.6,,0,105,,false,false,false,https://fandan.app/r/aux-bonheurs/
+510,26-belleville,26-belleville,26 Belleville,乐云餐馆,20区,综合家常中餐,家常中餐,sit_down,7.29,NPC,4.7,4.56,3,83,-0.14,false,true,false,https://fandan.app/r/26-belleville/
+511,le-celeste-gourmand,le-celeste-gourmand,Le Céleste Gourmand,福来居,4区,湘菜,湘菜,sit_down,7.28,NPC,4.3,4.01,108,589,-0.29,false,false,false,https://fandan.app/r/le-celeste-gourmand/
+512,kitchen-story-75003-0rpds,kitchen-story-75003-0rpds,Kitchen Story,,3区,综合家常中餐,,casual_dining,7.28,NPC,4.5,4.84,5,236,0.34,false,false,false,https://fandan.app/r/kitchen-story-75003-0rpds/
+513,maison-zheng,maison-zheng,Maison Zheng,大郑,10区,综合家常中餐,北京烤鸭,sit_down,7.28,NPC,4.5,4.52,2,225,0.02,false,false,false,https://fandan.app/r/maison-zheng/
+514,le-te,le-te,Le Tê,,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.27,NPC,4.6,3.13,3,493,-1.47,false,false,false,https://fandan.app/r/le-te/
+515,dinghuohuo-canteen-guy-moquet,dinghuohuo-canteen-guy-moquet,Dinghuohuo Canteen – Guy Môquet,,18区,综合家常中餐,综合家常中餐,sit_down,7.27,NPC,4.5,,0,388,,false,false,false,https://fandan.app/r/dinghuohuo-canteen-guy-moquet/
+516,red-dragon-laiyiwan,red-dragon-laiyiwan,Red Dragon 来一碗 LAIYIWAN,Red Dragon 来一碗 LAIYIWAN,92 近郊,综合家常中餐,综合家常中餐,sit_down,7.27,NPC,4.5,3.9,2,325,-0.6,false,false,false,https://fandan.app/r/red-dragon-laiyiwan/
+517,festin-de-chine,festin-de-chine,Festin de Chine,,10区,综合家常中餐,烤串;早茶点心,sit_down,7.27,NPC,4.5,5,5,223,0.5,false,false,false,https://fandan.app/r/festin-de-chine/
+518,festin-de-chine-idf,festin-de-chine,Festin de chine,,93 Saint-Ouen,综合家常中餐,烤串;早茶点心,sit_down,7.27,NPC,4.5,5,0,130,0.5,false,false,false,https://fandan.app/r/festin-de-chine/
+519,wenzhou-la-cantine-chinoise,wenzhou-la-cantine-chinoise,WENZHOU La Cantine Chinoise,,20区,温州·福建·潮汕菜,温州风味,sit_down,7.26,NPC,4.4,4.06,5,1284,-0.34,false,false,false,https://fandan.app/r/wenzhou-la-cantine-chinoise/
+520,blue-tea,blue-tea,Blue Tea,,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.26,NPC,4.9,3.46,10,597,-1.44,false,false,false,https://fandan.app/r/blue-tea/
+521,koi-the-petits-champs,koi-the-petits-champs,KOI Thé Petits Champs,,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.26,NPC,4.6,4.61,5,222,0.01,false,false,false,https://fandan.app/r/koi-the-petits-champs/
+522,dao,dao,Dao,道餐廳,13区,川菜,江湖水煮·酸菜鱼;经典川菜;川渝江湖菜;麻辣香锅,sit_down,7.25,NPC,4.3,5,7,965,0.7,false,false,false,https://fandan.app/r/dao/
+523,chez-tante,chez-tante,Chez Tante姨家面馆,Chez Tante姨家面馆,5区,面馆·粉面,地方特色面;小笼包·生煎,sit_down,7.25,NPC,4.7,3.69,5,268,-1.01,false,false,false,https://fandan.app/r/chez-tante/
+524,wei,wei,Wei,,92 Neuilly-sur-Seine,综合家常中餐,家常中餐,sit_down,7.25,NPC,4.6,5,3,94,0.4,false,false,false,https://fandan.app/r/wei/
+525,restaurant-nie-de-bonheur,restaurant-nie-de-bonheur,Restaurant Nie de Bonheur,Nie de bonheur 煮烤官,10区,综合家常中餐,烤串;锅包肉·溜肉段,sit_down,7.22,NPC,4.6,3.82,5,186,-0.78,false,false,false,https://fandan.app/r/restaurant-nie-de-bonheur/
+526,best-tofu,best-tofu,Best Tofu,董氏豆腐坊,10区,饺子·包子·生煎小吃,豆浆油条;豆腐脑;中式早餐,casual_snack,7.21,NPC,4.4,3.83,5,1637,-0.57,false,false,false,https://fandan.app/r/best-tofu/
+527,bobo-paris-bubble-tea,bobo-paris-bubble-tea,Bobo Paris Bubble Tea,,2区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.21,NPC,4.5,,0,386,,false,false,false,https://fandan.app/r/bobo-paris-bubble-tea/
+528,eurasia,eurasia,Eurasia,,92 近郊,综合家常中餐,烤串,sit_down,7.21,NPC,4.5,,0,187,,false,false,false,https://fandan.app/r/eurasia/
+529,au-bon-coin-asiatique,au-bon-coin-asiatique,AU BON COIN ASIATIQUE,,92 Boulogne-Billancourt,综合家常中餐,综合家常中餐,sit_down,7.21,NPC,4.6,5,1,99,0.4,false,false,false,https://fandan.app/r/au-bon-coin-asiatique/
+530,mei-wei,mei-wei,Mei Wei,,92 Montrouge,综合家常中餐,家常中餐,sit_down,7.2,NPC,4.7,,0,57,,false,true,false,https://fandan.app/r/mei-wei/
+531,jiaozi,jiaozi,Jiaozi,,11区,饺子·包子·生煎小吃,手工水饺·锅贴,casual_snack,7.19,NPC,4.6,3.04,3,281,-1.56,false,false,false,https://fandan.app/r/jiaozi/
+532,villa-de-noisiel,villa-de-noisiel,Villa de Noisiel,,77 Noisiel,综合家常中餐,综合家常中餐,sit_down,7.18,NPC,4.4,4.88,5,475,0.48,false,false,false,https://fandan.app/r/villa-de-noisiel/
+533,le-pavillon-celeste,le-pavillon-celeste,Le Pavillon Céleste,,94 Charenton-le-Pont,综合家常中餐,家常中餐,sit_down,7.18,NPC,4.4,5,3,464,0.6,false,false,false,https://fandan.app/r/le-pavillon-celeste/
+534,hong-foc,hong-foc,Hong Foc,,94 Créteil,综合家常中餐,家常中餐,sit_down,7.18,NPC,4.5,,0,135,,false,false,false,https://fandan.app/r/hong-foc/
+535,yi-fang-tea-13e,yi-fang-tea,Yi Fang Tea,一芳水果茶,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.17,NPC,4.9,3.46,10,7100,-1.44,false,false,false,https://fandan.app/r/yi-fang-tea/
+536,dragon-wok,dragon-wok,Dragon Wok,,19区,火锅·串串,自助·小火锅;烤串,sit_down,7.17,NPC,4.4,4.5,2,3681,0.1,false,false,false,https://fandan.app/r/dragon-wok/
+537,yi-fang-tea-6e,yi-fang-tea,Yi Fang Tea,一芳水果茶,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.17,NPC,4.8,3.46,10,2347,-1.34,false,false,false,https://fandan.app/r/yi-fang-tea/
+538,yi-fang-tea-1e,yi-fang-tea,Yi Fang Tea,一芳水果茶,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.17,NPC,4.5,3.46,8,1693,-1.04,false,false,false,https://fandan.app/r/yi-fang-tea/
+539,chatime,chatime,Chatime,日出茶太,15区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.17,NPC,4.6,4.5,5,1213,-0.1,false,false,false,https://fandan.app/r/chatime/
+540,sinorama,sinorama,Sinorama,大家乐,13区,港式烧腊·茶餐厅,港式烧腊;港式茶餐厅;腊味煲仔饭;手工水饺,sit_down,7.17,NPC,4.3,4.08,150,1301,-0.22,false,false,false,https://fandan.app/r/sinorama/
+541,chatime-13e,chatime,Chatime,日出茶太,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.17,NPC,4.2,4.5,5,1143,0.3,false,false,false,https://fandan.app/r/chatime/
+542,delice-house,delice-house,Delice House,,4区,综合家常中餐,家常中餐,sit_down,7.17,NPC,4.4,5,2,381,0.6,false,false,false,https://fandan.app/r/delice-house/
+543,chatime-6e,chatime,Chatime,日出茶太,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.17,NPC,4.7,4.5,5,337,-0.2,false,false,false,https://fandan.app/r/chatime/
+544,yi-fang-tea-5e,yi-fang-tea,Yi Fang Tea,一芳水果茶,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,7.17,NPC,4.8,3.46,2,163,-1.34,false,false,false,https://fandan.app/r/yi-fang-tea/
+545,la-muraille-du-phenix-5e,la-muraille-du-phenix,La Muraille du Phénix,金凤城,5区,综合家常中餐,家常中餐,sit_down,7.16,NPC,4.6,4.05,5,714,-0.55,false,false,false,https://fandan.app/r/la-muraille-du-phenix/
+546,cheval-d-or,cheval-d-or,Cheval d'Or,,19区,综合家常中餐,北京烤鸭;早茶点心,sit_down,7.16,NPC,4.4,4,1,592,-0.4,false,false,false,https://fandan.app/r/cheval-d-or/
+547,la-muraille-du-phenix,la-muraille-du-phenix,La Muraille Du Phénix,金凤城,92 近郊,综合家常中餐,家常中餐,sit_down,7.16,NPC,4.1,4.05,0,325,-0.05,false,false,false,https://fandan.app/r/la-muraille-du-phenix/
+548,meet-fresh-paris,meet-fresh-paris,MEET FRESH Paris,,9区,奶茶·甜品·中式烘焙,港台糖水·甜品,tea_dessert,7.16,NPC,4.5,4.32,5,296,-0.18,false,false,false,https://fandan.app/r/meet-fresh-paris/
+549,villa-de-chine,villa-de-chine,Villa de Chine,,92 近郊,综合家常中餐,家常中餐,sit_down,7.16,NPC,4.5,,0,223,,false,false,false,https://fandan.app/r/villa-de-chine/
+550,nouilles-du-bonheur,nouilles-du-bonheur,Nouilles du bonheur,,5区,面馆·粉面,手工拉面;手工面食,sit_down,7.16,NPC,4.5,5,4,163,0.5,false,false,false,https://fandan.app/r/nouilles-du-bonheur/
+551,vapored,vapored,VAPORED 蒸红小馆,VAPORED 蒸红小馆,93 Montreuil,火锅·串串,火锅,sit_down,7.15,NPC,4.5,5,2,169,0.5,false,false,false,https://fandan.app/r/vapored/
+552,10-liukoushui-hot-pot-nouilles-gare-du-nord,10-liukoushui-hot-pot-nouilles-gare-du-nord,流口水火锅小面巴黎10区店liukoushui hot pot nouilles Gare du Nord,流口水火锅小面巴黎10区店liukoushui hot pot nouilles Gare du Nord,10区,火锅·串串,米线·粉类;火锅,sit_down,7.14,NPC,4.4,4.16,5,484,-0.24,false,false,false,https://fandan.app/r/10-liukoushui-hot-pot-nouilles-gare-du-nord/
+553,new-saveurs-d-asie,new-saveurs-d-asie,New Saveurs d'Asie,,77 Torcy,港式烧腊·茶餐厅,港式烧腊;港式茶餐厅,sit_down,7.14,NPC,4.5,3.24,2,343,-1.26,false,false,false,https://fandan.app/r/new-saveurs-d-asie/
+554,golden-canard,golden-canard,Golden Canard,黄金烧腊,13区,港式烧腊·茶餐厅,港式烧腊;北京烤鸭,sit_down,7.14,NPC,4.4,4.79,6,273,0.39,false,false,false,https://fandan.app/r/golden-canard/
+555,laize,laize,laïzé,,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.13,NPC,4.5,3.38,5,1750,-1.12,false,false,false,https://fandan.app/r/laize/
+556,kawok,kawok,KAWOK,,20区,综合家常中餐,家常中餐,sit_down,7.13,NPC,4.5,,0,125,,false,false,false,https://fandan.app/r/kawok/
+557,sin-an-kiang-since-1970,sin-an-kiang-since-1970,Sin An Kiang (新安江) Since 1970,Sin An Kiang (新安江) Since 1970,11区,京菜·北京烤鸭,北京烤鸭,sit_down,7.12,NPC,4.4,4.81,5,494,0.41,false,false,false,https://fandan.app/r/sin-an-kiang-since-1970/
+558,autour-du-yangtse-1ff3c,autour-du-yangtse,Autour du Yangtse (食尚煮意),食尚煮意,9区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴,sit_down,7.11,NPC,4.3,4.62,5,1023,0.32,false,false,false,https://fandan.app/r/autour-du-yangtse/
+559,autour-du-yangtse,autour-du-yangtse,Autour du Yangtsé,食尚煮意(卢浮宫店),1区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴,sit_down,7.11,NPC,4.3,4.62,6,559,0.32,false,false,false,https://fandan.app/r/autour-du-yangtse/
+560,venue-5,venue-5,金凤凰,金凤凰,13区,川菜,江湖水煮·酸菜鱼;经典川菜;烤鱼;米线·粉类,sit_down,7.11,NPC,4.4,4.09,5,287,-0.31,false,false,false,https://fandan.app/r/venue-5/
+561,chez-nous,chez-nous,CHEZ NOUS,,12区,综合家常中餐,综合家常中餐,sit_down,7.11,NPC,4.6,5,4,75,0.4,false,false,false,https://fandan.app/r/chez-nous/
+562,au-printemps-d-asie,au-printemps-d-asie,Au Printemps d'Asie,,92 Levallois-Perret,综合家常中餐,综合家常中餐,sit_down,7.1,NPC,4.6,,0,78,,false,false,false,https://fandan.app/r/au-printemps-d-asie/
+563,ravioli-du-si-chuan-7,ravioli-du-si-chuan-7,Ravioli du si chuan 7,Ravioli du Sichuan 7 龙抄手七区店,7区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,casual_snack,7.1,NPC,4.9,5,5,36,0.1,false,false,false,https://fandan.app/r/ravioli-du-si-chuan-7/
+564,chez-mamie,chez-mamie,Chez Mamie,,3区,东北菜,锅包肉·溜肉段;东北烤串;烤串;烤鱼,sit_down,7.09,NPC,4.3,5,5,777,0.7,false,false,false,https://fandan.app/r/chez-mamie/
+565,hong-kong-6e,hong-kong,Hong Kong,小香港,6区,港式烧腊·茶餐厅,早茶点心,sit_down,7.09,NPC,4.4,4.88,6,435,0.48,false,false,false,https://fandan.app/r/hong-kong/
+566,bubble-my-tea-5e,bubble-my-tea,Bubble My Tea,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.09,NPC,4.5,3.12,2,199,-1.38,false,false,false,https://fandan.app/r/bubble-my-tea/
+567,bubble-my-tea,bubble-my-tea,Bubble My Tea,,6区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.09,NPC,4.7,3.12,1,190,-1.58,false,false,false,https://fandan.app/r/bubble-my-tea/
+568,saveurs-d-asie-93000-io7t4,saveurs-d-asie-93000-io7t4,Saveurs d'Asie,,93 Bobigny,火锅·串串,,casual_dining,7.09,NPC,4.7,3.4,2,70,-1.3,false,false,false,https://fandan.app/r/saveurs-d-asie-93000-io7t4/
+569,hong-kong,hong-kong,Hong Kong,小香港,9区,港式烧腊·茶餐厅,早茶点心,sit_down,7.09,NPC,3.8,4.88,1,40,1.08,false,false,false,https://fandan.app/r/hong-kong/
+570,t-xuan,t-xuan,T'Xuan,糖轩中式甜品,9区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,tea_dessert,7.08,NPC,4.5,3.72,6,1977,-0.78,false,false,false,https://fandan.app/r/t-xuan/
+571,tang-hu-lu,tang-hu-lu,"Tang, Hu & Lu",,5区,川菜,经典川菜;手工面食,sit_down,7.08,NPC,4.5,3.47,5,500,-1.03,false,false,false,https://fandan.app/r/tang-hu-lu/
+572,chez-wong,chez-wong,Chez Wong,,6区,综合家常中餐,家常中餐,sit_down,7.07,NPC,4.5,,0,113,,false,false,false,https://fandan.app/r/chez-wong/
+573,hai-fa,hai-fa,Hai Fa,,9区,综合家常中餐,家常中餐,sit_down,7.06,NPC,4.4,5,4,352,0.6,false,false,false,https://fandan.app/r/hai-fa/
+574,chez-lola,chez-lola,Chez Lola,,92 Courbevoie,综合家常中餐,综合家常中餐,sit_down,7.06,NPC,4.4,5,1,251,0.6,false,false,false,https://fandan.app/r/chez-lola/
+575,venue-18,venue-18,川里川外—担担面,川里川外—担担面,9区,面馆·粉面,地方特色面,sit_down,7.06,NPC,4.5,3.78,5,193,-0.72,false,false,false,https://fandan.app/r/venue-18/
+576,force,force,Force,强记私厨,13区,粤菜·早茶点心,家常中餐,sit_down,7.06,NPC,4.3,5,7,138,0.7,false,false,false,https://fandan.app/r/force/
+577,fresh-noodles-restaurant,fresh-noodles-restaurant,FRESH NOODLES RESTAURANT,,3区,面馆·粉面,手工拉面;陕西/山西面食;手工面食,sit_down,7.05,NPC,4.4,3.65,5,1387,-0.75,false,false,false,https://fandan.app/r/fresh-noodles-restaurant/
+578,saiko-restaurant-casher-asiatique-paris-19,saiko-restaurant-casher-asiatique-paris-19,Saïko Restaurant Casher Asiatique Paris 19,,19区,综合家常中餐,综合家常中餐,sit_down,7.05,NPC,4.4,,0,355,,false,false,false,https://fandan.app/r/saiko-restaurant-casher-asiatique-paris-19/
+579,koi-s,koi-s,KOÏ’S,,12区,综合家常中餐,综合家常中餐,sit_down,7.05,NPC,4.5,5,1,300,0.5,false,false,false,https://fandan.app/r/koi-s/
+580,restaurant-jiangxi,restaurant-jiangxi,豫章：江西小炒 restaurant jiangxi,豫章：江西小炒 restaurant jiangxi,10区,综合家常中餐,正宗湘菜小炒,sit_down,7.04,NPC,4.5,4.81,5,80,0.31,false,false,false,https://fandan.app/r/restaurant-jiangxi/
+581,moma-s-tea,moma-s-tea,Moma's tea,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,7.03,NPC,4.5,2,1,325,-2.5,false,false,false,https://fandan.app/r/moma-s-tea/
+582,baobao-cantine,baobao-cantine,BAOBAO CANTINE饱饱食堂,BAOBAO CANTINE饱饱食堂,9区,麻辣烫·麻辣香锅,自选麻辣烫;成都冒菜;火锅,sit_down,7.03,NPC,4.5,4.85,5,241,0.35,false,false,false,https://fandan.app/r/baobao-cantine/
+583,in-cha,in-cha,In Cha,,1区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,7.03,NPC,4.5,4.28,5,236,-0.22,false,false,false,https://fandan.app/r/in-cha/
+584,teameet,teameet,TEAMEET,,6区,奶茶·甜品·中式烘焙,奶茶,tea_dessert,7.03,NPC,4.6,5,5,132,0.4,false,false,false,https://fandan.app/r/teameet/
+585,q-75009-wjqea,q-75009-wjqea,星巴Q,星巴Q,9区,中式烧烤·烤串,炭火烤串;烤串,casual_dining,7.02,NPC,4.3,5,5,1437,0.7,false,false,false,https://fandan.app/r/q-75009-wjqea/
+586,venue-6,venue-6,龙抄手,龙抄手,9区,饺子·包子·生煎小吃,馄饨·抄手,sit_down,7.02,NPC,4.5,3.83,5,950,-0.67,false,false,false,https://fandan.app/r/venue-6/
+587,la-marmite-de-boeuf,la-marmite-de-boeuf,La Marmite de Boeuf,,17区,川菜,江湖水煮·酸菜鱼,sit_down,7.01,NPC,4.4,4.37,6,220,-0.03,false,false,false,https://fandan.app/r/la-marmite-de-boeuf/
+588,elysees-hong-kong,elysees-hong-kong,Elysées Hong-Kong,,16区,粤菜·早茶点心,广式早茶点心;北京烤鸭;早茶点心,sit_down,7,NPC,4.4,5,1,287,0.6,false,false,false,https://fandan.app/r/elysees-hong-kong/
+589,chez-huang-75011,chez-huang-75011,Chez Huang,,11区,川菜,综合家常中餐,sit_down,7,NPC,4.6,2.37,3,207,-2.23,false,false,false,https://fandan.app/r/chez-huang-75011/
+590,poulet-champion,poulet-champion,POULET CHAMPION,鸡本无敌,3区,火锅·串串,火锅,sit_down,6.99,NPC,4.3,5,6,462,0.7,false,false,false,https://fandan.app/r/poulet-champion/
+591,chez-meng,chez-meng,Chez Meng,,18区,港式烧腊·茶餐厅,港式烧腊,sit_down,6.99,NPC,4.5,2.95,3,373,-1.55,false,false,false,https://fandan.app/r/chez-meng/
+592,trois-fois-plus-de-piment,trois-fois-plus-de-piment,Trois Fois Plus de Piment,三倍辣,3区,川菜,川菜,casual_noodle,6.97,NPC,4.3,4.39,5,3207,0.09,false,false,false,https://fandan.app/r/trois-fois-plus-de-piment/
+593,trois-fois-plus-de-piment-14e,trois-fois-plus-de-piment,Trois Fois Plus de Piment,三倍辣,14区,川菜,川菜,casual_noodle,6.97,NPC,4.4,4.39,5,261,-0.01,false,false,false,https://fandan.app/r/trois-fois-plus-de-piment/
+594,trois-fois-plus-de-piment-75008,trois-fois-plus-de-piment,Trois Fois Plus de Piment,三倍辣,8区,川菜,川菜,sit_down,6.97,NPC,4.5,4.39,5,237,-0.11,false,false,false,https://fandan.app/r/trois-fois-plus-de-piment/
+595,trois-fois-plus-de-piment-9e,trois-fois-plus-de-piment,Trois Fois Plus de Piment,三倍辣,9区,川菜,川菜,casual_noodle,6.97,NPC,3.6,4.39,5,128,0.79,false,false,false,https://fandan.app/r/trois-fois-plus-de-piment/
+596,trois-fois-plus-de-piment-levallois,trois-fois-plus-de-piment,Trois fois plus de piment - Levallois,三倍辣,17区,川菜,川菜,casual_noodle,6.97,NPC,3.5,4.39,1,102,0.89,false,false,false,https://fandan.app/r/trois-fois-plus-de-piment/
+597,carnet-de-bord,carnet-de-bord,Carnet de Bord,小四川,9区,川菜,江湖水煮·酸菜鱼;经典川菜;烤鱼;麻辣香锅,sit_down,6.96,NPC,4.3,4.77,7,920,0.47,false,false,false,https://fandan.app/r/carnet-de-bord/
+598,qiang-ji-cha-canting,qiang-ji-cha-canting,Qiang Ji Cha Canting,强记茶餐厅,13区,港式烧腊·茶餐厅,港式烧腊;港式茶餐厅,sit_down,6.96,NPC,4.3,5,5,185,0.7,false,false,false,https://fandan.app/r/qiang-ji-cha-canting/
+599,graines-du-jour,graines-du-jour,Graines du jour,,5区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,sit_down,6.95,NPC,4.5,3.66,5,531,-0.84,false,false,false,https://fandan.app/r/graines-du-jour/
+600,ossek-garden,ossek-garden,Ossek Garden,五色花园韩餐,11区,中式烧烤·烤串,烤串,sit_down,6.94,NPC,4.3,4.02,11,1742,-0.28,false,false,false,https://fandan.app/r/ossek-garden/
+601,village-tao-tao,village-tao-tao,Village Tao Tao,,13区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,6.94,NPC,4,5,6,1115,1,false,false,false,https://fandan.app/r/village-tao-tao/
+602,village-tao-tao-92500,village-tao-tao,Village Tao Tao,,92 近郊,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,6.94,NPC,4.6,5,0,740,0.4,false,false,false,https://fandan.app/r/village-tao-tao/
+603,venue-20,venue-20,味轩熟食,味轩熟食,3区,综合家常中餐,综合家常中餐,sit_down,6.94,NPC,4.4,5,5,123,0.6,false,false,false,https://fandan.app/r/venue-20/
+604,nouille2-75009-ljh4m,nouille2-75009-ljh4m,成都厨房醉鱼Nouille2,成都厨房醉鱼Nouille2,9区,川菜,江湖水煮·酸菜鱼;经典川菜;川渝江湖菜,casual_dining,6.93,NPC,4.3,5,5,874,0.7,false,false,false,https://fandan.app/r/nouille2-75009-ljh4m/
+605,gongfu-nouilles,gongfu-nouilles,Gongfu nouilles,功夫面馆,94 近郊,面馆·粉面,面馆,sit_down,6.93,NPC,4.4,5,2,311,0.6,false,false,false,https://fandan.app/r/gongfu-nouilles/
+606,daboba,daboba,Daboba,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.93,NPC,4.6,2.95,2,195,-1.65,false,false,false,https://fandan.app/r/daboba/
+607,o-bubble,o-bubble,Ô Bubble,,18区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.92,NPC,4.4,,0,574,,false,false,false,https://fandan.app/r/o-bubble/
+608,dupo,dupo,Dupo,,77 Bussy-Saint-Georges,港式烧腊·茶餐厅,港式烧腊,sit_down,6.92,NPC,4.5,,0,98,,false,false,false,https://fandan.app/r/dupo/
+609,chez-wang-75015,chez-wang-75015,Chez Wang,,15区,综合家常中餐,综合家常中餐,sit_down,6.92,NPC,4.5,5,2,92,0.5,false,false,false,https://fandan.app/r/chez-wang-75015/
+610,lucky-des-lilas-93260-j1j9o,lucky-des-lilas-93260-j1j9o,Lucky des lilas,,93 Les Lilas,综合家常中餐,,casual_dining,6.92,NPC,4.9,,0,19,,false,false,false,https://fandan.app/r/lucky-des-lilas-93260-j1j9o/
+611,dr-chili,dr-chili,DR CHILI 陈记花溪牛肉粉,DR CHILI 陈记花溪牛肉粉,94 Ivry-sur-Seine,综合家常中餐,综合家常中餐,sit_down,6.91,NPC,4.7,4.25,5,43,-0.45,false,false,false,https://fandan.app/r/dr-chili/
+612,lili-the-peninsula-paris,lili-the-peninsula-paris,"LiLi, The Peninsula Paris",,16区,粤菜·早茶点心,粤菜,sit_down,6.9,NPC,4.3,3.86,22,491,-0.44,false,false,false,https://fandan.app/r/lili-the-peninsula-paris/
+613,mei-shi-lin,mei-shi-lin,Mei Shi Lin,,92 近郊,综合家常中餐,综合家常中餐,sit_down,6.89,NPC,4.5,,0,81,,false,false,false,https://fandan.app/r/mei-shi-lin/
+614,gastronome-orient,gastronome-orient,Gastronome Orient,吴记小馆,15区,饺子·包子·生煎小吃,生煎小笼,casual_snack,6.88,NPC,4,4.29,217,1754,0.29,false,false,false,https://fandan.app/r/gastronome-orient/
+615,asie-express,asie-express,Asie Express,,5区,综合家常中餐,家常中餐,sit_down,6.88,NPC,4.6,5,1,50,0.4,false,false,false,https://fandan.app/r/asie-express/
+616,l-imperial,l-imperial,L'impérial,,94 Créteil,综合家常中餐,家常中餐,sit_down,6.86,NPC,4.4,3.84,4,393,-0.56,false,false,false,https://fandan.app/r/l-imperial/
+617,chez-mimi,chez-mimi,Chez Mimi,,20区,综合家常中餐,家常中餐,sit_down,6.84,NPC,4.4,,0,138,,false,false,false,https://fandan.app/r/chez-mimi/
+618,le-sarawan,le-sarawan,Le Sarawan,,13区,综合家常中餐,综合家常中餐,sit_down,6.83,NPC,4.3,,0,574,,false,false,false,https://fandan.app/r/le-sarawan/
+619,miss-gu-malatang,miss-gu-malatang,Miss GU MALATANG 巴黎小谷姐姐麻辣烫,Miss GU MALATANG 巴黎小谷姐姐麻辣烫,10区,麻辣烫·麻辣香锅,自选麻辣烫;麻辣香锅;成都冒菜;小笼包·生煎,sit_down,6.83,NPC,4.4,5,6,388,0.6,false,false,false,https://fandan.app/r/miss-gu-malatang/
+620,yinan-hugo,yinan-hugo,Yinan & Hugo,祎雨轩,14区,中式烧烤·烤串,北京烤鸭,sit_down,6.83,NPC,4.3,3.89,28,291,-0.41,false,false,false,https://fandan.app/r/yinan-hugo/
+621,jonque-d-or,jonque-d-or,Jonque d'Or,,16区,综合家常中餐,家常中餐,sit_down,6.83,NPC,4.4,,0,158,,false,false,false,https://fandan.app/r/jonque-d-or/
+622,fou-lo-idf,fou-lo-idf,Fou-Lo,,94 Créteil,综合家常中餐,烤串;火锅,sit_down,6.82,NPC,4.3,4.75,5,1269,0.45,false,false,false,https://fandan.app/r/fou-lo-idf/
+623,l-empire-du-ravioli,l-empire-du-ravioli,L'Empire du ravioli - 饺子帝国,饺子帝国,13区,饺子·包子·生煎小吃,手工水饺·锅贴,casual_snack,6.82,NPC,4.3,4,5,923,-0.3,false,false,false,https://fandan.app/r/l-empire-du-ravioli/
+624,jia-yan,jia-yan,JIA YAN,,15区,综合家常中餐,家常中餐,sit_down,6.82,NPC,4.3,4.45,5,584,0.15,false,false,false,https://fandan.app/r/jia-yan/
+625,parfums-d-asie,parfums-d-asie,Parfums d'Asie,川国食府,9区,川菜,川菜,sit_down,6.82,NPC,4.2,3.9,129,653,-0.3,false,false,false,https://fandan.app/r/parfums-d-asie/
+626,temple-celeste,temple-celeste,Temple Céleste,天壇酒家,3区,综合家常中餐,家常中餐,sit_down,6.82,NPC,4.3,5,5,494,0.7,false,false,false,https://fandan.app/r/temple-celeste/
+627,comme-chez-soi,comme-chez-soi,Comme Chez Soi,,14区,综合家常中餐,综合家常中餐,sit_down,6.81,NPC,4.4,3.24,5,3467,-1.16,false,false,false,https://fandan.app/r/comme-chez-soi/
+628,imperial-house,imperial-house,Imperial House,中国快餐店,4区,综合家常中餐,家常中餐,sit_down,6.81,NPC,4.3,4.74,3,554,0.44,false,false,false,https://fandan.app/r/imperial-house/
+629,delice-d-asie,delice-d-asie,Délice d'Asie,,10区,综合家常中餐,综合家常中餐,sit_down,6.81,NPC,4.6,,0,41,,false,false,false,https://fandan.app/r/delice-d-asie/
+630,l-atelier-de-nouilles-boulogne-billancourt,l-atelier-de-nouilles-boulogne-billancourt,L'atelier de nouilles Boulogne Billancourt,,92 Boulogne,面馆·粉面,面馆,sit_down,6.81,NPC,4.8,5,1,22,0.2,false,false,false,https://fandan.app/r/l-atelier-de-nouilles-boulogne-billancourt/
+631,blue-monkey,blue-monkey,Blue Monkey,,17区,综合家常中餐,综合家常中餐,sit_down,6.8,NPC,4.3,4.34,2,437,0.04,false,false,false,https://fandan.app/r/blue-monkey/
+632,nouilles-92,nouilles-92,Nouilles 92,,92 Asnières-sur-Seine,面馆·粉面,北京烤鸭,sit_down,6.8,NPC,4.3,5,1,309,0.7,false,false,false,https://fandan.app/r/nouilles-92/
+633,chamie,chamie,Chamie,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.78,NPC,4.4,4.72,4,407,0.32,false,false,false,https://fandan.app/r/chamie/
+634,palais-des-thes,palais-des-thes,Palais des Thés,,11区,综合家常中餐,综合家常中餐,sit_down,6.78,NPC,4.4,,0,161,,false,false,false,https://fandan.app/r/palais-des-thes/
+635,porte-du-bonheur,porte-du-bonheur,Porte du Bonheur,,14区,综合家常中餐,家常中餐,sit_down,6.75,NPC,4.5,1.99,2,350,-2.51,false,false,false,https://fandan.app/r/porte-du-bonheur/
+636,nais-bubble-tea,nais-bubble-tea,Nais bubble tea,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.74,NPC,4.4,5,5,316,0.6,false,false,false,https://fandan.app/r/nais-bubble-tea/
+637,bubble-noodle,bubble-noodle,Bubble Noodle,,2区,奶茶·甜品·中式烘焙,奶茶·果茶,casual_noodle,6.74,待观察,4.7,,0,46,,false,false,false,https://fandan.app/r/bubble-noodle/
+638,delices-asiatiques,delices-asiatiques,Délices Asiatiques,亚洲小吃铺儿,92 近郊,饺子·包子·生煎小吃,烤串,sit_down,6.73,NPC,4.4,5,0,129,0.6,false,false,false,https://fandan.app/r/delices-asiatiques/
+639,restaurant-du-bonheur,restaurant-du-bonheur,Restaurant du Bonheur,,92 Courbevoie,综合家常中餐,家常中餐,sit_down,6.72,NPC,4.3,3.86,3,534,-0.44,false,false,false,https://fandan.app/r/restaurant-du-bonheur/
+640,venue-75011,venue-75011,中餐,中餐,11区,综合家常中餐,综合家常中餐,sit_down,6.72,NPC,4.6,5,1,39,0.4,false,false,false,https://fandan.app/r/venue-75011/
+641,chang-sheng,chang-sheng,Chang Sheng,,20区,综合家常中餐,家常中餐,sit_down,6.71,NPC,4.3,5,2,317,0.7,false,false,false,https://fandan.app/r/chang-sheng/
+642,time-off,time-off,Time off,,93 Les Lilas,综合家常中餐,综合家常中餐,sit_down,6.71,NPC,4.4,,0,109,,false,false,false,https://fandan.app/r/time-off/
+643,restaurant-marechal,restaurant-marechal,Restaurant Maréchal,将军府大酒楼,93 Aubervilliers,粤菜·早茶点心,粤菜海鲜酒楼,sit_down,6.71,NPC,4.4,4.59,8,86,0.19,false,false,false,https://fandan.app/r/restaurant-marechal/
+644,biangbiang-noodle,biangbiang-noodle,biangbiang noodle西安面馆,biangbiang noodle西安面馆,11区,西北·新疆菜,陕西西安菜;手工面食,sit_down,6.7,NPC,4.5,3.76,4,73,-0.74,false,false,false,https://fandan.app/r/biangbiang-noodle/
+645,palais-d-asie-75011,palais-d-asie-75011,Palais d'Asie,,11区,综合家常中餐,综合家常中餐,sit_down,6.7,NPC,4.5,,0,62,,false,false,false,https://fandan.app/r/palais-d-asie-75011/
+646,delipho-94140-huj7y,delipho-94140-huj7y,DÉLIPHÔ,,94 近郊,综合家常中餐,,casual_dining,6.69,NPC,4.8,,0,19,,false,false,false,https://fandan.app/r/delipho-94140-huj7y/
+647,shaxian,shaxian,Shaxian,snacks 沙县小吃002号店,8区,温州·福建·潮汕菜,福建·客家菜,sit_down,6.68,NPC,4.3,4.91,5,176,0.61,false,false,false,https://fandan.app/r/shaxian/
+648,taokan,taokan,TaoKan,,6区,综合家常中餐,手工水饺,sit_down,6.67,NPC,4.3,4.54,3,449,0.24,false,false,false,https://fandan.app/r/taokan/
+649,shangralila,shangralila,Shangralila,百樂軒  la Madeleine,8区,综合家常中餐,家常中餐,sit_down,6.67,NPC,4.3,4.84,5,358,0.54,false,false,false,https://fandan.app/r/shangralila/
+650,delice-des-batignolles,delice-des-batignolles,Delice des Batignolles,,8区,综合家常中餐,综合家常中餐,sit_down,6.67,NPC,4.3,5,2,343,0.7,false,false,false,https://fandan.app/r/delice-des-batignolles/
+651,chinatown-olympiades,chinatown-olympiades,Chinatown Olympiades,,13区,奶茶·甜品·中式烘焙,港台糖水·甜品;早茶点心;港式烧腊,tea_dessert,6.66,NPC,4,4.3,121,973,0.3,false,false,false,https://fandan.app/r/chinatown-olympiades/
+652,ravioli-folie,ravioli-folie,Ravioli Folie,,8区,饺子·包子·生煎小吃,手工水饺·锅贴;手工水饺;早茶点心,casual_snack,6.66,NPC,4.2,5,5,430,0.8,false,false,false,https://fandan.app/r/ravioli-folie/
+653,palais-celeste,palais-celeste,Palais Céleste,,92 Boulogne-Billancourt,综合家常中餐,家常中餐,sit_down,6.64,NPC,4.4,3,2,253,-1.4,false,false,false,https://fandan.app/r/palais-celeste/
+654,en-lai,en-lai,En-lai.,En-lai（新安来酒店）,94 Charenton-le-Pont,综合家常中餐,综合家常中餐,sit_down,6.64,NPC,4.3,5,2,224,0.7,false,false,false,https://fandan.app/r/en-lai/
+655,palais-cristal,palais-cristal,Palais Cristal,,1区,综合家常中餐,综合家常中餐,sit_down,6.64,NPC,4.4,,0,85,,false,false,false,https://fandan.app/r/palais-cristal/
+656,le-palace-d-asie,le-palace-d-asie,Le Palace d'Asie,,94 Vitry-sur-Seine,综合家常中餐,北京烤鸭,sit_down,6.63,NPC,4.3,4.75,2,280,0.45,false,false,false,https://fandan.app/r/le-palace-d-asie/
+657,exo-exquis,exo-exquis,Exo Exquis,,14区,综合家常中餐,综合家常中餐,sit_down,6.63,NPC,4.5,,0,58,,false,false,false,https://fandan.app/r/exo-exquis/
+658,chez-wang-75014,chez-wang-75014,Chez WANG 好运来,Chez WANG 好运来,14区,综合家常中餐,综合家常中餐,sit_down,6.63,NPC,4.6,5,4,37,0.4,false,false,false,https://fandan.app/r/chez-wang-75014/
+659,le-mandarin-saint-cyr,le-mandarin-saint-cyr,Le Mandarin Saint-Cyr,,17区,东北菜,北京烤鸭·京菜,sit_down,6.62,NPC,4.3,5,1,266,0.7,false,false,false,https://fandan.app/r/le-mandarin-saint-cyr/
+660,bambou,bambou,Bambou,,15区,综合家常中餐,家常中餐,sit_down,6.62,NPC,4.3,,0,207,,false,false,false,https://fandan.app/r/bambou/
+661,le-bienvenue,le-bienvenue,Le Bienvenue,,92 Nanterre,综合家常中餐,综合家常中餐,sit_down,6.62,NPC,4.4,,0,195,,false,false,false,https://fandan.app/r/le-bienvenue/
+662,o-31-au-piment-de-sichuan,o-31-au-piment-de-sichuan,O'31 - Au Piment de Sichuan,O'31 川味小馆,1区,川菜,经典川菜,sit_down,6.61,NPC,4.3,3.9,5,328,-0.4,false,false,false,https://fandan.app/r/o-31-au-piment-de-sichuan/
+663,jiang-nan,jiang-nan,Jiang Nan,,10区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼;早茶点心,sit_down,6.61,NPC,4.3,4.73,5,257,0.43,false,false,false,https://fandan.app/r/jiang-nan/
+664,palais-de-cachan,palais-de-cachan,Palais de Cachan,,94 近郊,综合家常中餐,家常中餐,sit_down,6.61,NPC,4.3,,0,176,,false,false,false,https://fandan.app/r/palais-de-cachan/
+665,les-artistes-du-ravioli,les-artistes-du-ravioli,Les Artistes du Ravioli,New art du ravioli 北方小馆,3区,饺子·包子·生煎小吃,手工水饺·锅贴;手工水饺;米线·粉类,casual_snack,6.6,NPC,4.3,3.59,5,958,-0.71,false,false,false,https://fandan.app/r/les-artistes-du-ravioli/
+666,la-tour-de-belleville,la-tour-de-belleville,La tour de Belleville,,11区,面馆·粉面,手工拉面;手工面食,sit_down,6.6,NPC,4.4,3.18,5,364,-1.22,false,false,false,https://fandan.app/r/la-tour-de-belleville/
+667,la-maison-pourpre,la-maison-pourpre,La Maison Pourpre,,11区,综合家常中餐,综合家常中餐,sit_down,6.6,NPC,4.3,4.79,4,141,0.49,false,false,false,https://fandan.app/r/la-maison-pourpre/
+668,chez-poon,chez-poon,Chez Poon,,6区,综合家常中餐,家常中餐,sit_down,6.6,NPC,4.4,5,2,95,0.6,false,false,false,https://fandan.app/r/chez-poon/
+669,venue-2,venue-2,串意无限,串意无限,10区,火锅·串串,串串香;自助·小火锅;烤串,sit_down,6.59,NPC,4.2,5,6,282,0.8,false,false,false,https://fandan.app/r/venue-2/
+670,zen-delices,zen-delices,Zen Délices,,15区,综合家常中餐,综合家常中餐,sit_down,6.59,NPC,4.4,,0,84,,false,false,false,https://fandan.app/r/zen-delices/
+671,mao-dumpling-bar,mao-dumpling-bar,Mao Dumpling Bar,毛饺子馆,3区,饺子·包子·生煎小吃,手工水饺·锅贴,casual_snack,6.58,NPC,4.3,3.51,2,939,-0.79,false,false,false,https://fandan.app/r/mao-dumpling-bar/
+672,oh-my-bao,oh-my-bao,Oh My Bao,,17区,饺子·包子·生煎小吃,粤菜,sit_down,6.58,NPC,4.3,5,4,143,0.7,false,false,false,https://fandan.app/r/oh-my-bao/
+673,chez-celiane,chez-celiane,chez celiane,,18区,综合家常中餐,综合家常中餐,sit_down,6.58,NPC,4.5,5,1,60,0.5,false,false,false,https://fandan.app/r/chez-celiane/
+674,new-hoa-khoan,new-hoa-khoan,New Hoa Khoan,,13区,港式烧腊·茶餐厅,港式烧腊,sit_down,6.57,NPC,4.3,3.42,5,2044,-0.88,false,false,false,https://fandan.app/r/new-hoa-khoan/
+675,venue-75009,venue-75009,川江号子－重庆鸡公煲,川江号子－重庆鸡公煲,9区,川菜,川菜,sit_down,6.57,NPC,4.2,4.5,5,1327,0.3,false,false,false,https://fandan.app/r/venue-75009/
+676,boieldieu-de-chine,boieldieu-de-chine,Boieldieu de Chine,,92 Puteaux,综合家常中餐,早茶点心,sit_down,6.57,NPC,4.3,5,2,158,0.7,false,false,false,https://fandan.app/r/boieldieu-de-chine/
+677,yiga-sweet,yiga-sweet,YIGA SWEET,一家甜品,10区,奶茶·甜品·中式烘焙,港台糖水·甜品,tea_dessert,6.57,NPC,4.5,4.05,19,78,-0.45,false,false,false,https://fandan.app/r/yiga-sweet/
+678,aux-saveurs-secretan,aux-saveurs-secretan,Aux Saveurs Secrétan,,19区,综合家常中餐,综合家常中餐,sit_down,6.54,NPC,4.4,,0,192,,false,false,false,https://fandan.app/r/aux-saveurs-secretan/
+679,printemps,printemps,Printemps,,94 近郊,综合家常中餐,综合家常中餐,sit_down,6.54,NPC,4.3,,0,108,,false,false,false,https://fandan.app/r/printemps/
+680,la-fontaine-de-jade,la-fontaine-de-jade,La Fontaine de Jade,玉泉楼,7区,川菜,家常中餐,sit_down,6.53,NPC,4.3,3.71,5,583,-0.59,false,false,false,https://fandan.app/r/la-fontaine-de-jade/
+681,royal-dynastie,royal-dynastie,Royal Dynastie,,93 Aubervilliers,综合家常中餐,综合家常中餐,sit_down,6.53,NPC,4.4,3.55,5,180,-0.85,false,false,false,https://fandan.app/r/royal-dynastie/
+682,23-degres-xiang,23-degres-xiang,23 Degrés Xiang,23度湘,2区,湘菜,长沙风味,sit_down,6.53,NPC,4,4.24,36,173,0.24,false,false,false,https://fandan.app/r/23-degres-xiang/
+683,yi-fa,yi-fa,Yi Fa,,16区,综合家常中餐,家常中餐,sit_down,6.5,NPC,4.3,5,2,116,0.7,false,false,false,https://fandan.app/r/yi-fa/
+684,venue-16,venue-16,手工拉面,手工拉面,9区,面馆·粉面,手工拉面;陕西/山西面食;手工面食,sit_down,6.49,NPC,4.2,4.17,5,1554,-0.03,false,false,false,https://fandan.app/r/venue-16/
+685,maison-de-chengdu,maison-de-chengdu,Maison de Chengdu,古味成都MaisonDeChengdu,3区,川菜,江湖水煮·酸菜鱼;经典川菜;火锅,sit_down,6.49,NPC,4.2,5,5,583,0.8,false,false,false,https://fandan.app/r/maison-de-chengdu/
+686,trantranzai,trantranzai,Trantranzai,,1区,面馆·粉面,地方特色面,casual_noodle,6.45,NPC,4.6,2.97,6,14507,-1.63,false,false,false,https://fandan.app/r/trantranzai/
+687,trantranzai-6e,trantranzai,Trantranzai,,6区,面馆·粉面,地方特色面,casual_noodle,6.45,NPC,4.6,2.97,5,6545,-1.63,false,false,false,https://fandan.app/r/trantranzai/
+688,trantranzai-10e,trantranzai,Trantranzai,,10区,面馆·粉面,地方特色面,casual_noodle,6.45,NPC,4.8,2.97,4,1071,-1.83,false,false,false,https://fandan.app/r/trantranzai/
+689,zg-biangbiang,zg-biangbiang,ZG Biangbiang,,3区,面馆·粉面,陕西/山西面食;手工面食,casual_noodle,6.45,NPC,4.7,3.3,6,737,-1.4,false,false,false,https://fandan.app/r/zg-biangbiang/
+690,voyage-gourmand,voyage-gourmand,Voyage Gourmand,,3区,饺子·包子·生煎小吃,小笼包·生煎;中式饼类小吃,sit_down,6.45,NPC,4.7,3.75,5,688,-0.95,true,false,false,https://fandan.app/r/voyage-gourmand/
+691,xiang-piao-piao,xiang-piao-piao,Xiang Piao Piao,,17区,综合家常中餐,西北,sit_down,6.45,NPC,4.6,3.71,5,655,-0.89,true,false,false,https://fandan.app/r/xiang-piao-piao/
+692,dnoodles-republique,dnoodles-republique,DNoodles娣小面 - Republique,DNoodles娣小面 - Republique,11区,面馆·粉面,面馆,sit_down,6.45,NPC,4.6,2.8,5,635,-1.8,false,false,false,https://fandan.app/r/dnoodles-republique/
+693,uncle-kang,uncle-kang,Uncle Kang 康喜喜,康喜喜陕西菜,13区,西北·新疆菜,陕西西安菜;手工面食;米线·粉类,casual_noodle,6.45,NPC,4.7,2.64,6,541,-2.06,false,false,false,https://fandan.app/r/uncle-kang/
+694,chez-chung,chez-chung,Chez Chung,,17区,综合家常中餐,综合家常中餐,sit_down,6.45,NPC,4.6,2.44,6,528,-2.16,false,false,false,https://fandan.app/r/chez-chung/
+695,noodle-food,noodle-food,Noodle Food,,14区,面馆·粉面,面馆,sit_down,6.45,NPC,4.7,2.93,5,363,-1.77,false,false,false,https://fandan.app/r/noodle-food/
+696,gourmet-tsingtao,gourmet-tsingtao,Gourmet Tsingtao,巷子深魯菜館,13区,鲁菜·山东菜,青岛胶东菜,sit_down,6.45,NPC,4.6,3.47,4,328,-1.13,true,false,false,https://fandan.app/r/gourmet-tsingtao/
+697,sensation,sensation,SENsation,现代粤川小馆,11区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼;早茶点心;港式烧腊,sit_down,6.45,NPC,4.7,3.15,4,260,-1.55,false,false,false,https://fandan.app/r/sensation/
+698,vapeurs-dim-sum,vapeurs-dim-sum,Vapeurs Dim Sum,,5区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,6.45,NPC,4.9,,0,14,,false,false,false,https://fandan.app/r/vapeurs-dim-sum/
+699,le-lotus-bleu,le-lotus-bleu,Le Lotus Bleu,,94 近郊,综合家常中餐,综合家常中餐,sit_down,6.44,NPC,4.2,,0,180,,false,false,false,https://fandan.app/r/le-lotus-bleu/
+700,deux-fois-plus-de-piment,deux-fois-plus-de-piment,Deux Fois Plus de Piment,两倍辣,11区,川菜,川菜,casual_noodle,6.43,NPC,4.2,4.1,6,854,-0.1,false,false,false,https://fandan.app/r/deux-fois-plus-de-piment/
+701,tian-fu,tian-fu,Tian Fu,,9区,综合家常中餐,锅包肉·溜肉段,sit_down,6.42,NPC,4.2,4.1,5,955,-0.1,false,false,false,https://fandan.app/r/tian-fu/
+702,grande-muraille,grande-muraille,Grande Muraille,,7区,综合家常中餐,综合家常中餐,sit_down,6.42,NPC,4.5,1,0,38,-3.5,false,false,false,https://fandan.app/r/grande-muraille/
+703,le-mandarin-75006,le-mandarin-75006,Le Mandarin,,6区,火锅·串串,火锅,sit_down,6.41,NPC,4.2,,0,368,,false,false,false,https://fandan.app/r/le-mandarin-75006/
+704,shifu-3e,shifu,Shifu,,3区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,6.4,NPC,4.4,3.29,5,943,-1.11,false,false,false,https://fandan.app/r/shifu/
+705,lumieres-d-asie,lumieres-d-asie,Lumières d’Asie,,94 近郊,综合家常中餐,烤串,sit_down,6.4,NPC,4.2,,0,419,,false,false,false,https://fandan.app/r/lumieres-d-asie/
+706,shifu,shifu,Shifu,,14区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,6.4,NPC,4.2,3.29,5,374,-0.91,false,false,false,https://fandan.app/r/shifu/
+707,shifu-11e,shifu,Shifu,,11区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,6.4,NPC,4.5,3.29,3,292,-1.21,false,false,false,https://fandan.app/r/shifu/
+708,palais-du-wenzhou,palais-du-wenzhou,Palais du Wenzhou,,19区,温州·福建·潮汕菜,温州风味,sit_down,6.4,NPC,4.2,3.88,6,203,-0.32,false,false,false,https://fandan.app/r/palais-du-wenzhou/
+709,shifu-75116,shifu,SHIFU,,16区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,6.4,NPC,4.4,3.29,2,191,-1.11,false,false,false,https://fandan.app/r/shifu/
+710,shifu-75018,shifu,SHIFU,,18区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,6.4,NPC,4.6,3.29,0,164,-1.31,false,false,false,https://fandan.app/r/shifu/
+711,shifu-15e,shifu,Shifu,,15区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,6.4,NPC,4.7,3.29,1,125,-1.41,false,false,false,https://fandan.app/r/shifu/
+712,shifu-75012,shifu,Shifu,,12区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴;馄饨·抄手;早茶点心,sit_down,6.4,NPC,4.5,3.29,0,118,-1.21,false,false,false,https://fandan.app/r/shifu/
+713,lotus-d-or,lotus-d-or,LOTUS D'OR,,92 Levallois-Perret,综合家常中餐,综合家常中餐,sit_down,6.4,NPC,4.5,5,1,72,0.5,false,false,false,https://fandan.app/r/lotus-d-or/
+714,fu-castella,fu-castella,Fu Castella,,13区,奶茶·甜品·中式烘焙,中式烘焙·糕点,tea_dessert,6.39,NPC,4.4,3.12,6,905,-1.28,false,false,false,https://fandan.app/r/fu-castella/
+715,delices-davout,delices-davout,Délices Davout,,20区,综合家常中餐,综合家常中餐,sit_down,6.39,NPC,4.4,,0,67,,false,false,false,https://fandan.app/r/delices-davout/
+716,asia-king,asia-king,Asia King,,92 近郊,综合家常中餐,烤串,sit_down,6.38,NPC,4.2,5,2,481,0.8,false,false,false,https://fandan.app/r/asia-king/
+717,la-grande-muraille,la-grande-muraille,La Grande Muraille,,93 近郊,综合家常中餐,综合家常中餐,sit_down,6.38,NPC,4.2,4.75,2,297,0.55,false,false,false,https://fandan.app/r/la-grande-muraille/
+718,yumis,yumis,Yumis,,94 Charenton-le-Pont,火锅·串串,火锅,sit_down,6.38,NPC,4.2,4.96,5,274,0.76,false,false,false,https://fandan.app/r/yumis/
+719,la-grande-muraille-93100,la-grande-muraille,La Grande Muraille,,93 Montreuil,综合家常中餐,综合家常中餐,sit_down,6.38,NPC,4.2,4.75,1,64,0.55,false,false,false,https://fandan.app/r/la-grande-muraille/
+720,etoile-du-bonheur,etoile-du-bonheur,Étoile du bonheur,,92 Vanves,综合家常中餐,家常中餐,sit_down,6.37,NPC,4.2,4.7,3,321,0.5,false,false,false,https://fandan.app/r/etoile-du-bonheur/
+721,delicieux-kaya,delicieux-kaya,Délicieux Kaya,,93 近郊,综合家常中餐,北京烤鸭,sit_down,6.36,NPC,4.3,5,1,211,0.7,false,false,false,https://fandan.app/r/delicieux-kaya/
+722,le-lys-d-or,le-lys-d-or,Le Lys d'or,,12区,上海·江浙本帮菜,江浙本帮菜,sit_down,6.35,NPC,4.4,2.24,4,929,-2.16,false,false,false,https://fandan.app/r/le-lys-d-or/
+723,la-maison-du-bonheur,la-maison-du-bonheur,La Maison du Bonheur,富城大酒楼,15区,粤菜·早茶点心,粤菜海鲜酒楼,sit_down,6.35,NPC,4.2,5,1,409,0.8,false,false,false,https://fandan.app/r/la-maison-du-bonheur/
+724,palais-du-bourget,palais-du-bourget,Palais du bourget,,93 Le Blanc-Mesnil,综合家常中餐,综合家常中餐,sit_down,6.35,NPC,4.2,4.88,4,276,0.68,false,false,false,https://fandan.app/r/palais-du-bourget/
+725,big-shanghai,big-shanghai,Big Shanghai,,92 近郊,综合家常中餐,早茶点心,sit_down,6.35,NPC,4.5,,0,230,,true,false,false,https://fandan.app/r/big-shanghai/
+726,le-cafe-de-lognes-77185-2vyiu,le-cafe-de-lognes-77185-2vyiu,Le Café de Lognes,,77 Lognes,综合家常中餐,北京烤鸭;港式烧腊,casual_dining,6.34,NPC,4.2,1,1,518,-3.2,false,false,false,https://fandan.app/r/le-cafe-de-lognes-77185-2vyiu/
+727,le-mandarin-saint-ouen,le-mandarin-saint-ouen,Le Mandarin Saint-Ouen,,93 Saint-Ouen,综合家常中餐,综合家常中餐,sit_down,6.34,NPC,4.2,,0,210,,false,false,false,https://fandan.app/r/le-mandarin-saint-ouen/
+728,hmart,hmart,Hmart,,5区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.34,NPC,4.4,,0,55,,false,false,false,https://fandan.app/r/hmart/
+729,chez-xu,chez-xu,Chez Xu,,3区,饺子·包子·生煎小吃,馄饨·抄手;港式烧腊,sit_down,6.33,NPC,4.2,4.75,5,879,0.55,false,false,false,https://fandan.app/r/chez-xu/
+730,le-jardin-75019,le-jardin,Le Jardin,,19区,综合家常中餐,综合家常中餐,sit_down,6.33,NPC,4,5,5,179,1,false,false,false,https://fandan.app/r/le-jardin/
+731,le-jardin,le-jardin,Le Jardin,,3区,综合家常中餐,家常中餐,sit_down,6.33,NPC,4.4,5,0,114,0.6,false,false,false,https://fandan.app/r/le-jardin/
+732,bun-s-land,bun-s-land,Bun's Land,麻辣馍坊,10区,川菜,家常中餐,sit_down,6.32,NPC,4.5,2.6,2,149,-1.9,false,false,false,https://fandan.app/r/bun-s-land/
+733,saveur-de-bles,saveur-de-bles,Saveur de Blés,麦香,13区,东北菜,锅包肉·溜肉段;东北炖菜;东北家常菜,sit_down,6.31,NPC,4.1,4.39,13,265,0.29,false,false,false,https://fandan.app/r/saveur-de-bles/
+734,you-wei,you-wei,You Wei,,10区,奶茶·甜品·中式烘焙,家常中餐,sit_down,6.31,NPC,4.5,4.36,7,46,-0.14,false,false,false,https://fandan.app/r/you-wei/
+735,cn-75013-e3aa31,cn-75013-e3aa31,天天旺,天天旺,13区,川菜,江湖水煮·酸菜鱼;经典川菜;川渝江湖菜;烤串,sit_down,6.3,NPC,4.1,5,5,855,0.9,false,false,false,https://fandan.app/r/cn-75013-e3aa31/
+736,cathay-palace,cathay-palace,Cathay Palace,,16区,综合家常中餐,家常中餐,sit_down,6.3,NPC,4.2,,0,221,,false,false,false,https://fandan.app/r/cathay-palace/
+737,hauky-77185,hauky,Hauky,,77 Lognes,火锅·串串,火锅,sit_down,6.3,NPC,4.2,,0,193,,false,false,false,https://fandan.app/r/hauky/
+738,royal-clichy,royal-clichy,Royal Clichy,,92 Clichy,综合家常中餐,综合家常中餐,sit_down,6.3,NPC,4.2,5,5,168,0.8,false,false,false,https://fandan.app/r/royal-clichy/
+739,freres-panda,freres-panda,Frères Panda,,92 Boulogne,综合家常中餐,综合家常中餐,sit_down,6.3,NPC,4.4,,0,41,,false,false,false,https://fandan.app/r/freres-panda/
+740,double-bonheur,double-bonheur,Double Bonheur 乐馨园,Double Bonheur 乐馨园,19区,综合家常中餐,香辣干锅,sit_down,6.29,NPC,4.2,4.4,5,187,0.2,false,false,false,https://fandan.app/r/double-bonheur/
+741,ramene-ta-fraise,ramene-ta-fraise,Ramène ta fraise,,19区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.29,NPC,4.4,,0,64,,false,false,false,https://fandan.app/r/ramene-ta-fraise/
+742,la-benediction,la-benediction,La Bénédiction,,92 近郊,综合家常中餐,家常中餐,sit_down,6.28,NPC,4.3,3.31,5,364,-0.99,false,false,false,https://fandan.app/r/la-benediction/
+743,le-royal-d-asie,le-royal-d-asie,Le Royal d'Asie,,92 Boulogne-Billancourt,综合家常中餐,综合家常中餐,sit_down,6.28,NPC,4.2,5,1,242,0.8,false,false,false,https://fandan.app/r/le-royal-d-asie/
+744,new-festin-imperial,new-festin-imperial,New Festin Imperial,,10区,综合家常中餐,家常中餐,sit_down,6.28,NPC,4.3,,0,68,,false,false,false,https://fandan.app/r/new-festin-imperial/
+745,maison-sichuan-yunan,maison-sichuan-yunan,Maison Sichuan (YUNAN)川渝人家,Maison Sichuan (YUNAN)川渝人家,1区,川菜,川菜,sit_down,6.26,NPC,4.3,4.42,5,163,0.12,false,false,false,https://fandan.app/r/maison-sichuan-yunan/
+746,tricotin,tricotin,Tricotin,新华群大酒家,13区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,6.25,NPC,3.9,3.97,197,3887,0.07,false,false,false,https://fandan.app/r/tricotin/
+747,besties-bakery-paris-9e,besties-bakery-paris-9e,Besties Bakery Paris 9e,,9区,奶茶·甜品·中式烘焙,中式烘焙·糕点,tea_dessert,6.24,NPC,4.2,2,1,5319,-2.2,false,false,false,https://fandan.app/r/besties-bakery-paris-9e/
+748,shaxian-001,shaxian-001,shaxian（沙县小吃001号店）,shaxian（沙县小吃001号店）,92 Courbevoie,温州·福建·潮汕菜,福建·客家菜,sit_down,6.22,NPC,4.3,3.18,5,349,-1.12,false,false,false,https://fandan.app/r/shaxian-001/
+749,graceland,graceland,Graceland,,94 Gentilly,综合家常中餐,综合家常中餐,sit_down,6.22,NPC,4.2,,0,130,,false,false,false,https://fandan.app/r/graceland/
+750,le-gourmet-de-bussy,le-gourmet-de-bussy,Le Gourmet de Bussy,,77 Bussy-Saint-Georges,综合家常中餐,综合家常中餐,sit_down,6.22,NPC,4.3,,0,59,,false,false,false,https://fandan.app/r/le-gourmet-de-bussy/
+751,venue-75003,xing-fu-tang,幸福堂,幸福堂,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.7,3.03,5,5259,-1.67,false,false,false,https://fandan.app/r/xing-fu-tang/
+752,xing-fu-tang-1e,xing-fu-tang,Xing Fu Tang,幸福堂,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.8,3.03,3,3977,-1.77,false,false,false,https://fandan.app/r/xing-fu-tang/
+753,xing-fu-tang-3e,xing-fu-tang,Xing Fu Tang,幸福堂,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.4,3.03,5,2238,-1.37,false,false,false,https://fandan.app/r/xing-fu-tang/
+754,xing-fu-tang-9e,xing-fu-tang,Xing Fu Tang,幸福堂,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.6,3.03,5,1890,-1.57,false,false,false,https://fandan.app/r/xing-fu-tang/
+755,xing-fu-tang-11e,xing-fu-tang,Xing Fu Tang,幸福堂,11区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.7,3.03,5,1673,-1.67,false,false,false,https://fandan.app/r/xing-fu-tang/
+756,xing-fu-tang-75001,xing-fu-tang,Xing Fu Tang,幸福堂,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.5,3.03,5,1189,-1.47,false,false,false,https://fandan.app/r/xing-fu-tang/
+757,xing-fu-tang,xing-fu-tang,Xing Fu Tang,幸福堂,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.4,3.03,5,1137,-1.37,false,false,false,https://fandan.app/r/xing-fu-tang/
+758,chun-yang,chun-yang,Chun Yang,,1区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.2,NPC,4.8,3.02,5,517,-1.78,false,false,false,https://fandan.app/r/chun-yang/
+759,lightea,lightea,Lightea,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.2,NPC,4.6,2.34,5,517,-2.26,false,false,false,https://fandan.app/r/lightea/
+760,restaurant-palais-du-bonheur-de-noisiel,restaurant-palais-du-bonheur-de-noisiel,Restaurant Palais du bonheur de Noisiel,,77 Noisiel,综合家常中餐,综合家常中餐,sit_down,6.2,NPC,4.2,4,1,123,-0.2,false,false,false,https://fandan.app/r/restaurant-palais-du-bonheur-de-noisiel/
+761,lightea-19,lightea-19,Lightea 19,,19区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.2,NPC,4.4,5,3,58,0.6,false,false,false,https://fandan.app/r/lightea-19/
+762,mandarin-des-plantes,mandarin-des-plantes,Mandarin des Plantes,,14区,综合家常中餐,综合家常中餐,sit_down,6.2,NPC,4.3,5,2,55,0.7,false,false,false,https://fandan.app/r/mandarin-des-plantes/
+763,mythe,mythe,Mythé,梦华记,4区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.16,NPC,4.2,4.66,6,195,0.46,false,false,false,https://fandan.app/r/mythe/
+764,soleil-d-or,soleil-d-or,Soleil d'Or,,8区,综合家常中餐,烤串,sit_down,6.16,NPC,4.2,5,1,103,0.8,false,false,false,https://fandan.app/r/soleil-d-or/
+765,gong-cha,gong-cha,Gong cha,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.15,NPC,4.8,2.64,2,1844,-2.16,true,false,false,https://fandan.app/r/gong-cha/
+766,gong-cha-1e,gong-cha,Gong Cha,,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.15,NPC,4,2.64,4,552,-1.36,true,false,false,https://fandan.app/r/gong-cha/
+767,snowvan,snowvan,Snowvan,丝诺梵,5区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.15,NPC,4.1,4.11,33,554,0.01,false,false,false,https://fandan.app/r/snowvan/
+768,gong-cha-5e,gong-cha,Gong Cha,,5区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.15,NPC,4.9,2.64,0,167,-2.26,true,false,false,https://fandan.app/r/gong-cha/
+769,gong-cha-14e,gong-cha,Gong cha,,14区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.15,NPC,4.9,2.64,0,108,-2.26,true,false,false,https://fandan.app/r/gong-cha/
+770,song-hoa,song-hoa,Song Hoa,,94 Fontenay-sous-Bois,综合家常中餐,北京烤鸭,sit_down,6.15,NPC,4.3,,0,55,,false,false,false,https://fandan.app/r/song-hoa/
+771,restaurant-kin,restaurant-kin,Restaurant Kin,,94 近郊,综合家常中餐,综合家常中餐,sit_down,6.14,NPC,4.2,,0,70,,false,false,false,https://fandan.app/r/restaurant-kin/
+772,da-may-fa,da-may-fa,Da May Fa 大美发,Da May Fa 大美发,18区,面馆·粉面,面馆,sit_down,6.12,NPC,4.2,3.53,5,804,-0.67,false,false,false,https://fandan.app/r/da-may-fa/
+773,gros-bao,gros-bao,Gros Bao,割肉丝包,10区,饺子·包子·生煎小吃,港式烧腊,casual_snack,6.1,NPC,4.8,3.59,5,11142,-1.21,true,false,false,https://fandan.app/r/gros-bao/
+774,biu-biu-mala-tang,biu-biu-mala-tang,Biu Biu Mala Tang,BiuBiu麻辣烫,1区,麻辣烫·麻辣香锅,自选麻辣烫,casual_noodle,6.1,NPC,4.7,3.71,22,1831,-0.99,false,false,false,https://fandan.app/r/biu-biu-mala-tang/
+775,mala-boom,mala-boom,Mala Boom,麻辣香锅,11区,麻辣烫·麻辣香锅,自选麻辣烫;麻辣香锅,sit_down,6.1,NPC,4.6,2.7,5,1598,-1.9,false,false,false,https://fandan.app/r/mala-boom/
+776,mai-mai,mai-mai,Mãi Mãi,,92 Issy-les-Moulineaux,综合家常中餐,烤串,sit_down,6.1,NPC,4.2,,0,245,,false,false,false,https://fandan.app/r/mai-mai/
+777,clichy-ravioli-du-sichuan-clichy,clichy-ravioli-du-sichuan-clichy,龙抄手 Clichy 店Ravioli du Sichuan &clichy,龙抄手 Clichy 店Ravioli du Sichuan &clichy,9区,饺子·包子·生煎小吃,手工水饺·锅贴;馄饨·抄手,sit_down,6.1,NPC,4.7,3.28,5,199,-1.42,false,false,false,https://fandan.app/r/clichy-ravioli-du-sichuan-clichy/
+778,neuf-dragons,neuf-dragons,Neuf Dragons,九龙,7区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,6.1,NPC,4.3,4.92,2,145,0.62,false,false,false,https://fandan.app/r/neuf-dragons/
+779,jia-lai,jia-lai,Jia Lai,,17区,综合家常中餐,综合家常中餐,sit_down,6.1,NPC,4.4,,0,34,,false,false,false,https://fandan.app/r/jia-lai/
+780,la-couronne-d-or,la-couronne-d-or,La Couronne d'Or,金冠酒家,19区,粤菜·早茶点心,家常中餐,sit_down,6.09,NPC,4.2,,0,420,,false,false,false,https://fandan.app/r/la-couronne-d-or/
+781,shan-gout,shan-gout,Shan Goût,,12区,综合家常中餐,家常中餐,sit_down,6.09,NPC,4.6,2.82,5,376,-1.78,true,false,false,https://fandan.app/r/shan-gout/
+782,miuko,miuko,Miuko,,1区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,6.09,NPC,4.2,4.47,5,273,0.27,false,false,false,https://fandan.app/r/miuko/
+783,tong-fan,tong-fan,Tong Fan,,2区,综合家常中餐,综合家常中餐,sit_down,6.09,NPC,4.2,,0,67,,false,false,false,https://fandan.app/r/tong-fan/
+784,boba-tea-coffee-bubble-tea-olympiades,boba-tea-coffee-bubble-tea-olympiades,Boba Tea Coffee - Bubble Tea Olympiades,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,6.08,NPC,4.2,3,1,455,-1.2,false,false,false,https://fandan.app/r/boba-tea-coffee-bubble-tea-olympiades/
+785,long-hoa,long-hoa,Long Hoa,龙华小馆,13区,粤菜·早茶点心,粤菜食堂;煲仔菜,sit_down,6.08,NPC,4.2,3.54,6,411,-0.66,false,false,false,https://fandan.app/r/long-hoa/
+786,fresh-noodles,fresh-noodles,Fresh noodles,,1区,面馆·粉面,手工拉面;陕西/山西面食;手工面食,sit_down,6.07,NPC,4.1,4.39,5,1640,0.29,false,false,false,https://fandan.app/r/fresh-noodles/
+787,palais-de-courcelles,palais-de-courcelles,Palais de Courcelles,,8区,综合家常中餐,综合家常中餐,sit_down,6.07,NPC,4.3,1.92,2,160,-2.38,false,false,false,https://fandan.app/r/palais-de-courcelles/
+788,yang-xiao-chu,yang-xiao-chu,Yang xiao chu,,15区,综合家常中餐,综合家常中餐,sit_down,6.06,NPC,4.2,3.55,5,261,-0.65,false,false,false,https://fandan.app/r/yang-xiao-chu/
+789,la-nouvelle-couronne-d-orient,la-nouvelle-couronne-d-orient,La Nouvelle Couronne d'Orient,,14区,综合家常中餐,综合家常中餐,sit_down,6.05,NPC,4.2,5,1,71,0.8,false,false,false,https://fandan.app/r/la-nouvelle-couronne-d-orient/
+790,baguettes-royales,baguettes-royales,Baguettes royales,人间烟火（16区近香街凯旋门无分店） restaurant chinois,16区,综合家常中餐,家常中餐,sit_down,6.04,NPC,4.1,4.91,5,278,0.81,false,false,false,https://fandan.app/r/baguettes-royales/
+791,les-pates-vivantes,les-pates-vivantes,Les Pâtes Vivantes,鲜拉面,1区,面馆·粉面,手工拉面;手工面食,casual_noodle,6.03,NPC,4.1,4.75,5,3432,0.65,false,false,false,https://fandan.app/r/les-pates-vivantes/
+792,le-mandarin-de-choisy,le-mandarin-de-choisy,Le Mandarin de Choisy,财神酒家,13区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼;烤鱼;早茶点心,sit_down,6.03,NPC,4.3,3.1,32,2885,-1.2,false,false,false,https://fandan.app/r/le-mandarin-de-choisy/
+793,chez-alex-wenzhou,chez-alex-wenzhou,Chez Alex Wenzhou,,20区,温州·福建·潮汕菜,温州风味,sit_down,6.02,NPC,4.3,2.18,5,946,-2.12,false,false,false,https://fandan.app/r/chez-alex-wenzhou/
+794,yi-one,yi-one,Yi One,,5区,饺子·包子·生煎小吃,小笼包·生煎;馄饨·抄手,sit_down,6.02,NPC,4.6,2.67,5,330,-1.93,true,false,false,https://fandan.app/r/yi-one/
+795,china-express,china-express,China Express,,8区,综合家常中餐,综合家常中餐,sit_down,6.02,NPC,4.2,3.48,5,278,-0.72,false,false,false,https://fandan.app/r/china-express/
+796,lac-de-chine,lac-de-chine,Lac de Chine,,11区,综合家常中餐,家常中餐,sit_down,5.99,NPC,4.2,,0,64,,false,false,false,https://fandan.app/r/lac-de-chine/
+797,restaurant-new-hong-fa,restaurant-new-hong-fa,Restaurant New Hong FA,,93 Aubervilliers,综合家常中餐,综合家常中餐,sit_down,5.99,NPC,4.6,5,1,16,0.4,false,false,false,https://fandan.app/r/restaurant-new-hong-fa/
+798,hua-tian-chinagora,hua-tian-chinagora,Hua Tian Chinagora,华天中国城酒店,94 Alfortville,粤菜·早茶点心,湘菜,sit_down,5.98,NPC,3.8,4.15,48,415,0.35,false,false,false,https://fandan.app/r/hua-tian-chinagora/
+799,la-maison-des-crepes,la-maison-des-crepes,La maison des crêpes煎饼小屋,La maison des crêpes煎饼小屋,9区,饺子·包子·生煎小吃,包子,sit_down,5.98,NPC,4.5,3.05,7,104,-1.45,false,false,false,https://fandan.app/r/la-maison-des-crepes/
+800,petit-bao,petit-bao,Petit Bao,小包 Bastille,11区,饺子·包子·生煎小吃,小笼包·生煎,casual_snack,5.97,NPC,4.8,3.02,5,7770,-1.78,true,false,false,https://fandan.app/r/petit-bao/
+801,petit-bao-2e,petit-bao,Petit Bao,小包子,2区,饺子·包子·生煎小吃,小笼包·生煎,casual_snack,5.97,NPC,4.7,3.02,5,7284,-1.68,true,false,false,https://fandan.app/r/petit-bao/
+802,petit-bao-8e,petit-bao,Petit bao,小包 Bastille,8区,饺子·包子·生煎小吃,小笼包·生煎,casual_snack,5.97,NPC,4.8,3.02,2,2731,-1.78,true,false,false,https://fandan.app/r/petit-bao/
+803,petit-bao-12e,petit-bao,Petit bao,小包 Bastille,12区,饺子·包子·生煎小吃,小笼包·生煎,casual_snack,5.97,NPC,4.9,3.02,5,2528,-1.88,true,false,false,https://fandan.app/r/petit-bao/
+804,petit-bao-10e,petit-bao,Petit Bao,小包 Bastille,10区,饺子·包子·生煎小吃,小笼包·生煎,casual_snack,5.97,NPC,4.8,3.02,2,2130,-1.78,true,false,false,https://fandan.app/r/petit-bao/
+805,petit-bao-saint-germain,petit-bao,Petit Bao - Saint-Germain,小包 Bastille,6区,饺子·包子·生煎小吃,小笼包·生煎,sit_down,5.97,NPC,4.9,3.02,2,1126,-1.88,true,false,false,https://fandan.app/r/petit-bao/
+806,sucrepice-5e,sucrepice-5e,Sucrépice (5e),椒糖川味(5区),5区,川菜,火锅,casual_noodle,5.96,NPC,4.2,2.83,5,754,-1.37,false,false,false,https://fandan.app/r/sucrepice-5e/
+807,heitudi,heitudi,Heitudi,黑土地东北菜,10区,东北菜,锅包肉·溜肉段;东北烤串;东北家常菜,sit_down,5.95,NPC,5,5,2,7,0,false,false,false,https://fandan.app/r/heitudi/
+808,dragonland,dragonland,Dragonland,,77 Torcy,港式烧腊·茶餐厅,港式烧腊,sit_down,5.94,NPC,4.1,4.45,5,586,0.35,false,false,false,https://fandan.app/r/dragonland/
+809,chez-lili,chez-lili,Chez Lili-闽都,Chez Lili-闽都,94 Villejuif,温州·福建·潮汕菜,综合家常中餐,sit_down,5.94,NPC,4.1,4.05,5,532,-0.05,false,false,false,https://fandan.app/r/chez-lili/
+810,restaurant-laobaiwei-75019-o-k2a,restaurant-laobaiwei-75019-o-k2a,Restaurant LaoBaiWei 老百味餐馆,Restaurant LaoBaiWei 老百味餐馆,19区,综合家常中餐,,casual_dining,5.94,NPC,4,4.83,5,140,0.83,false,false,false,https://fandan.app/r/restaurant-laobaiwei-75019-o-k2a/
+811,mandarin-de-paris,mandarin-de-paris,Mandarin de Paris,,16区,综合家常中餐,综合家常中餐,sit_down,5.93,NPC,4.3,2.32,2,104,-1.98,false,false,false,https://fandan.app/r/mandarin-de-paris/
+812,bubble-bae,bubble-bae,Bubble Bae,,13区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,5.91,NPC,4.1,,0,1799,,false,false,false,https://fandan.app/r/bubble-bae/
+813,chez-pailine,chez-pailine,Chez Pailine,,92 近郊,综合家常中餐,综合家常中餐,sit_down,5.91,NPC,4.1,,0,165,,false,false,false,https://fandan.app/r/chez-pailine/
+814,momen-tea-9e,momentea,Momen'Tea,,9区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,5.91,NPC,4.7,5,2,14,0.3,false,false,false,https://fandan.app/r/momentea/
+815,supermian,supermian,Supermian,Pont De Sichuan 蜀味,2区,川菜,面食·小吃,casual_snack,5.9,NPC,4.3,2.15,5,513,-2.15,false,false,false,https://fandan.app/r/supermian/
+816,sozai,sozai,Sozai,,11区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,5.89,NPC,4.2,4.8,5,274,0.6,false,false,false,https://fandan.app/r/sozai/
+817,aux-delices-de-charentong,aux-delices-de-charentong,Aux Délices de Charentong,,94 Charenton-le-Pont,综合家常中餐,家常中餐,sit_down,5.89,NPC,4.2,,0,155,,false,false,false,https://fandan.app/r/aux-delices-de-charentong/
+818,feng-lin,feng-lin,Feng & Lin,,19区,综合家常中餐,家常中餐,sit_down,5.89,NPC,4.1,5,1,154,0.9,false,false,false,https://fandan.app/r/feng-lin/
+819,bambou-d-or,bambou-d-or,Bambou d'Or,,7区,综合家常中餐,综合家常中餐,sit_down,5.88,NPC,4,5,1,89,1,false,false,false,https://fandan.app/r/bambou-d-or/
+820,kungfu-guotie,kungfu-guotie,Kungfu Guotie,,10区,饺子·包子·生煎小吃,家常中餐,casual_snack,5.88,数据不足,5,,0,7,,false,false,false,https://fandan.app/r/kungfu-guotie/
+821,le-terroir-d-asie,le-terroir-d-asie,Le terroir d'Asie,,93 Montreuil,综合家常中餐,综合家常中餐,sit_down,5.87,NPC,4,,0,86,,false,false,false,https://fandan.app/r/le-terroir-d-asie/
+822,etoile-d-or,etoile-d-or,Étoile d'Or,,17区,奶茶·甜品·中式烘焙,家常中餐,sit_down,5.85,NPC,4.1,,0,557,,false,false,false,https://fandan.app/r/etoile-d-or/
+823,koi-the-montorgueil,koi-the-montorgueil,KOI Thé Montorgueil,,1区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,5.85,NPC,4.6,3.27,5,314,-1.33,true,false,false,https://fandan.app/r/koi-the-montorgueil/
+824,asia-kitchen,asia-kitchen,Asia Kitchen,,7区,综合家常中餐,综合家常中餐,sit_down,5.85,NPC,4.1,5,1,262,0.9,false,false,false,https://fandan.app/r/asia-kitchen/
+825,nouvelle-etoile,nouvelle-etoile,Nouvelle Etoile,,92 Neuilly-sur-Seine,综合家常中餐,综合家常中餐,sit_down,5.85,NPC,4.1,5,1,206,0.9,false,false,false,https://fandan.app/r/nouvelle-etoile/
+826,royal-acacias,royal-acacias,Royal Acacias,,17区,综合家常中餐,家常中餐,sit_down,5.82,待观察,4.4,,0,27,,false,false,false,https://fandan.app/r/royal-acacias/
+827,heng-tong,heng-tong,Heng Tong,,11区,综合家常中餐,家常中餐,sit_down,5.81,NPC,4.1,4,0,70,-0.1,false,false,false,https://fandan.app/r/heng-tong/
+828,le-bonheur-5e,le-bonheur-5e,Le Bonheur,,5区,综合家常中餐,家常中餐,sit_down,5.8,NPC,4,,0,146,,false,false,false,https://fandan.app/r/le-bonheur-5e/
+829,sun-coffee,sun-coffee,Sun coffee,,5区,奶茶·甜品·中式烘焙,家常中餐,sit_down,5.8,NPC,4.3,5,2,40,0.7,false,false,false,https://fandan.app/r/sun-coffee/
+830,table-de-chengdu,table-de-chengdu,TABLE DE CHENGDU (海纳百川重庆火锅鸡）,TABLE DE CHENGDU (海纳百川重庆火锅鸡）,9区,火锅·串串,川渝老火锅;火锅,sit_down,5.79,NPC,4.1,3.23,5,392,-0.87,false,false,false,https://fandan.app/r/table-de-chengdu/
+831,au-piment-du-centre,au-piment-du-centre,Au Piment du Centre,蜀园川菜,4区,川菜,经典川菜,sit_down,5.74,NPC,4,4.24,8,1422,0.24,false,false,false,https://fandan.app/r/au-piment-du-centre/
+832,chez-vong,chez-vong,Chez Vong,,1区,综合家常中餐,北京烤鸭,sit_down,5.74,NPC,4.2,2.1,3,443,-2.1,false,false,false,https://fandan.app/r/chez-vong/
+833,le-mandarin-de-rambuteau,le-mandarin-de-rambuteau,Le Mandarin de Rambuteau,,4区,东北菜,早茶点心,sit_down,5.74,NPC,4,,0,202,,false,false,false,https://fandan.app/r/le-mandarin-de-rambuteau/
+834,lys-d-or,lys-d-or,Lys d'Or,,94 Vincennes,综合家常中餐,综合家常中餐,sit_down,5.74,NPC,4.1,5,1,94,0.9,false,false,false,https://fandan.app/r/lys-d-or/
+835,venue-14,venue-14,云南三和食府,云南三和食府,9区,云贵·广西菜,云南米线·滇菜;早茶点心,sit_down,5.73,NPC,4,4.22,5,946,0.22,false,false,false,https://fandan.app/r/venue-14/
+836,palais-royal-de-nogent,palais-royal-de-nogent,Palais Royal de Nogent,,94 近郊,火锅·串串,家常中餐,sit_down,5.73,NPC,4,5,1,224,1,false,false,false,https://fandan.app/r/palais-royal-de-nogent/
+837,akita-16,akita-16,Akita 16,,16区,综合家常中餐,综合家常中餐,sit_down,5.71,NPC,4,,0,99,,false,false,false,https://fandan.app/r/akita-16/
+838,delices-d-asie,delices-d-asie,Délices d'Asie,,17区,综合家常中餐,烤串;北京烤鸭,sit_down,5.71,NPC,4.1,5,1,70,0.9,false,false,false,https://fandan.app/r/delices-d-asie/
+839,diablowok,diablowok,DiabloWok,,92 Nanterre,综合家常中餐,综合家常中餐,sit_down,5.7,NPC,4,5,1,1329,1,false,false,false,https://fandan.app/r/diablowok/
+840,gala-food,gala-food,Gala Food,,14区,综合家常中餐,家常中餐,sit_down,5.7,NPC,4.3,5,2,33,0.7,false,false,false,https://fandan.app/r/gala-food/
+841,bonheur,bonheur,Bonheur,,19区,综合家常中餐,综合家常中餐,sit_down,5.69,NPC,4.3,,0,25,,false,false,false,https://fandan.app/r/bonheur/
+842,hao-hao,hao-hao,Hao Hao,好好酒家,13区,粤菜·早茶点心,广式早茶,sit_down,5.67,NPC,3.9,3.68,241,3126,-0.22,false,false,false,https://fandan.app/r/hao-hao/
+843,le-bon-chinois,le-bon-chinois,Le bon chinois,,20区,综合家常中餐,家常中餐,sit_down,5.67,NPC,4,5,2,116,1,false,false,false,https://fandan.app/r/le-bon-chinois/
+844,opera-mandarin,opera-mandarin,Opera Mandarin,,2区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,5.66,NPC,4.1,3.34,5,1133,-0.76,false,false,false,https://fandan.app/r/opera-mandarin/
+845,bo-wok-restaurant,bo-wok-restaurant,Bô Wok Restaurant,,93 Noisy-le-Grand,综合家常中餐,烤串,sit_down,5.65,NPC,4.1,5,1,2565,0.9,false,false,false,https://fandan.app/r/bo-wok-restaurant/
+846,la-muraille-93200,la-muraille,La muraille,,93 Saint-Denis,综合家常中餐,综合家常中餐,sit_down,5.65,NPC,4.1,5,1,180,0.9,false,false,false,https://fandan.app/r/la-muraille/
+847,la-muraille,la-muraille,La Muraille,,9区,综合家常中餐,家常中餐,sit_down,5.65,NPC,4.1,5,1,91,0.9,false,false,false,https://fandan.app/r/la-muraille/
+848,nem-shop-clamart,nem-shop-clamart,Nem Shop Clamart,卷儿王基地,92 近郊,综合家常中餐,综合家常中餐,sit_down,5.64,NPC,4,,0,1166,,false,false,false,https://fandan.app/r/nem-shop-clamart/
+849,saveurs-de-chine,saveurs-de-chine,Saveurs de Chine,,93 近郊,综合家常中餐,烤串;早茶点心,sit_down,5.64,NPC,4.1,,0,96,,false,false,false,https://fandan.app/r/saveurs-de-chine/
+850,chuan-yang,chuan-yang,Chuan Yang,,92 Issy-les-Moulineaux,川菜,川菜,sit_down,5.63,NPC,4,4.24,5,229,0.24,false,false,false,https://fandan.app/r/chuan-yang/
+851,hong-yuan,hong-yuan,Hong Yuan,,1区,综合家常中餐,家常中餐,sit_down,5.63,NPC,4,5,1,141,1,false,false,false,https://fandan.app/r/hong-yuan/
+852,china-town-belleville,china-town-belleville,China Town Belleville,,10区,综合家常中餐,家常中餐,sit_down,5.62,NPC,4.1,4.76,3,1477,0.66,false,false,false,https://fandan.app/r/china-town-belleville/
+853,aux-delices-des-xu,aux-delices-des-xu,Aux Délices des Xu,,92 Levallois,综合家常中餐,综合家常中餐,sit_down,5.62,NPC,4.1,,0,38,,false,false,false,https://fandan.app/r/aux-delices-des-xu/
+854,venue-75004,venue-75004,馍面坊,馍面坊,4区,面馆·粉面,面馆,sit_down,5.61,NPC,4.1,3.4,5,1009,-0.7,false,false,false,https://fandan.app/r/venue-75004/
+855,chez-ly-75008,chez-ly,Chez Ly,百喜 （香街店）,8区,粤菜·早茶点心,广式早茶点心,sit_down,5.61,NPC,4.1,4.65,5,581,0.55,false,false,false,https://fandan.app/r/chez-ly/
+856,chez-ly-17e,chez-ly,Chez Ly,百喜,17区,粤菜·早茶点心,广式早茶点心,sit_down,5.61,NPC,3.7,4.65,5,319,0.95,false,false,false,https://fandan.app/r/chez-ly/
+857,chez-ly,chez-ly,Chez Ly,百喜 （香街店）,8区,粤菜·早茶点心,广式早茶点心,sit_down,5.61,NPC,3.3,4.65,2,195,1.35,false,false,false,https://fandan.app/r/chez-ly/
+858,restaurant-dragons-elysees-paris-8,restaurant-dragons-elysees-paris-8,Restaurant Dragons Élysées - Paris 8 龙城酒楼,Restaurant Dragons Élysées - Paris 8 龙城酒楼,8区,粤菜·早茶点心,粤菜海鲜酒楼;北京烤鸭,sit_down,5.6,NPC,4,5,5,1451,1,false,false,false,https://fandan.app/r/restaurant-dragons-elysees-paris-8/
+859,guo-xin-ravioli,guo-xin-ravioli,Guo Xin Ravioli,,19区,饺子·包子·生煎小吃,手工水饺·锅贴,casual_snack,5.6,NPC,4.1,2.84,4,428,-1.26,false,false,false,https://fandan.app/r/guo-xin-ravioli/
+860,shinzzo,shinzzo,Shinzzo,,11区,综合家常中餐,家常中餐,sit_down,5.6,NPC,4,,0,389,,false,false,false,https://fandan.app/r/shinzzo/
+861,delices-de-pantin,delices-de-pantin,Délices de Pantin,,93 Pantin,综合家常中餐,综合家常中餐,sit_down,5.59,NPC,4,,0,306,,false,false,false,https://fandan.app/r/delices-de-pantin/
+862,boom,boom,Boom,,10区,综合家常中餐,家常中餐,sit_down,5.59,NPC,4.1,,0,38,,false,false,false,https://fandan.app/r/boom/
+863,fleurs-de-mai,fleurs-de-mai,Fleurs de Mai,美丽邨酒家,13区,粤菜·早茶点心,广式早茶,sit_down,5.58,NPC,4.1,3.27,6,1068,-0.83,false,false,false,https://fandan.app/r/fleurs-de-mai/
+864,venue-75013,venue-75013,香天下,香天下,13区,火锅·串串,火锅,sit_down,5.57,NPC,4.4,3.45,22,1016,-0.95,true,false,false,https://fandan.app/r/venue-75013/
+865,xi-an-xian,xi-an-xian,Xi’an Xian,,12区,面馆·粉面,家常中餐,sit_down,5.57,NPC,4.4,1.46,5,136,-2.94,false,false,false,https://fandan.app/r/xi-an-xian/
+866,refant,refant,Refant,,92 近郊,综合家常中餐,家常中餐,sit_down,5.57,NPC,4,,0,89,,false,false,false,https://fandan.app/r/refant/
+867,asiati-k,asiati-k,ASIATI-K,,92 Boulogne-Billancourt,综合家常中餐,综合家常中餐,sit_down,5.56,NPC,4,,0,157,,false,false,false,https://fandan.app/r/asiati-k/
+868,delices-de-shangai,delices-de-shangai,Délices de Shangaï,,17区,综合家常中餐,家常中餐,sit_down,5.55,NPC,4.1,4,0,166,-0.1,false,false,false,https://fandan.app/r/delices-de-shangai/
+869,new-yada,new-yada,New Yada,,93 Montreuil,综合家常中餐,综合家常中餐,sit_down,5.55,NPC,4,,0,80,,false,false,false,https://fandan.app/r/new-yada/
+870,pacifique,pacifique,Pacifique,,19区,综合家常中餐,家常中餐,sit_down,5.53,NPC,4,4.28,5,1012,0.28,false,false,false,https://fandan.app/r/pacifique/
+871,incha,incha,INCHÁ,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮;港台糖水·甜品,tea_dessert,5.53,NPC,4.4,3.16,5,734,-1.24,true,false,false,https://fandan.app/r/incha/
+872,tao,tao,Tao,,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,5.53,NPC,4.2,2.23,3,400,-1.97,false,false,false,https://fandan.app/r/tao/
+873,bambou-cuisine-asiatique-traditionnelle,bambou-cuisine-asiatique-traditionnelle,Bambou - Cuisine asiatique traditionnelle,,92 Levallois-Perret,综合家常中餐,综合家常中餐,sit_down,5.53,NPC,4,5,1,148,1,false,false,false,https://fandan.app/r/bambou-cuisine-asiatique-traditionnelle/
+874,aux-delices-d-alfort,aux-delices-d-alfort,Aux Délices d'Alfort,,94 近郊,综合家常中餐,综合家常中餐,sit_down,5.53,NPC,3.9,,0,132,,false,false,false,https://fandan.app/r/aux-delices-d-alfort/
+875,le-president,le-president,Le Président,,11区,粤菜·早茶点心,粤菜海鲜酒楼,sit_down,5.52,NPC,4,3.88,5,833,-0.12,false,false,false,https://fandan.app/r/le-president/
+876,tj-asian-fusion-2-0,tj-asian-fusion-2-0,TJ Asian Fusion 2.0,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,5.52,NPC,4.1,,0,358,,false,false,false,https://fandan.app/r/tj-asian-fusion-2-0/
+877,shanghai-osaka,shanghai-osaka,Shanghai Osaka,,92 Boulogne-Billancourt,上海·江浙本帮菜,江浙,sit_down,5.51,NPC,4,1,1,91,-3,false,false,false,https://fandan.app/r/shanghai-osaka/
+878,aux-gourmets-de-saint-ouen,aux-gourmets-de-saint-ouen,Aux Gourmets de Saint Ouen,,93 Saint-Ouen,火锅·串串,火锅,sit_down,5.51,待观察,4.1,,0,36,,false,false,false,https://fandan.app/r/aux-gourmets-de-saint-ouen/
+879,palais-de-clichy,palais-de-clichy,Palais de Clichy,,92 Clichy,综合家常中餐,综合家常中餐,sit_down,5.5,NPC,4,5,1,1294,1,false,false,false,https://fandan.app/r/palais-de-clichy/
+880,special-restaurant,special-restaurant,Spécial Restaurant,撚手食堂 GUANGDONG RESTAURANT,11区,粤菜·早茶点心,家常中餐,sit_down,5.49,NPC,4.2,2.44,5,152,-1.76,false,false,false,https://fandan.app/r/special-restaurant/
+881,chez-meilan,chez-meilan,Chez Meilan,,13区,综合家常中餐,综合家常中餐,sit_down,5.47,NPC,4,3.79,5,1120,-0.21,false,false,false,https://fandan.app/r/chez-meilan/
+882,royaume-des-nouilles,royaume-des-nouilles,Royaume des Nouilles,,17区,面馆·粉面,面食·小吃,casual_noodle,5.46,NPC,4.5,,0,11,,false,false,false,https://fandan.app/r/royaume-des-nouilles/
+883,bonnechance,bonnechance,饺好运BonneChance,饺好运BonneChance,3区,饺子·包子·生煎小吃,综合家常中餐,sit_down,5.45,NPC,4.6,2.91,3,14,-1.69,false,false,false,https://fandan.app/r/bonnechance/
+884,pure-thes,pure-thes,PURE THES,,4区,奶茶·甜品·中式烘焙,奶茶,tea_dessert,5.44,NPC,4.4,,0,27,,false,false,false,https://fandan.app/r/pure-thes/
+885,mifan,mifan,MIFAN,,92 Puteaux,川菜,综合家常中餐,sit_down,5.43,NPC,4.1,5,1,96,0.9,false,false,false,https://fandan.app/r/mifan/
+886,royal-cuisine,royal-cuisine,Royal Cuisine,,13区,综合家常中餐,家常中餐,sit_down,5.42,NPC,3.9,,0,39,,false,false,false,https://fandan.app/r/royal-cuisine/
+887,l-ambassade-de-pekin,l-ambassade-de-pekin,L'Ambassade de Pékin,,94 Saint-Mandé,综合家常中餐,北京烤鸭·京菜,sit_down,5.41,NPC,4.2,4,1,446,-0.2,true,false,false,https://fandan.app/r/l-ambassade-de-pekin/
+888,lao-tseu,lao-tseu,Lao Tseu,,7区,综合家常中餐,家常中餐,sit_down,5.4,NPC,4,3,1,325,-1,false,false,false,https://fandan.app/r/lao-tseu/
+889,les-saveurs-de-shanghai,les-saveurs-de-shanghai,Les Saveurs de Shanghai,,15区,综合家常中餐,江浙本帮菜,sit_down,5.4,NPC,4.2,5,1,200,0.8,true,false,false,https://fandan.app/r/les-saveurs-de-shanghai/
+890,qi-hong,qi-hong,Qi Hong,,10区,综合家常中餐,家常中餐,sit_down,5.4,NPC,4,1,1,75,-3,false,false,false,https://fandan.app/r/qi-hong/
+891,exquis-paris,exquis-paris,Exquis Paris,Lune de Miel 巴黎国际大酒店,20区,综合家常中餐,家常中餐,sit_down,5.39,NPC,4.1,2.76,5,163,-1.34,false,false,false,https://fandan.app/r/exquis-paris/
+892,plaine-royale,plaine-royale,Plaine Royale,皇家快餐,93 Saint-Denis,综合家常中餐,综合家常中餐,sit_down,5.39,NPC,3.9,,0,128,,false,false,false,https://fandan.app/r/plaine-royale/
+893,gourmandise-duhesme,gourmandise-duhesme,Gourmandise Duhesme,,18区,综合家常中餐,家常中餐,sit_down,5.39,NPC,4,,0,91,,false,false,false,https://fandan.app/r/gourmandise-duhesme/
+894,feng-sheng,feng-sheng,Feng Sheng,,14区,综合家常中餐,家常中餐,sit_down,5.39,数据不足,4.6,,0,9,,false,false,false,https://fandan.app/r/feng-sheng/
+895,le-royal-boulogne,le-royal-boulogne,Le Royal Boulogne,天天乐,92 Boulogne-Billancourt,综合家常中餐,综合家常中餐,sit_down,5.38,NPC,3.9,,0,71,,false,false,false,https://fandan.app/r/le-royal-boulogne/
+896,restaurant-chinois-93100,restaurant-chinois-93100,Restaurant Chinois,,93 Montreuil,综合家常中餐,综合家常中餐,sit_down,5.38,待观察,4.5,,0,11,,false,false,false,https://fandan.app/r/restaurant-chinois-93100/
+897,quai-des-pecheurs,quai-des-pecheurs,Quai des Pêcheurs,川江号子 - 渔人码头,9区,川菜,川菜,sit_down,5.37,NPC,4,2.98,5,713,-1.02,false,false,false,https://fandan.app/r/quai-des-pecheurs/
+898,le-mandarin-de-neuilly,le-mandarin-de-neuilly,Le Mandarin de Neuilly,,92 Neuilly-sur-Seine,东北菜,北京烤鸭·京菜,sit_down,5.37,NPC,3.9,1,1,198,-2.9,false,false,false,https://fandan.app/r/le-mandarin-de-neuilly/
+899,bonheur-d-issy,bonheur-d-issy,Bonheur d'Issy,,92 Issy-les-Moulineaux,综合家常中餐,综合家常中餐,sit_down,5.36,NPC,3.9,3.49,2,117,-0.41,false,false,false,https://fandan.app/r/bonheur-d-issy/
+900,gout-nature,gout-nature,GOUT-NATURE,,92 Issy-les-Moulineaux,综合家常中餐,综合家常中餐,sit_down,5.36,NPC,3.9,,0,71,,false,false,false,https://fandan.app/r/gout-nature/
+901,au-bon-accueil-emerainville,au-bon-accueil-emerainville,Au Bon Accueil Emerainville,,77 Émerainville,综合家常中餐,综合家常中餐,sit_down,5.34,NPC,4,5,1,1005,1,false,false,false,https://fandan.app/r/au-bon-accueil-emerainville/
+902,palais-royal-hong-kong,palais-royal-hong-kong,Palais Royal Hong-Kong,,1区,港式烧腊·茶餐厅,港式茶餐厅,sit_down,5.34,NPC,4.1,1.5,2,227,-2.6,false,false,false,https://fandan.app/r/palais-royal-hong-kong/
+903,pont-neuf,pont-neuf,Pont neuf,,1区,综合家常中餐,综合家常中餐,sit_down,5.34,待观察,4.4,,0,13,,false,false,false,https://fandan.app/r/pont-neuf/
+904,gourmet-de-montrouge,gourmet-de-montrouge,Gourmet de Montrouge,,92 Montrouge,综合家常中餐,家常中餐,sit_down,5.33,NPC,4,,0,128,,false,false,false,https://fandan.app/r/gourmet-de-montrouge/
+905,aux-delices-de-grenelle,aux-delices-de-grenelle,Aux Délices de Grenelle,,15区,综合家常中餐,综合家常中餐,sit_down,5.33,NPC,3.9,5,1,90,1.1,false,false,false,https://fandan.app/r/aux-delices-de-grenelle/
+906,aux-delices-d-alesia,aux-delices-d-alesia,Aux Délices d'Alésia,,14区,综合家常中餐,综合家常中餐,sit_down,5.33,NPC,4,,0,51,,false,false,false,https://fandan.app/r/aux-delices-d-alesia/
+907,china-delices,china-delices,China Delices,,7区,综合家常中餐,北京烤鸭,sit_down,5.31,NPC,3.9,5,1,101,1.1,false,false,false,https://fandan.app/r/china-delices/
+908,tse-yang,tse-yang,Tsé Yang,正阳大酒楼,16区,粤菜·早茶点心,粤菜海鲜酒楼,sit_down,5.3,NPC,4,3.13,18,176,-0.87,false,false,false,https://fandan.app/r/tse-yang/
+909,palais-d-asie,palais-d-asie,Palais d'Asie,華都酒家,13区,粤菜·早茶点心,广式早茶点心;粤菜海鲜酒楼,sit_down,5.28,NPC,4,3.31,5,1194,-0.69,false,false,false,https://fandan.app/r/palais-d-asie/
+910,bonheur-92800,bonheur-92800,Bonheur,,92 Puteaux,综合家常中餐,综合家常中餐,sit_down,5.28,NPC,3.9,5,2,137,1.1,false,false,false,https://fandan.app/r/bonheur-92800/
+911,jardin-dore,jardin-dore,Jardin doré,,5区,综合家常中餐,家常中餐,sit_down,5.27,NPC,4,5,1,106,1,false,false,false,https://fandan.app/r/jardin-dore/
+912,delices-d-aubervilliers,delices-d-aubervilliers,Délices d'Aubervilliers,,93 Aubervilliers,综合家常中餐,家常中餐,sit_down,5.27,NPC,3.9,,0,84,,false,false,false,https://fandan.app/r/delices-d-aubervilliers/
+913,bienvenue-chez-zhu,bienvenue-chez-zhu,BIENVENUE CHEZ ZHU,,15区,综合家常中餐,综合家常中餐,sit_down,5.27,NPC,4.3,,0,13,,false,false,false,https://fandan.app/r/bienvenue-chez-zhu/
+914,delice-imperial,delice-imperial,Délice Impérial,,16区,综合家常中餐,综合家常中餐,sit_down,5.26,NPC,4,4,0,211,0,false,false,false,https://fandan.app/r/delice-imperial/
+915,les-abeilles,les-abeilles,来一锅 LES ABEILLES,来一锅 LES ABEILLES,10区,火锅·串串,火锅,sit_down,5.26,NPC,4,4.73,6,30,0.73,false,false,false,https://fandan.app/r/les-abeilles/
+916,chez-ming,chez-ming,Chez Ming,百和楼,7区,综合家常中餐,综合家常中餐,sit_down,5.22,NPC,4,3.23,5,1606,-0.77,false,false,false,https://fandan.app/r/chez-ming/
+917,mei-wei-xiang,mei-wei-xiang,Mei Wei Xiang,,3区,饺子·包子·生煎小吃,西北,sit_down,5.2,NPC,4.2,3.05,5,43,-1.15,false,false,false,https://fandan.app/r/mei-wei-xiang/
+918,le-panda-express,le-panda-express,Le Panda Express,,93 Saint-Denis,综合家常中餐,综合家常中餐,sit_down,5.19,NPC,3.9,5,0,265,1.1,false,false,false,https://fandan.app/r/le-panda-express/
+919,delice-s-montreuil,delice-s-montreuil,DELICE’S Montreuil,,93 Montreuil,火锅·串串,烤串,sit_down,5.19,NPC,4,5,1,70,1,false,false,false,https://fandan.app/r/delice-s-montreuil/
+920,chuan-yue,chuan-yue,Chuan Yue 川悦,Chuan Yue 川悦,13区,川菜,川菜,sit_down,5.19,NPC,4.1,2.71,5,56,-1.39,false,false,false,https://fandan.app/r/chuan-yue/
+921,restaurant-chinois,restaurant-chinois,Restaurant CHINOIS,,93 Aubervilliers,综合家常中餐,综合家常中餐,sit_down,5.19,待观察,4,1,1,28,-3,false,false,false,https://fandan.app/r/restaurant-chinois/
+922,mirama,mirama,Mirama,,5区,粤菜·早茶点心,家常中餐,sit_down,5.17,NPC,3.9,3.6,5,1373,-0.3,false,false,false,https://fandan.app/r/mirama/
+923,new-china,new-china,New China,,92 Issy-les-Moulineaux,综合家常中餐,家常中餐,sit_down,5.17,NPC,3.9,5,5,86,1.1,false,false,false,https://fandan.app/r/new-china/
+924,l-art-du-bao-xingfu-dim-sum,l-art-du-bao-xingfu-dim-sum,l'art du Bao幸福点心 XINGFU DIM SUM,l'art du Bao幸福点心 XINGFU DIM SUM,3区,粤菜·早茶点心,广式早茶点心;早茶点心,sit_down,5.16,NPC,3.9,3.37,5,209,-0.53,false,false,false,https://fandan.app/r/l-art-du-bao-xingfu-dim-sum/
+925,le-delice-de-vaugirard,le-delice-de-vaugirard,Le Délice de Vaugirard,,15区,综合家常中餐,综合家常中餐,sit_down,5.16,NPC,3.8,,0,99,,false,false,false,https://fandan.app/r/le-delice-de-vaugirard/
+926,la-boite-gourmande-92130-6-u2o,la-boite-gourmande-92130-6-u2o,La Bôite gourmande,,92 Issy-les-Moulineaux,综合家常中餐,,casual_dining,5.15,NPC,4.3,,0,12,,false,false,false,https://fandan.app/r/la-boite-gourmande-92130-6-u2o/
+927,saveurs-d-asie,saveurs-d-asie,Saveurs d’Asie,,7区,综合家常中餐,综合家常中餐,sit_down,5.12,NPC,4,3.15,5,655,-0.85,false,false,false,https://fandan.app/r/saveurs-d-asie/
+928,harmonie,harmonie,Harmonie,,12区,综合家常中餐,家常中餐,sit_down,5.11,NPC,3.8,,0,45,,false,false,false,https://fandan.app/r/harmonie/
+929,21g-dumpling,21g-dumpling,21G Dumpling,21克小笼包,11区,饺子·包子·生煎小吃,小笼包·生煎;手工水饺·锅贴,casual_snack,5.1,NPC,4.5,1.25,5,2812,-3.25,true,false,false,https://fandan.app/r/21g-dumpling/
+930,le-phenix-75002,le-phenix-75002,Le Phénix,风凰 le phenix,2区,综合家常中餐,综合家常中餐,sit_down,5.1,NPC,4,2.42,2,266,-1.58,false,false,false,https://fandan.app/r/le-phenix-75002/
+931,chez-shen,chez-shen,Chez Shen,万里香中餐馆,3区,粤菜·早茶点心,广式早茶点心;米线·粉类,sit_down,5.07,NPC,4.2,2.31,6,1322,-1.89,false,false,false,https://fandan.app/r/chez-shen/
+932,empire-celeste,empire-celeste,Empire Céleste,,5区,综合家常中餐,家常中餐,sit_down,5.07,NPC,3.8,,0,153,,false,false,false,https://fandan.app/r/empire-celeste/
+933,aux-delices-de-pekin,aux-delices-de-pekin,Aux Délices de Pekin,,12区,京菜·北京烤鸭,北京烤鸭·京菜,sit_down,5.06,NPC,3.7,,0,107,,false,false,false,https://fandan.app/r/aux-delices-de-pekin/
+934,sheng-hua,sheng-hua,Sheng Hua,,14区,面馆·粉面,特色粉面,sit_down,5.04,NPC,3.8,5,2,53,1.2,false,false,false,https://fandan.app/r/sheng-hua/
+935,mao-sheng,mao-sheng,MAO SHENG,,92 Vanves,综合家常中餐,综合家常中餐,sit_down,5.04,NPC,3.9,,0,30,,false,false,false,https://fandan.app/r/mao-sheng/
+936,cite-imperiale,cite-imperiale,Cité Impériale,,14区,综合家常中餐,综合家常中餐,sit_down,5.03,NPC,3.8,5,1,178,1.2,false,false,false,https://fandan.app/r/cite-imperiale/
+937,baboo-tea-2e,baboo-tea,Baboo Tea,,1区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,5.01,NPC,4.2,1.92,5,581,-2.28,false,false,false,https://fandan.app/r/baboo-tea/
+938,dragon-de-l-est,dragon-de-l-est,Dragon de l'Est,,94 近郊,综合家常中餐,综合家常中餐,sit_down,5.01,NPC,3.7,,0,95,,false,false,false,https://fandan.app/r/dragon-de-l-est/
+939,le-palais-de-shanghai,le-palais-de-shanghai,Le Palais de Shanghai,,92 Levallois-Perret,综合家常中餐,江浙,sit_down,5,NPC,4.1,,0,133,,true,false,false,https://fandan.app/r/le-palais-de-shanghai/
+940,elysees-bonheur,elysees-bonheur,Elysées Bonheur,幸福城大酒楼,8区,粤菜·早茶点心,粤菜海鲜酒楼,sit_down,4.99,NPC,3.7,3.83,9,212,0.13,false,false,false,https://fandan.app/r/elysees-bonheur/
+941,venue-93300-fckvc,venue-93300-fckvc,将军府,将军府,93 Aubervilliers,粤菜·早茶点心,,casual_dining,4.99,待观察,4.1,5,2,14,0.9,false,false,false,https://fandan.app/r/venue-93300-fckvc/
+942,la-defense-premiere,la-defense-premiere,La Défense Première,,92 Courbevoie,综合家常中餐,家常中餐,sit_down,4.98,NPC,3.7,,0,81,,false,false,false,https://fandan.app/r/la-defense-premiere/
+943,venue-11,venue-11,美丽都酒家,美丽都酒家,13区,粤菜·早茶点心,粤菜,sit_down,4.97,NPC,3.9,3.1,5,3069,-0.8,false,false,false,https://fandan.app/r/venue-11/
+944,palais-de-bonneuil,palais-de-bonneuil,Palais de Bonneuil,,94 近郊,综合家常中餐,综合家常中餐,sit_down,4.97,NPC,3.9,5,3,2547,1.1,false,false,false,https://fandan.app/r/palais-de-bonneuil/
+945,le-jade-royal,le-jade-royal,Le Jade Royal,,92 近郊,粤菜·早茶点心,家常中餐,sit_down,4.97,NPC,3.9,1,0,219,-2.9,false,false,false,https://fandan.app/r/le-jade-royal/
+946,aux-gourmets-de-hong-kong,aux-gourmets-de-hong-kong,Aux Gourmets de Hong Kong,,94 Ivry-sur-Seine,港式烧腊·茶餐厅,烤串,sit_down,4.97,NPC,3.8,4,1,150,0.2,false,false,false,https://fandan.app/r/aux-gourmets-de-hong-kong/
+947,bb-tea,bb-tea,bb.TEA,,77 Serris,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,4.96,NPC,4,,0,583,,false,false,false,https://fandan.app/r/bb-tea/
+948,le-chinois-de-bercy,le-chinois-de-bercy,Le Chinois de Bercy,,12区,饺子·包子·生煎小吃,手工水饺·锅贴;手工水饺,sit_down,4.96,NPC,3.9,2,2,247,-1.9,false,false,false,https://fandan.app/r/le-chinois-de-bercy/
+949,miam-miam-d-asie,miam-miam-d-asie,Miam-Miam d'Asie,,93 Saint-Ouen,综合家常中餐,烤串;北京烤鸭,sit_down,4.96,NPC,3.7,,0,111,,false,false,false,https://fandan.app/r/miam-miam-d-asie/
+950,new-imperial-monceau,new-imperial-monceau,New Impérial Monceau,,8区,综合家常中餐,家常中餐,sit_down,4.96,NPC,3.9,5,1,34,1.1,false,false,false,https://fandan.app/r/new-imperial-monceau/
+951,a-ma,a-ma,A-Ma,,2区,台湾菜,台湾菜,sit_down,4.96,NPC,4.1,4.38,3,10,0.28,false,false,false,https://fandan.app/r/a-ma/
+952,les-mets-exquis,les-mets-exquis,Les Mets Exquis,,94 Vitry-sur-Seine,综合家常中餐,综合家常中餐,sit_down,4.94,待观察,4.1,,0,19,,false,false,false,https://fandan.app/r/les-mets-exquis/
+953,the-alley-1e,the-alley,The alley,,1区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,4.93,NPC,4.4,2.15,5,2190,-2.25,false,false,false,https://fandan.app/r/the-alley/
+954,the-alley-9e,the-alley,The Alley,,9区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,4.93,NPC,4.4,2.15,5,646,-2.25,false,false,false,https://fandan.app/r/the-alley/
+955,the-alley,the-alley,The Alley,,13区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,4.93,NPC,4.1,2.15,5,511,-1.95,false,false,false,https://fandan.app/r/the-alley/
+956,nouilles-panda,nouilles-panda,Nouilles Panda,,2区,面馆·粉面,面食·小吃,casual_noodle,4.92,NPC,3.7,4.24,5,266,0.54,false,false,false,https://fandan.app/r/nouilles-panda/
+957,delices-de-chine,delices-de-chine,Délices de Chine,,92 Clichy,综合家常中餐,家常中餐,sit_down,4.89,NPC,3.8,,0,77,,false,false,false,https://fandan.app/r/delices-de-chine/
+958,la-maison-du-phenix,la-maison-du-phenix,La Maison du Phénix,,93 Montreuil,综合家常中餐,综合家常中餐,sit_down,4.84,NPC,3.7,,0,61,,false,false,false,https://fandan.app/r/la-maison-du-phenix/
+959,myumyu,myumyu,MyuMyu,,13区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,tea_dessert,4.82,NPC,4,2.33,4,261,-1.67,false,false,false,https://fandan.app/r/myumyu/
+960,palais-des-delices,palais-des-delices,Palais des Délices,,92 Boulogne-Billancourt,综合家常中餐,综合家常中餐,sit_down,4.82,NPC,3.6,,0,102,,false,false,false,https://fandan.app/r/palais-des-delices/
+961,le-grand-mandarin-de-montrouge,le-grand-mandarin-de-montrouge,Le Grand Mandarin de Montrouge,,92 Montrouge,东北菜,北京烤鸭·京菜,sit_down,4.79,NPC,3.8,4.66,4,181,0.86,false,false,false,https://fandan.app/r/le-grand-mandarin-de-montrouge/
+962,delices-wang,delices-wang,Délices Wang,,18区,综合家常中餐,综合家常中餐,sit_down,4.77,NPC,3.5,,0,41,,false,false,false,https://fandan.app/r/delices-wang/
+963,la-table-du-lamen,la-table-du-lamen,La Table du Lamen,,13区,川菜,家常中餐,sit_down,4.75,NPC,4.1,1.64,5,837,-2.46,false,false,false,https://fandan.app/r/la-table-du-lamen/
+964,la-maison-du-delice,la-maison-du-delice,La Maison du Délice,,12区,综合家常中餐,家常中餐,sit_down,4.74,NPC,3.7,5,1,185,1.3,false,false,false,https://fandan.app/r/la-maison-du-delice/
+965,molle-patisserie-13e,molle-patisserie,Mollé Pâtisserie (13e),甜品工坊(13区),13区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,tea_dessert,4.72,NPC,4.3,2.3,5,1377,-2,false,false,false,https://fandan.app/r/molle-patisserie/
+966,molle-patisserie-3e,molle-patisserie,Mollé Pâtisserie (3e),甜品工坊(3区),3区,奶茶·甜品·中式烘焙,港台糖水·甜品;中式烘焙·糕点,tea_dessert,4.72,NPC,4.1,2.3,6,326,-1.8,false,false,false,https://fandan.app/r/molle-patisserie/
+967,villa-bussy-restaurant-hongkongais,villa-bussy-restaurant-hongkongais,Villa Bussy « Restaurant HongKongais »,,77 Bussy-Saint-Georges,港式烧腊·茶餐厅,粤菜,sit_down,4.71,NPC,3.9,2.22,3,762,-1.68,false,false,false,https://fandan.app/r/villa-bussy-restaurant-hongkongais/
+968,le-chinois-gourmet,le-chinois-gourmet,Le Chinois Gourmet,,4区,综合家常中餐,早茶点心,sit_down,4.71,NPC,3.6,,0,213,,false,false,false,https://fandan.app/r/le-chinois-gourmet/
+969,chopstix-noodle-bar-les-arcades,chopstix-noodle-bar-les-arcades,Chopstix - Noodle Bar Les Arcades,,93 Noisy-le-Grand,面馆·粉面,面馆,sit_down,4.71,NPC,3.5,,0,38,,false,false,false,https://fandan.app/r/chopstix-noodle-bar-les-arcades/
+970,bubble-t-paris,bubble-t-paris,Bubble T. Paris,,14区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,4.7,NPC,3.7,4.51,5,616,0.81,false,false,false,https://fandan.app/r/bubble-t-paris/
+971,hunan-food,hunan-food,Hunan food,,15区,湘菜,川菜,sit_down,4.7,数据不足,5,5,1,3,0,false,false,false,https://fandan.app/r/hunan-food/
+972,venue-19,venue-19,九重天,九重天,3区,综合家常中餐,综合家常中餐,sit_down,4.68,数据不足,5,,0,3,,false,false,false,https://fandan.app/r/venue-19/
+973,mister-chen,mister-chen,Mister Chen,,13区,饺子·包子·生煎小吃,家常中餐,sit_down,4.63,NPC,3.4,5,5,230,1.6,false,false,false,https://fandan.app/r/mister-chen/
+974,snack-de-chine,snack-de-chine,川江号子砂锅居 Snack de chine,川江号子砂锅居 Snack de chine,9区,川菜,川菜,sit_down,4.62,NPC,3.6,4.17,5,471,0.57,false,false,false,https://fandan.app/r/snack-de-chine/
+975,chez-yang,chez-yang,Chez Yang,,94 Vincennes,综合家常中餐,家常中餐,sit_down,4.62,NPC,3.5,,0,127,,false,false,false,https://fandan.app/r/chez-yang/
+976,shanghai-express,shanghai-express,Shanghai express,,92 Issy-les-Moulineaux,上海·江浙本帮菜,江浙本帮菜,sit_down,4.6,NPC,3.5,4.85,2,65,1.35,false,false,false,https://fandan.app/r/shanghai-express/
+977,guimi-house,guimi-house,Guimi House,闺蜜甜品,10区,奶茶·甜品·中式烘焙,港台糖水·甜品;烤串;火锅,tea_dessert,4.58,NPC,4.1,1.35,5,766,-2.75,false,false,false,https://fandan.app/r/guimi-house/
+978,yun-tian,yun-tian,Yun Tian,,92 近郊,综合家常中餐,家常中餐,sit_down,4.57,NPC,3.5,2,1,119,-1.5,false,false,false,https://fandan.app/r/yun-tian/
+979,the-vert,the-vert,Thé Vert,,17区,综合家常中餐,综合家常中餐,sit_down,4.57,NPC,3.5,,0,84,,false,false,false,https://fandan.app/r/the-vert/
+980,hot-pot-noodles,hot-pot-noodles,Hot Pot Noodles,重庆火锅面(2区),2区,面馆·粉面,火锅,casual_noodle,4.5,NPC,3.5,3.21,5,635,-0.29,false,false,false,https://fandan.app/r/hot-pot-noodles/
+981,asie-daily,asie-daily,Asie Daily,,93 Aubervilliers,综合家常中餐,家常中餐,sit_down,4.5,NPC,3.5,,0,101,,false,false,false,https://fandan.app/r/asie-daily/
+982,hong-yuan-paris-aubervilliers,hong-yuan-paris-aubervilliers,Hong Yuan Paris / Aubervilliers,,93 Aubervilliers,综合家常中餐,综合家常中餐,sit_down,4.5,NPC,3.9,2.71,3,14,-1.19,false,false,false,https://fandan.app/r/hong-yuan-paris-aubervilliers/
+983,royal-wok,royal-wok,Royal Wok,,77 Champs-sur-Marne,综合家常中餐,综合家常中餐,sit_down,4.49,NPC,4,2.39,5,1346,-1.61,false,false,false,https://fandan.app/r/royal-wok/
+984,aux-delices-d-asie,aux-delices-d-asie,Aux Délices d’Asie,,92 Courbevoie,综合家常中餐,综合家常中餐,sit_down,4.48,待观察,3.6,,0,47,,false,false,false,https://fandan.app/r/aux-delices-d-asie/
+985,la-piece-de-b-uf,la-piece-de-b-uf,La Pièce de Bœuf,,19区,综合家常中餐,家常中餐,sit_down,4.42,NPC,3.5,,0,133,,false,false,false,https://fandan.app/r/la-piece-de-b-uf/
+986,veng-hour-la-defense,veng-hour,Veng Hour - La Défense,,92 近郊,综合家常中餐,综合家常中餐,sit_down,4.4,NPC,3.9,1.5,2,3367,-2.4,false,false,false,https://fandan.app/r/veng-hour/
+987,veng-hour-rosny-2,veng-hour,Veng Hour Rosny 2,,93 近郊,综合家常中餐,综合家常中餐,sit_down,4.4,NPC,3.7,1.5,0,766,-2.2,false,false,false,https://fandan.app/r/veng-hour/
+988,veng-hour-les-4-temps-niveau-1,veng-hour,Veng Hour Les 4 Temps - Niveau 1,,92 Puteaux,综合家常中餐,综合家常中餐,sit_down,4.4,NPC,4.7,1.5,0,667,-3.2,false,false,false,https://fandan.app/r/veng-hour/
+989,veng-hour-so-ouest,veng-hour,Veng hour So Ouest,,92 Levallois-Perret,综合家常中餐,综合家常中餐,sit_down,4.4,NPC,4.6,1.5,0,548,-3.1,false,false,false,https://fandan.app/r/veng-hour/
+990,veng-hour-boulogne,veng-hour,Veng Hour Boulogne,,92 Boulogne-Billancourt,综合家常中餐,综合家常中餐,sit_down,4.4,拉完了,4,1.5,0,198,-2.5,false,false,false,https://fandan.app/r/veng-hour/
+991,tocqueville-express,tocqueville-express,Tocqueville Express,,17区,综合家常中餐,综合家常中餐,sit_down,4.39,NPC,3.4,5,1,49,1.6,false,false,false,https://fandan.app/r/tocqueville-express/
+992,the-point,the-point,Thé Point,茶点,11区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,4.39,NPC,1.4,4.5,90,101,3.1,false,false,false,https://fandan.app/r/the-point/
+993,gourmet-d-asie,gourmet-d-asie,Gourmet d'Asie,,14区,综合家常中餐,早茶点心,sit_down,4.37,NPC,3.6,3.21,4,252,-0.39,false,false,false,https://fandan.app/r/gourmet-d-asie/
+994,gourmet-d-asie-94160-3a5k4,gourmet-d-asie,Gourmet d'Asie,,94 Saint-Mandé,综合家常中餐,早茶点心,casual_dining,4.37,NPC,3.8,3.21,1,193,-0.59,false,false,false,https://fandan.app/r/gourmet-d-asie/
+995,tai-yien,tai-yien,Tai Yien,,19区,综合家常中餐,家常中餐,sit_down,4.35,NPC,3.8,2.87,6,684,-0.93,false,false,false,https://fandan.app/r/tai-yien/
+996,aux-delices-de-chine,aux-delices-de-chine,Aux Délices de Chine,,92 近郊,综合家常中餐,家常中餐,sit_down,4.27,NPC,3.3,,0,24,,false,false,false,https://fandan.app/r/aux-delices-de-chine/
+997,maitre-panda,maitre-panda,Maitre Panda,,93 Montreuil,综合家常中餐,综合家常中餐,sit_down,4.26,NPC,3.4,5,2,211,1.6,false,false,false,https://fandan.app/r/maitre-panda/
+998,yoom-6e-arr,yoom,YOOM 6e Arr.,,6区,粤菜·早茶点心,广式早茶点心;早茶点心,casual_snack,4.24,NPC,4.2,3.13,16,794,-1.07,true,false,false,https://fandan.app/r/yoom/
+999,yoom-9e-arr,yoom,YOOM 9e Arr.,,9区,粤菜·早茶点心,广式早茶点心;早茶点心,casual_snack,4.24,NPC,4.2,3.13,11,528,-1.07,true,false,false,https://fandan.app/r/yoom/
+1000,gourmet-royal,gourmet-royal,Gourmet Royal,,19区,综合家常中餐,家常中餐,sit_down,4.23,NPC,3.6,1.88,2,172,-1.72,false,false,false,https://fandan.app/r/gourmet-royal/
+1001,coco-fresh-tea-juice,coco-fresh-tea,CoCo Fresh Tea & Juice,,3区,奶茶·甜品·中式烘焙,中式奶茶·茶饮,tea_dessert,4.18,NPC,3.9,1.75,5,84,-2.15,false,false,false,https://fandan.app/r/coco-fresh-tea/
+1002,venue-9,venue-9,潮州城大酒楼,潮州城大酒楼,13区,粤菜·早茶点心,粤菜海鲜酒楼,sit_down,4.17,NPC,3.4,4.29,5,1067,0.89,false,false,false,https://fandan.app/r/venue-9/
+1003,xuang,xuang,Xuang,,92 近郊,综合家常中餐,家常中餐,sit_down,4.1,NPC,3.4,,0,118,,false,false,false,https://fandan.app/r/xuang/
+1004,paulina-bol-d-or,paulina-bol-d-or,Paulina BOL D’OR,,94 Créteil,综合家常中餐,综合家常中餐,sit_down,4.1,NPC,3.2,5,1,38,1.8,false,false,false,https://fandan.app/r/paulina-bol-d-or/
+1005,delices-de-boulogne,delices-de-boulogne,Délices de Boulogne,,92 Boulogne-Billancourt,综合家常中餐,烤串,sit_down,4.02,NPC,3.3,,0,101,,false,false,false,https://fandan.app/r/delices-de-boulogne/
+1006,bonnes-saveurs,bonnes-saveurs,Bonnes Saveurs,,93 Aubervilliers,综合家常中餐,家常中餐,sit_down,4,NPC,3.6,1.68,2,15,-1.92,false,false,false,https://fandan.app/r/bonnes-saveurs/
+1007,diep,diep,Diep,,8区,综合家常中餐,家常中餐,sit_down,3.95,NPC,3.7,2.15,4,2187,-1.55,false,false,false,https://fandan.app/r/diep/
+1008,delices-de-satori,delices-de-satori,Délices de Satori,,20区,综合家常中餐,家常中餐,sit_down,3.95,NPC,3.1,,0,64,,false,false,false,https://fandan.app/r/delices-de-satori/
+1009,jie-jia,jie-jia,Jie Jia,二姐家,13区,饺子·包子·生煎小吃,家常中餐,sit_down,3.92,拉完了,3.7,2.53,5,512,-1.17,false,false,false,https://fandan.app/r/jie-jia/
+1010,delices-de-nathalie,delices-de-nathalie,Délices de Nathalie,,12区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,3.92,NPC,3.3,,0,126,,false,false,false,https://fandan.app/r/delices-de-nathalie/
+1011,le-restaurant-de-paris-93000-ivcfi,le-restaurant-de-paris-93000-ivcfi,Le Restaurant de Paris,,93 Bobigny,综合家常中餐,,casual_dining,3.92,NPC,3,4.62,5,33,1.62,false,false,false,https://fandan.app/r/le-restaurant-de-paris-93000-ivcfi/
+1012,dynasty,dynasty,Dynasty,,92 Courbevoie,综合家常中餐,家常中餐,sit_down,3.79,NPC,3.4,2.54,3,362,-0.86,false,false,false,https://fandan.app/r/dynasty/
+1013,le-chateau-d-or,le-chateau-d-or,Le Château d'Or,,94 Vincennes,综合家常中餐,综合家常中餐,sit_down,3.77,NPC,3.1,,0,126,,false,false,false,https://fandan.app/r/le-chateau-d-or/
+1014,wang-jiao,wang-jiao,Wang Jiao,,94 Charenton-le-Pont,综合家常中餐,烤串,sit_down,3.76,NPC,3.2,1,1,79,-2.2,false,false,false,https://fandan.app/r/wang-jiao/
+1015,saveur-d-asie,saveur-d-asie,Saveur d'Asie,,94 近郊,综合家常中餐,综合家常中餐,sit_down,3.74,NPC,3,,0,86,,false,false,false,https://fandan.app/r/saveur-d-asie/
+1016,coin-de-paradis,coin-de-paradis,Coin de Paradis,,3区,综合家常中餐,家常中餐,sit_down,3.69,拉完了,3.6,2.33,5,452,-1.27,false,false,false,https://fandan.app/r/coin-de-paradis/
+1017,bay-2-chine-77090-r0wem,bay-2-chine-77090-r0wem,Bay 2 Chine,,77 近郊,综合家常中餐,,casual_dining,3.64,NPC,3.2,,0,392,,false,false,false,https://fandan.app/r/bay-2-chine-77090-r0wem/
+1018,les-gourmets-de-galilee,les-gourmets-de-galilee,Les Gourmets de Galilée,,16区,综合家常中餐,家常中餐,sit_down,3.64,NPC,3,,0,30,,false,false,false,https://fandan.app/r/les-gourmets-de-galilee/
+1019,le-dragon-d-or,le-dragon-d-or,Le Dragon d'Or,,20区,粤菜·早茶点心,家常中餐,sit_down,3.52,NPC,2.9,,0,69,,false,false,false,https://fandan.app/r/le-dragon-d-or/
+1020,bonjour-patisserie,bonjour-patisserie,Bonjour Pâtisserie 你好蛋糕,Bonjour Pâtisserie 你好蛋糕,20区,奶茶·甜品·中式烘焙,中式烘焙·糕点,tea_dessert,3.49,NPC,3.7,1.4,5,101,-2.3,false,false,false,https://fandan.app/r/bonjour-patisserie/
+1021,mo-mo-chinese-street-food-94000-offg4,mo-mo-chinese-street-food-94000-offg4,MO&MO Chinese street food 肉夹馍,MO&MO Chinese street food 肉夹馍,94 Créteil,饺子·包子·生煎小吃,中式饼类小吃,casual_dining,3.48,数据不足,5,,0,1,,false,false,false,https://fandan.app/r/mo-mo-chinese-street-food-94000-offg4/
+1022,au-jardin-suspendu,au-jardin-suspendu,Au Jardin Suspendu,鸿云居,92 Puteaux,综合家常中餐,烤串,sit_down,3.37,NPC,3,3.87,2,253,0.87,false,false,false,https://fandan.app/r/au-jardin-suspendu/
+1023,royale-d-asie,royale-d-asie,Royale d'Asie,,1区,综合家常中餐,综合家常中餐,sit_down,3.32,NPC,3.1,2.31,4,235,-0.79,false,false,false,https://fandan.app/r/royale-d-asie/
+1024,fresh-cube,fresh-cube,Fresh Cube,,13区,奶茶·甜品·中式烘焙,奶茶·果茶,tea_dessert,3.3,NPC,2.9,,0,109,,false,false,false,https://fandan.app/r/fresh-cube/
+1025,tang-gourmet-93500,tang-gourmet,Tang Gourmet,,93 Pantin,港式烧腊·茶餐厅,港式烧腊;早茶点心,sit_down,3.23,NPC,4.1,2.24,5,1929,-1.86,false,false,false,https://fandan.app/r/tang-gourmet/
+1026,tang-gourmet-75013,tang-gourmet,Tang Gourmet,,13区,港式烧腊·茶餐厅,港式烧腊;早茶点心,sit_down,3.23,NPC,3.6,2.24,5,1462,-1.36,false,false,false,https://fandan.app/r/tang-gourmet/
+1027,tang-gourmet-77185,tang-gourmet,Tang Gourmet,,77 Lognes,港式烧腊·茶餐厅,港式烧腊;早茶点心,sit_down,3.23,NPC,3.9,2.24,1,788,-1.66,false,false,false,https://fandan.app/r/tang-gourmet/
+1028,tang-gourmet-75020,tang-gourmet,Tang Gourmet,,20区,港式烧腊·茶餐厅,港式烧腊;早茶点心,sit_down,3.23,NPC,3.5,2.24,6,260,-1.26,false,false,false,https://fandan.app/r/tang-gourmet/
+1029,tang-gourmet,tang-gourmet,Tang gourmet,,13区,港式烧腊·茶餐厅,港式烧腊;早茶点心,sit_down,3.23,NPC,3.7,2.24,0,98,-1.46,false,false,false,https://fandan.app/r/tang-gourmet/
+1030,foc-hour,foc-hour,Foc-Hour,,17区,综合家常中餐,家常中餐,sit_down,3.14,NPC,2.6,5,3,83,2.4,false,false,false,https://fandan.app/r/foc-hour/
+1031,cn-93300-aac3c3,cn-93300-aac3c3,天味烤全羊,天味烤全羊,93 Aubervilliers,中式烧烤·烤串,中式烧烤,sit_down,2.94,NPC,1.5,4.52,9,12,3.02,false,false,false,https://fandan.app/r/cn-93300-aac3c3/
+1032,lotus-bleu,lotus-bleu,Lotus Bleu,日月星,92 Puteaux,综合家常中餐,烤串,sit_down,2.92,NPC,3.4,1.41,3,303,-1.99,false,false,false,https://fandan.app/r/lotus-bleu/
+1033,lotus-bleu-92300,lotus-bleu,Lotus Bleu,日月星,92 Levallois-Perret,综合家常中餐,烤串,sit_down,2.92,NPC,3.4,1.41,2,127,-1.99,false,false,false,https://fandan.app/r/lotus-bleu/
+1034,restaurant-china,restaurant-china,Restaurant China,,4区,综合家常中餐,家常中餐,sit_down,2.73,NPC,3.1,2.22,3,1445,-0.88,false,false,false,https://fandan.app/r/restaurant-china/
+1035,colombe-d-asie,colombe-d-asie,Colombe d'Asie,,92 Asnières-sur-Seine,综合家常中餐,家常中餐,sit_down,2.5,NPC,1.8,1,2,153,-0.8,false,false,false,https://fandan.app/r/colombe-d-asie/

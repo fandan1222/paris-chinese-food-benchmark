@@ -1,100 +1,100 @@
-dish_board_slug,dish_board_name,parent_cuisine_slug,board_rank,brand_key,name,arrondissement,v62_score,tier,fandan_url
-kaoyu,烤鱼,,1,890-restaurant-11,890餐厅（11区） · 890 Restaurant 11,11区,9.05,夯,https://fandan.app/r/890-restaurant-11/
+dish_board_slug,dish_board_name,parent_cuisine_slug,board_rank,brand_key,name,arrondissement,v63_score,tier,fandan_url
+kaoyu,烤鱼,,1,890-restaurant-11,890餐厅（11区） · 890 Restaurant 11,11区,9.06,夯,https://fandan.app/r/890-restaurant-11/
 kaoyu,烤鱼,,2,li-er-jia-mala,李二家麻辣烫·烤鱼 · MALA MALA,3区,8.55,顶级,https://fandan.app/r/li-er-jia-mala/
-kaoyu,烤鱼,,3,restaurant-yanhuo,烟伙中式烧烤 · Restaurant Yanhuo 烟伙,2区,8.33,顶级,https://fandan.app/r/restaurant-yanhuo/
-kaoyu,烤鱼,,4,chez-orange,Chez Orange,9区,8.1,人上人,https://fandan.app/r/chez-orange/
-kaoyu,烤鱼,,5,le-resto-des-amis,Resto des amis 友滋友味 · Le Resto des Amis,15区,8.09,人上人,https://fandan.app/r/le-resto-des-amis/
-kaoyu,烤鱼,,6,restaurant-sichuan-75009,Restaurant Sichuan 川里川外,9区,7.9,人上人,https://fandan.app/r/restaurant-sichuan-75009/
-shuizhuyu,水煮鱼·酸菜鱼,,1,au-pays-de-confucius,Au délice de Confucius 面都 · Au Pays de Confucius,13区,8.43,顶级,https://fandan.app/r/au-pays-de-confucius/
-shuizhuyu,水煮鱼·酸菜鱼,,2,restaurant-sichuan-75009,Restaurant Sichuan 川里川外,9区,7.9,人上人,https://fandan.app/r/restaurant-sichuan-75009/
-shuizhuyu,水煮鱼·酸菜鱼,,3,dao,道餐廳 · Dao,13区,7.06,NPC,https://fandan.app/r/dao/
-shuizhuyu,水煮鱼·酸菜鱼,,4,maison-de-chengdu,古味成都MaisonDeChengdu · Maison de Chengdu,3区,6.52,NPC,https://fandan.app/r/maison-de-chengdu/
-shuizhuyu,水煮鱼·酸菜鱼,,5,au-piment-du-centre,蜀园川菜 · Au Piment du Centre,4区,5.68,NPC,https://fandan.app/r/au-piment-du-centre/
-maocai-chuanchuan,冒菜·串串,,1,tangji-chuan-chuan,唐记串串香 · Tangji Chuan Chuan,11区,9.06,夯,https://fandan.app/r/tangji-chuan-chuan/
+kaoyu,烤鱼,,3,chez-orange,橙都 Chez Orange · Chez Orange,9区,8.3,顶级,https://fandan.app/r/chez-orange/
+kaoyu,烤鱼,,4,restaurant-yanhuo,烟伙中式烧烤 · Restaurant Yanhuo 烟伙,2区,8.27,顶级,https://fandan.app/r/restaurant-yanhuo/
+kaoyu,烤鱼,,5,le-resto-des-amis,Resto des amis 友滋友味 · Le Resto des Amis,15区,8.03,人上人,https://fandan.app/r/le-resto-des-amis/
+kaoyu,烤鱼,,6,restaurant-sichuan-75009,Restaurant Sichuan 川里川外,9区,7.93,人上人,https://fandan.app/r/restaurant-sichuan-75009/
+shuizhuyu,水煮鱼·酸菜鱼,,1,au-pays-de-confucius,Au délice de Confucius 面都 · Au Pays de Confucius,13区,8.48,顶级,https://fandan.app/r/au-pays-de-confucius/
+shuizhuyu,水煮鱼·酸菜鱼,,2,restaurant-sichuan-75009,Restaurant Sichuan 川里川外,9区,7.93,人上人,https://fandan.app/r/restaurant-sichuan-75009/
+shuizhuyu,水煮鱼·酸菜鱼,,3,dao,道餐廳 · Dao,13区,7.25,NPC,https://fandan.app/r/dao/
+shuizhuyu,水煮鱼·酸菜鱼,,4,maison-de-chengdu,古味成都MaisonDeChengdu · Maison de Chengdu,3区,6.49,NPC,https://fandan.app/r/maison-de-chengdu/
+shuizhuyu,水煮鱼·酸菜鱼,,5,au-piment-du-centre,蜀园川菜 · Au Piment du Centre,4区,5.74,NPC,https://fandan.app/r/au-piment-du-centre/
+maocai-chuanchuan,冒菜·串串,,1,tangji-chuan-chuan,唐记串串香 · Tangji Chuan Chuan,11区,9.13,夯,https://fandan.app/r/tangji-chuan-chuan/
 maocai-chuanchuan,冒菜·串串,,2,li-er-jia-mala,李二家麻辣烫·烤鱼 · MALA MALA,3区,8.55,顶级,https://fandan.app/r/li-er-jia-mala/
 maocai-chuanchuan,冒菜·串串,,3,mala-town,俏厨娘麻辣烫 · Mala Town Paris,3区,8.55,顶级,https://fandan.app/r/mala-town/
-maocai-chuanchuan,冒菜·串串,,4,miss-gu-malatang,Miss GU MALATANG 巴黎小谷姐姐麻辣烫,10区,6.84,NPC,https://fandan.app/r/miss-gu-malatang/
-maocai-chuanchuan,冒菜·串串,,5,venue-2,串意无限,10区,6.43,NPC,https://fandan.app/r/venue-2/
-peking-duck,北京烤鸭,,1,la-legende-du-canard,匠鸭传奇 · La Légende du Canard,8区,8.46,顶级,https://fandan.app/r/la-legende-du-canard/
-peking-duck,北京烤鸭,,2,jingpintang,京品堂北京烤鸭 · Canard Doré,9区,8.28,顶级,https://fandan.app/r/jingpintang/
-peking-duck,北京烤鸭,,3,saturne,巴鄉悦語 · Saturne,15区,8.24,人上人,https://fandan.app/r/saturne/
-peking-duck,北京烤鸭,,4,le-bonheur-de-chine,Le Bonheur de Chine,92 近郊,7.89,人上人,https://fandan.app/r/le-bonheur-de-chine/
+maocai-chuanchuan,冒菜·串串,,4,miss-gu-malatang,Miss GU MALATANG 巴黎小谷姐姐麻辣烫,10区,6.83,NPC,https://fandan.app/r/miss-gu-malatang/
+maocai-chuanchuan,冒菜·串串,,5,venue-2,串意无限,10区,6.59,NPC,https://fandan.app/r/venue-2/
+peking-duck,北京烤鸭,,1,la-legende-du-canard,匠鸭传奇 · La Légende du Canard,8区,8.73,顶级,https://fandan.app/r/la-legende-du-canard/
+peking-duck,北京烤鸭,,2,jingpintang,京品堂北京烤鸭 · Canard Doré,9区,8.36,顶级,https://fandan.app/r/jingpintang/
+peking-duck,北京烤鸭,,3,saturne,巴鄉悦語 · Saturne,15区,8.36,顶级,https://fandan.app/r/saturne/
+peking-duck,北京烤鸭,,4,le-bonheur-de-chine,Le Bonheur de Chine,92 近郊,7.77,人上人,https://fandan.app/r/le-bonheur-de-chine/
 peking-duck,北京烤鸭,,5,restaurant-bayan,Restaurant Bayan,4区,7.44,NPC,https://fandan.app/r/restaurant-bayan/
-peking-duck,北京烤鸭,,6,village-tao-tao,Village Tao Tao,13区,6.83,NPC,https://fandan.app/r/village-tao-tao/
-xiaolongbao,小笼包,,1,hutong-paris,HuTong Paris,5区,8.93,顶级,https://fandan.app/r/hutong-paris/
+peking-duck,北京烤鸭,,6,village-tao-tao,Village Tao Tao,13区,6.94,NPC,https://fandan.app/r/village-tao-tao/
+xiaolongbao,小笼包,,1,hutong-paris,HuTong Paris,5区,8.91,顶级,https://fandan.app/r/hutong-paris/
 xiaolongbao,小笼包,,2,bao-nan,Bao nan,9区,8.69,顶级,https://fandan.app/r/bao-nan/
 xiaolongbao,小笼包,,3,tiger-tiger,Tiger Tiger,10区,8.67,顶级,https://fandan.app/r/tiger-tiger/
-xiaolongbao,小笼包,,4,chez-ann-paradis,Chez Ann Paradis,10区,8.6,顶级,https://fandan.app/r/chez-ann-paradis/
-xiaolongbao,小笼包,,5,la-taverne-de-zhao,赵家酒馆 · Opéra · La Taverne de Zhao - Louvre,2区,8.55,顶级,https://fandan.app/r/la-taverne-de-zhao/
-xiaolongbao,小笼包,,6,fat-bao,Fat Bao,9区,8.47,顶级,https://fandan.app/r/fat-bao/
-xiaolongbao,小笼包,,7,ycy,YCY,9区,8.42,顶级,https://fandan.app/r/ycy/
-xiaolongbao,小笼包,,8,shin-ye,Shin Ye,15区,8.33,顶级,https://fandan.app/r/shin-ye/
-xiaolongbao,小笼包,,9,au-bourgeon-d-or,椿记小馆 · Au Bourgeon d'Or,13区,8.29,顶级,https://fandan.app/r/au-bourgeon-d-or/
-xiaolongbao,小笼包,,10,ravioli-nord-est,东北饺子馆 · Raviolis Nord Est,1区,8.29,顶级,https://fandan.app/r/ravioli-nord-est/
-xiaolongbao,小笼包,,11,aloha-poke,ALOHA POKE 馄饨 水饺,7区,8.26,顶级,https://fandan.app/r/aloha-poke/
-xiaolongbao,小笼包,,12,dimsum-nouilles,Dimsum Nouilles 见一面,13区,8.15,人上人,https://fandan.app/r/dimsum-nouilles/
+xiaolongbao,小笼包,,4,la-taverne-de-zhao,赵家酒馆 · Opéra · La Taverne de Zhao - Louvre,2区,8.55,顶级,https://fandan.app/r/la-taverne-de-zhao/
+xiaolongbao,小笼包,,5,ravioli-nord-est,东北饺子馆 · Raviolis Nord Est,1区,8.55,顶级,https://fandan.app/r/ravioli-nord-est/
+xiaolongbao,小笼包,,6,chez-ann-paradis,Chez Ann Paradis,10区,8.52,顶级,https://fandan.app/r/chez-ann-paradis/
+xiaolongbao,小笼包,,7,ycy,YCY,9区,8.4,顶级,https://fandan.app/r/ycy/
+xiaolongbao,小笼包,,8,aloha-poke,ALOHA POKE 馄饨 水饺,7区,8.26,顶级,https://fandan.app/r/aloha-poke/
+xiaolongbao,小笼包,,9,fat-bao,Fat Bao,9区,8.22,人上人,https://fandan.app/r/fat-bao/
+xiaolongbao,小笼包,,10,au-bourgeon-d-or,椿记小馆 · Au Bourgeon d'Or,13区,8.19,人上人,https://fandan.app/r/au-bourgeon-d-or/
+xiaolongbao,小笼包,,11,dimsum-nouilles,Dimsum Nouilles 见一面,13区,8.18,人上人,https://fandan.app/r/dimsum-nouilles/
+xiaolongbao,小笼包,,12,shin-ye,Shin Ye,15区,8.17,人上人,https://fandan.app/r/shin-ye/
 xiaolongbao,小笼包,,13,fu-dim,Fu Dim,92 Levallois,8.1,人上人,https://fandan.app/r/fu-dim/
-xiaolongbao,小笼包,,14,mian,Mian!,10区,8.04,人上人,https://fandan.app/r/mian/
-xiaolongbao,小笼包,,15,fouxing,Fouxing,5区,7.9,人上人,https://fandan.app/r/fouxing/
-xiaolongbao,小笼包,,16,little-shao,Little Shao,8区,7.76,人上人,https://fandan.app/r/little-shao/
-xiaolongbao,小笼包,,17,le-royal-china,大中国巴黎 · Le Royal China,3区,7.76,人上人,https://fandan.app/r/le-royal-china/
+xiaolongbao,小笼包,,14,mian,Mian!,10区,8.07,人上人,https://fandan.app/r/mian/
+xiaolongbao,小笼包,,15,fouxing,Fouxing,5区,7.83,人上人,https://fandan.app/r/fouxing/
+xiaolongbao,小笼包,,16,little-shao,Little Shao,8区,7.82,人上人,https://fandan.app/r/little-shao/
+xiaolongbao,小笼包,,17,le-royal-china,大中国巴黎 · Le Royal China,3区,7.8,人上人,https://fandan.app/r/le-royal-china/
 xiaolongbao,小笼包,,18,venue-13,江南·南京盐水鸭,13区,7.73,人上人,https://fandan.app/r/venue-13/
-xiaolongbao,小笼包,,19,autour-du-yangtse,食尚煮意 · Autour du Yangtse (食尚煮意),9区,7.07,NPC,https://fandan.app/r/autour-du-yangtse/
-xiaolongbao,小笼包,,20,shifu,Shifu,3区,7.06,NPC,https://fandan.app/r/shifu/
+xiaolongbao,小笼包,,19,autour-du-yangtse,食尚煮意 · Autour du Yangtse (食尚煮意),9区,7.11,NPC,https://fandan.app/r/autour-du-yangtse/
+xiaolongbao,小笼包,,20,shifu,Shifu,3区,6.4,NPC,https://fandan.app/r/shifu/
 beef-noodle,牛肉面,,1,o-grand-bol,大碗面 · Ô Grand Bol,6区,9.05,顶级,https://fandan.app/r/o-grand-bol/
-beef-noodle,牛肉面,,2,les-nouilles-dansantes,Les Nouilles Dansantes,9区,8.91,顶级,https://fandan.app/r/les-nouilles-dansantes/
-beef-noodle,牛肉面,,3,winner-s-noodles-face-noodles,Winner's Noodles (Face Noodles),9区,8.9,顶级,https://fandan.app/r/winner-s-noodles-face-noodles/
-beef-noodle,牛肉面,,4,guli,La Seine湖南米粉 · GuLi,1区,8.86,顶级,https://fandan.app/r/guli/
-beef-noodle,牛肉面,,5,mulan-nouilles-bar,MULAN Nouilles BAR 木蘭,4区,8.85,顶级,https://fandan.app/r/mulan-nouilles-bar/
-beef-noodle,牛肉面,,6,my-noodles,My Noodles,6区,8.79,顶级,https://fandan.app/r/my-noodles/
-beef-noodle,牛肉面,,7,azhen-pates,阿珍面馆(restaurant café azhen) Nouilles fraiches maison. · Azhen pâtes,14区,8.76,顶级,https://fandan.app/r/azhen-pates/
-beef-noodle,牛肉面,,8,kike,Kiké,2区,8.73,顶级,https://fandan.app/r/kike/
-beef-noodle,牛肉面,,9,mian-75009,Mian (面),9区,8.7,顶级,https://fandan.app/r/mian-75009/
-beef-noodle,牛肉面,,10,nouilles-danseuses,Nouilles danseuses,15区,8.68,顶级,https://fandan.app/r/nouilles-danseuses/
-beef-noodle,牛肉面,,11,miyan-paris-9,MIYAN Paris 9,9区,8.62,顶级,https://fandan.app/r/miyan-paris-9/
+beef-noodle,牛肉面,,2,winner-s-noodles-face-noodles,Winner's Noodles (Face Noodles),9区,8.92,顶级,https://fandan.app/r/winner-s-noodles-face-noodles/
+beef-noodle,牛肉面,,3,mulan-nouilles-bar,MULAN Nouilles BAR 木蘭,4区,8.87,顶级,https://fandan.app/r/mulan-nouilles-bar/
+beef-noodle,牛肉面,,4,les-nouilles-dansantes,Les Nouilles Dansantes,9区,8.84,顶级,https://fandan.app/r/les-nouilles-dansantes/
+beef-noodle,牛肉面,,5,my-noodles,My Noodles,6区,8.77,顶级,https://fandan.app/r/my-noodles/
+beef-noodle,牛肉面,,6,azhen-pates,阿珍面馆(restaurant café azhen) Nouilles fraiches maison. · Azhen pâtes,14区,8.69,顶级,https://fandan.app/r/azhen-pates/
+beef-noodle,牛肉面,,7,kike,Kiké,2区,8.69,顶级,https://fandan.app/r/kike/
+beef-noodle,牛肉面,,8,mian-75009,Mian (面),9区,8.66,顶级,https://fandan.app/r/mian-75009/
+beef-noodle,牛肉面,,9,miyan-paris-9,MIYAN Paris 9,9区,8.64,顶级,https://fandan.app/r/miyan-paris-9/
+beef-noodle,牛肉面,,10,noo,Noo,9区,8.64,顶级,https://fandan.app/r/noo/
+beef-noodle,牛肉面,,11,nouilles-danseuses,Nouilles danseuses,15区,8.63,顶级,https://fandan.app/r/nouilles-danseuses/
 beef-noodle,牛肉面,,12,la-taverne-de-zhao,赵家酒馆 · Opéra · La Taverne de Zhao - Louvre,2区,8.55,顶级,https://fandan.app/r/la-taverne-de-zhao/
-beef-noodle,牛肉面,,13,noo,Noo,9区,8.49,顶级,https://fandan.app/r/noo/
-beef-noodle,牛肉面,,14,foodi-jia-ba-buay,呷饱未台湾菜 · Foodi Jia-Ba-Buay,2区,8.46,顶级,https://fandan.app/r/foodi-jia-ba-buay/
-beef-noodle,牛肉面,,15,noigris,Noigris,8区,8.44,顶级,https://fandan.app/r/noigris/
-beef-noodle,牛肉面,,16,au-pays-de-confucius,Au délice de Confucius 面都 · Au Pays de Confucius,13区,8.43,顶级,https://fandan.app/r/au-pays-de-confucius/
-beef-noodle,牛肉面,,17,mia-mia-kitchen,米雅米雅 · MIA MIA kitchen,8区,8.43,顶级,https://fandan.app/r/mia-mia-kitchen/
-beef-noodle,牛肉面,,18,sanchuan,三川 · Sanchuan (三川),5区,8.41,顶级,https://fandan.app/r/sanchuan/
-beef-noodle,牛肉面,,19,ada-anna,四月 · Ada & Anna,5区,8.4,顶级,https://fandan.app/r/ada-anna/
-beef-noodle,牛肉面,,20,atelier-mala-paris-pigalle,Atelier Mala Paris Pigalle,9区,8.31,顶级,https://fandan.app/r/atelier-mala-paris-pigalle/
-beef-noodle,牛肉面,,21,nouille-shop,Nouille Shop,11区,8.3,顶级,https://fandan.app/r/nouille-shop/
-beef-noodle,牛肉面,,22,ca-roule,Ça Roule !! 強強滾,8区,8.3,顶级,https://fandan.app/r/ca-roule/
-beef-noodle,牛肉面,,23,magic-noodles,Magic Noodles,15区,8.3,顶级,https://fandan.app/r/magic-noodles/
-beef-noodle,牛肉面,,24,folie-piment,Folie piment,11区,8.25,顶级,https://fandan.app/r/folie-piment/
-beef-noodle,牛肉面,,25,chez-cay,Chez Cay,3区,8.22,人上人,https://fandan.app/r/chez-cay/
-beef-noodle,牛肉面,,26,dnoodles-70,D noodles 70 ( 娣小面） · DNoodles 70,3区,8.21,人上人,https://fandan.app/r/dnoodles-70/
-beef-noodle,牛肉面,,27,noodle-house,Noodle House 好面坊,4区,8.19,人上人,https://fandan.app/r/noodle-house/
-beef-noodle,牛肉面,,28,miam-miam-cool,面酷重庆小面 · Mian Mian Cool,9区,8.03,人上人,https://fandan.app/r/miam-miam-cool/
-beef-noodle,牛肉面,,29,mwok-nouilles-chinoises,MWOK-Nouilles Chinoises,11区,7.87,人上人,https://fandan.app/r/mwok-nouilles-chinoises/
-beef-noodle,牛肉面,,30,la-cuisine-d-eva,LA CUISINE D'EVA - 龙江手工饺子面,11区,7.86,人上人,https://fandan.app/r/la-cuisine-d-eva/
-beef-noodle,牛肉面,,31,dnoodles-republique,DNoodles娣小面 - Republique,11区,7.85,人上人,https://fandan.app/r/dnoodles-republique/
-beef-noodle,牛肉面,,32,la-maison-des-nouilles,La Maison des Nouilles,8区,7.84,人上人,https://fandan.app/r/la-maison-des-nouilles/
-beef-noodle,牛肉面,,33,salabao,salabao - 老潼关肉夹馍 牛肉拉面,17区,7.74,人上人,https://fandan.app/r/salabao/
-beef-noodle,牛肉面,,34,happy-nouilles,开心面馆 · Happy Nouilles,3区,7.54,人上人,https://fandan.app/r/happy-nouilles/
-beef-noodle,牛肉面,,35,red-fafa,Red Fafa,10区,7.38,NPC,https://fandan.app/r/red-fafa/
-beef-noodle,牛肉面,,36,trois-fois-plus-de-piment,三倍辣 · Trois Fois Plus de Piment,3区,7.03,NPC,https://fandan.app/r/trois-fois-plus-de-piment/
-beef-noodle,牛肉面,,37,la-table-du-lamen,La Table du Lamen,13区,4.8,NPC,https://fandan.app/r/la-table-du-lamen/
-guobaorou,锅包肉·溜肉段,,1,890-restaurant-11,890餐厅（11区） · 890 Restaurant 11,11区,9.05,夯,https://fandan.app/r/890-restaurant-11/
-guobaorou,锅包肉·溜肉段,,2,le-regal,约吧巴黎烧烤 · Le Régal,11区,8.93,顶级,https://fandan.app/r/le-regal/
-guobaorou,锅包肉·溜肉段,,3,l-auberge-de-chine,这里东北菜 · L'auberge de Chine,3区,8.75,顶级,https://fandan.app/r/l-auberge-de-chine/
-guobaorou,锅包肉·溜肉段,,4,o-ble-chinese-canteen,食光小厨 · O'Blé Chinese Canteen,1区,8.23,人上人,https://fandan.app/r/o-ble-chinese-canteen/
-guobaorou,锅包肉·溜肉段,,5,b-b-l-est,B&B L'EST 大吃二喝,10区,8.13,人上人,https://fandan.app/r/b-b-l-est/
-guobaorou,锅包肉·溜肉段,,6,le-resto-des-amis,Resto des amis 友滋友味 · Le Resto des Amis,15区,8.09,人上人,https://fandan.app/r/le-resto-des-amis/
-guobaorou,锅包肉·溜肉段,,7,venue-75010,东北铁锅炖,10区,7.74,人上人,https://fandan.app/r/venue-75010/
-guobaorou,锅包肉·溜肉段,,8,la-perle-de-dalian,溢香居 · La Perle de Dalian,11区,7.7,人上人,https://fandan.app/r/la-perle-de-dalian/
-guobaorou,锅包肉·溜肉段,,9,ji-bai-he,吉百合饺子馆 · Ji Bai He,15区,7.66,人上人,https://fandan.app/r/ji-bai-he/
-guobaorou,锅包肉·溜肉段,,10,venue-75006,食味真火,6区,7.18,NPC,https://fandan.app/r/venue-75006/
-guobaorou,锅包肉·溜肉段,,11,chez-mamie,Chez Mamie,3区,6.97,NPC,https://fandan.app/r/chez-mamie/
-guobaorou,锅包肉·溜肉段,,12,saveur-de-bles,麦香 · Saveur de Blés,13区,6.32,NPC,https://fandan.app/r/saveur-de-bles/
-guobaorou,锅包肉·溜肉段,,13,cn-75013-e3aa31,天天旺,13区,6.19,NPC,https://fandan.app/r/cn-75013-e3aa31/
-ganguo,干锅,,1,qiao-jiang-nan,俏江南 · Qiao Jiang Nan,9区,8.8,顶级,https://fandan.app/r/qiao-jiang-nan/
-ganguo,干锅,,2,o-ble-chinese-canteen,食光小厨 · O'Blé Chinese Canteen,1区,8.23,人上人,https://fandan.app/r/o-ble-chinese-canteen/
-ganguo,干锅,,3,jin-xiu,JINXIU RESTAURANT(锦绣） · Jin Xiu,12区,8.19,人上人,https://fandan.app/r/jin-xiu/
+beef-noodle,牛肉面,,13,au-pays-de-confucius,Au délice de Confucius 面都 · Au Pays de Confucius,13区,8.48,顶级,https://fandan.app/r/au-pays-de-confucius/
+beef-noodle,牛肉面,,14,noigris,Noigris,8区,8.45,顶级,https://fandan.app/r/noigris/
+beef-noodle,牛肉面,,15,foodi-jia-ba-buay,呷饱未台湾菜 · Foodi Jia-Ba-Buay,2区,8.44,顶级,https://fandan.app/r/foodi-jia-ba-buay/
+beef-noodle,牛肉面,,16,sanchuan,三川 · Sanchuan (三川),5区,8.4,顶级,https://fandan.app/r/sanchuan/
+beef-noodle,牛肉面,,17,mia-mia-kitchen,米雅米雅 · MIA MIA kitchen,8区,8.35,顶级,https://fandan.app/r/mia-mia-kitchen/
+beef-noodle,牛肉面,,18,ca-roule,Ça Roule !! 強強滾,8区,8.32,顶级,https://fandan.app/r/ca-roule/
+beef-noodle,牛肉面,,19,magic-noodles,Magic Noodles,15区,8.29,顶级,https://fandan.app/r/magic-noodles/
+beef-noodle,牛肉面,,20,ada-anna,四月 · Ada & Anna,5区,8.26,顶级,https://fandan.app/r/ada-anna/
+beef-noodle,牛肉面,,21,dnoodles-70,D noodles 70 ( 娣小面） · DNoodles 70,3区,8.24,人上人,https://fandan.app/r/dnoodles-70/
+beef-noodle,牛肉面,,22,nouille-shop,Nouille Shop,11区,8.21,人上人,https://fandan.app/r/nouille-shop/
+beef-noodle,牛肉面,,23,noodle-house,Noodle House 好面坊,4区,8.2,人上人,https://fandan.app/r/noodle-house/
+beef-noodle,牛肉面,,24,atelier-mala-paris-pigalle,Atelier Mala Paris Pigalle,9区,8.16,人上人,https://fandan.app/r/atelier-mala-paris-pigalle/
+beef-noodle,牛肉面,,25,folie-piment,Folie piment,11区,8.15,人上人,https://fandan.app/r/folie-piment/
+beef-noodle,牛肉面,,26,guli,La Seine湖南米粉 · GuLi,1区,8.14,人上人,https://fandan.app/r/guli/
+beef-noodle,牛肉面,,27,chez-cay,Chez Cay,3区,8.12,人上人,https://fandan.app/r/chez-cay/
+beef-noodle,牛肉面,,28,miam-miam-cool,面酷重庆小面 · Mian Mian Cool,9区,8.11,人上人,https://fandan.app/r/miam-miam-cool/
+beef-noodle,牛肉面,,29,la-maison-des-nouilles,La Maison des Nouilles,8区,8.01,人上人,https://fandan.app/r/la-maison-des-nouilles/
+beef-noodle,牛肉面,,30,mwok-nouilles-chinoises,MWOK-Nouilles Chinoises,11区,7.88,人上人,https://fandan.app/r/mwok-nouilles-chinoises/
+beef-noodle,牛肉面,,31,la-cuisine-d-eva,LA CUISINE D'EVA - 龙江手工饺子面,11区,7.84,人上人,https://fandan.app/r/la-cuisine-d-eva/
+beef-noodle,牛肉面,,32,salabao,salabao - 老潼关肉夹馍 牛肉拉面,17区,7.82,人上人,https://fandan.app/r/salabao/
+beef-noodle,牛肉面,,33,happy-nouilles,开心面馆 · Happy Nouilles,3区,7.57,人上人,https://fandan.app/r/happy-nouilles/
+beef-noodle,牛肉面,,34,red-fafa,Red Fafa,10区,7.4,NPC,https://fandan.app/r/red-fafa/
+beef-noodle,牛肉面,,35,trois-fois-plus-de-piment,三倍辣 · Trois Fois Plus de Piment,3区,6.97,NPC,https://fandan.app/r/trois-fois-plus-de-piment/
+beef-noodle,牛肉面,,36,dnoodles-republique,DNoodles娣小面 - Republique,11区,6.45,NPC,https://fandan.app/r/dnoodles-republique/
+beef-noodle,牛肉面,,37,la-table-du-lamen,La Table du Lamen,13区,4.75,NPC,https://fandan.app/r/la-table-du-lamen/
+guobaorou,锅包肉·溜肉段,,1,le-regal,约吧巴黎烧烤 · Le Régal,11区,9.24,夯,https://fandan.app/r/le-regal/
+guobaorou,锅包肉·溜肉段,,2,890-restaurant-11,890餐厅（11区） · 890 Restaurant 11,11区,9.06,夯,https://fandan.app/r/890-restaurant-11/
+guobaorou,锅包肉·溜肉段,,3,l-auberge-de-chine,这里东北菜 · L'auberge de Chine,3区,8.85,顶级,https://fandan.app/r/l-auberge-de-chine/
+guobaorou,锅包肉·溜肉段,,4,o-ble-chinese-canteen,食光小厨 · O'Blé Chinese Canteen,1区,8.24,人上人,https://fandan.app/r/o-ble-chinese-canteen/
+guobaorou,锅包肉·溜肉段,,5,b-b-l-est,B&B L'EST 大吃二喝,10区,8.19,人上人,https://fandan.app/r/b-b-l-est/
+guobaorou,锅包肉·溜肉段,,6,le-resto-des-amis,Resto des amis 友滋友味 · Le Resto des Amis,15区,8.03,人上人,https://fandan.app/r/le-resto-des-amis/
+guobaorou,锅包肉·溜肉段,,7,venue-75010,东北铁锅炖,10区,7.83,人上人,https://fandan.app/r/venue-75010/
+guobaorou,锅包肉·溜肉段,,8,la-perle-de-dalian,溢香居 · La Perle de Dalian,11区,7.79,人上人,https://fandan.app/r/la-perle-de-dalian/
+guobaorou,锅包肉·溜肉段,,9,ji-bai-he,吉百合饺子馆 · Ji Bai He,15区,7.37,NPC,https://fandan.app/r/ji-bai-he/
+guobaorou,锅包肉·溜肉段,,10,venue-75006,食味真火,6区,7.32,NPC,https://fandan.app/r/venue-75006/
+guobaorou,锅包肉·溜肉段,,11,chez-mamie,Chez Mamie,3区,7.09,NPC,https://fandan.app/r/chez-mamie/
+guobaorou,锅包肉·溜肉段,,12,saveur-de-bles,麦香 · Saveur de Blés,13区,6.31,NPC,https://fandan.app/r/saveur-de-bles/
+guobaorou,锅包肉·溜肉段,,13,cn-75013-e3aa31,天天旺,13区,6.3,NPC,https://fandan.app/r/cn-75013-e3aa31/
+ganguo,干锅,,1,qiao-jiang-nan,俏江南 · Qiao Jiang Nan,9区,8.82,顶级,https://fandan.app/r/qiao-jiang-nan/
+ganguo,干锅,,2,o-ble-chinese-canteen,食光小厨 · O'Blé Chinese Canteen,1区,8.24,人上人,https://fandan.app/r/o-ble-chinese-canteen/
+ganguo,干锅,,3,jin-xiu,JINXIU RESTAURANT(锦绣） · Jin Xiu,12区,8.2,人上人,https://fandan.app/r/jin-xiu/
 ganguo,干锅,,4,auciel,锅色天香(11区) · Auciel (Charonne),11区,8.03,人上人,https://fandan.app/r/auciel/
-ganguo,干锅,,5,l-atelier-des-nouilles,初次见面 · L’Atelier des Nouilles,6区,7.93,人上人,https://fandan.app/r/l-atelier-des-nouilles/
+ganguo,干锅,,5,l-atelier-des-nouilles,初次见面 · L’Atelier des Nouilles,6区,7.94,人上人,https://fandan.app/r/l-atelier-des-nouilles/
 ganguo,干锅,,6,restaurant-bayan,Restaurant Bayan,4区,7.44,NPC,https://fandan.app/r/restaurant-bayan/
-ganguo,干锅,,7,carnet-de-bord,小四川 · Carnet de Bord,9区,6.97,NPC,https://fandan.app/r/carnet-de-bord/
+ganguo,干锅,,7,carnet-de-bord,小四川 · Carnet de Bord,9区,6.96,NPC,https://fandan.app/r/carnet-de-bord/

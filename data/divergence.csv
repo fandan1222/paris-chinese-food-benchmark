@@ -1,197 +1,205 @@
-brand_key,name,cuisine,arrondissement,google_rating,chinese_rating,delta_zh_minus_g,v62_score,fandan_url
-chez-guo,Chez Guo,综合家常中餐,93 Noisy-le-Grand,4.6,1,-3.6,7.85,https://fandan.app/r/chez-guo/
-grande-muraille,Grande Muraille,综合家常中餐,7区,4.5,1,-3.5,6.52,https://fandan.app/r/grande-muraille/
-le-cafe-de-lognes-77185-2vyiu,Le Café de Lognes,综合家常中餐,77 Lognes,4.2,1,-3.2,6.35,https://fandan.app/r/le-cafe-de-lognes-77185-2vyiu/
-21g-dumpling,21克小笼包 · 21G Dumpling,饺子·包子·生煎小吃,11区,4.5,1.4,-3.1,5.06,https://fandan.app/r/21g-dumpling/
-the-point,茶点 · Thé Point,奶茶·甜品·中式烘焙,11区,1.4,4.5,3.1,4.43,https://fandan.app/r/the-point/
+brand_key,name,cuisine,arrondissement,google_rating,chinese_rating,delta_zh_minus_g,v63_score,fandan_url
+chez-guo,Chez Guo,综合家常中餐,93 Noisy-le-Grand,4.6,1,-3.6,7.93,https://fandan.app/r/chez-guo/
+grande-muraille,Grande Muraille,综合家常中餐,7区,4.5,1,-3.5,6.42,https://fandan.app/r/grande-muraille/
+suzie-wong,Suzie Wong,面馆·粉面,11区,4.8,1.51,-3.29,8.22,https://fandan.app/r/suzie-wong/
+21g-dumpling,21克小笼包 · 21G Dumpling,饺子·包子·生煎小吃,11区,4.5,1.25,-3.25,5.1,https://fandan.app/r/21g-dumpling/
+le-cafe-de-lognes-77185-2vyiu,Le Café de Lognes,综合家常中餐,77 Lognes,4.2,1,-3.2,6.34,https://fandan.app/r/le-cafe-de-lognes-77185-2vyiu/
+the-point,茶点 · Thé Point,奶茶·甜品·中式烘焙,11区,1.4,4.5,3.1,4.39,https://fandan.app/r/the-point/
 cn-93300-aac3c3,天味烤全羊,中式烧烤·烤串,93 Aubervilliers,1.5,4.52,3.02,2.94,https://fandan.app/r/cn-93300-aac3c3/
-shanghai-osaka,Shanghai Osaka,上海·江浙本帮菜,92 Boulogne-Billancourt,4,1,-3,5.55,https://fandan.app/r/shanghai-osaka/
-qi-hong,Qi Hong,综合家常中餐,10区,4,1,-3,5.51,https://fandan.app/r/qi-hong/
-restaurant-chinois,Restaurant CHINOIS,综合家常中餐,93 Aubervilliers,4,1,-3,5.23,https://fandan.app/r/restaurant-chinois/
-le-mandarin-de-neuilly,Le Mandarin de Neuilly,东北菜,92 Neuilly-sur-Seine,3.9,1,-2.9,5.38,https://fandan.app/r/le-mandarin-de-neuilly/
-le-jade-royal,Le Jade Royal,粤菜·早茶点心,92 近郊,3.9,1,-2.9,4.8,https://fandan.app/r/le-jade-royal/
-new-paradis-du-parc,New Paradis du Parc,综合家常中餐,92 近郊,4.7,2,-2.7,8.18,https://fandan.app/r/new-paradis-du-parc/
-mr-chow,Mr Chow,面馆·粉面,14区,4.7,2,-2.7,7.75,https://fandan.app/r/mr-chow/
-xi-an-xian,Xi’an Xian,面馆·粉面,12区,4.4,1.8,-2.6,5.69,https://fandan.app/r/xi-an-xian/
-la-table-du-lamen,La Table du Lamen,川菜,13区,4.1,1.6,-2.5,4.8,https://fandan.app/r/la-table-du-lamen/
-moma-s-tea,Moma's tea,奶茶·甜品·中式烘焙,13区,4.5,2,-2.5,7.1,https://fandan.app/r/moma-s-tea/
-bonjour-patisserie,Bonjour Pâtisserie 你好蛋糕,奶茶·甜品·中式烘焙,20区,3.7,1.2,-2.5,3.66,https://fandan.app/r/bonjour-patisserie/
-gong-cha,Gong cha,奶茶·甜品·中式烘焙,13区,4.8,2.33,-2.47,6.11,https://fandan.app/r/gong-cha/
-foc-hour,Foc-Hour,综合家常中餐,17区,2.6,5,2.4,3.2,https://fandan.app/r/foc-hour/
-veng-hour,Veng Hour - La Défense,综合家常中餐,92 近郊,3.9,1.5,-2.4,4.68,https://fandan.app/r/veng-hour/
-palais-de-courcelles,Palais de Courcelles,综合家常中餐,8区,4.3,2,-2.3,6.1,https://fandan.app/r/palais-de-courcelles/
-guimi-house,闺蜜甜品 · Guimi House,奶茶·甜品·中式烘焙,10区,4.1,1.8,-2.3,4.75,https://fandan.app/r/guimi-house/
-wang-jiao,Wang Jiao,综合家常中餐,94 Charenton-le-Pont,3.2,1,-2.2,4.05,https://fandan.app/r/wang-jiao/
-besties-bakery-paris-9e,Besties Bakery Paris 9e,奶茶·甜品·中式烘焙,9区,4.2,2,-2.2,6.22,https://fandan.app/r/besties-bakery-paris-9e/
-palais-royal-hong-kong,Palais Royal Hong-Kong,港式烧腊·茶餐厅,1区,4.1,2,-2.1,5.44,https://fandan.app/r/palais-royal-hong-kong/
-chez-shen,万里香中餐馆 · Chez Shen,粤菜·早茶点心,3区,4.2,2.17,-2.03,5.25,https://fandan.app/r/chez-shen/
-sucrepice-5e,椒糖川味(5区) · Sucrépice (5e),川菜,5区,4.2,2.2,-2,5.66,https://fandan.app/r/sucrepice-5e/
-special-restaurant,撚手食堂 GUANGDONG RESTAURANT · Spécial Restaurant,粤菜·早茶点心,11区,4.2,2.2,-2,5.42,https://fandan.app/r/special-restaurant/
-molle-patisserie,甜品工坊(13区) · Mollé Pâtisserie (13e),奶茶·甜品·中式烘焙,13区,4.3,2.36,-1.94,5.04,https://fandan.app/r/molle-patisserie/
-jiaozi,Jiaozi,饺子·包子·生煎小吃,11区,4.6,2.67,-1.93,7.03,https://fandan.app/r/jiaozi/
-chez-huang-75011,Chez Huang,川菜,11区,4.6,2.67,-1.93,7.01,https://fandan.app/r/chez-huang-75011/
-le-te,Le Tê,奶茶·甜品·中式烘焙,1区,4.6,2.67,-1.93,7.12,https://fandan.app/r/le-te/
-sweet-raviolis,Sweet raviolis,饺子·包子·生煎小吃,2区,4.9,3,-1.9,8.55,https://fandan.app/r/sweet-raviolis/
-le-chinois-de-bercy,Le Chinois de Bercy,饺子·包子·生煎小吃,12区,3.9,2,-1.9,4.99,https://fandan.app/r/le-chinois-de-bercy/
-crazy-about-tea,Crazy About Tea,奶茶·甜品·中式烘焙,12区,4.9,3,-1.9,8,https://fandan.app/r/crazy-about-tea/
-tao,Tao,奶茶·甜品·中式烘焙,3区,4.2,2.33,-1.87,5.59,https://fandan.app/r/tao/
-petit-bao,小包 Bastille · Petit Bao,饺子·包子·生煎小吃,11区,4.8,2.95,-1.85,6.04,https://fandan.app/r/petit-bao/
-bubble-my-tea,Bubble My Tea,奶茶·甜品·中式烘焙,5区,4.5,2.67,-1.83,6.88,https://fandan.app/r/bubble-my-tea/
+shanghai-osaka,Shanghai Osaka,上海·江浙本帮菜,92 Boulogne-Billancourt,4,1,-3,5.51,https://fandan.app/r/shanghai-osaka/
+qi-hong,Qi Hong,综合家常中餐,10区,4,1,-3,5.4,https://fandan.app/r/qi-hong/
+restaurant-chinois,Restaurant CHINOIS,综合家常中餐,93 Aubervilliers,4,1,-3,5.19,https://fandan.app/r/restaurant-chinois/
+xi-an-xian,Xi’an Xian,面馆·粉面,12区,4.4,1.46,-2.94,5.57,https://fandan.app/r/xi-an-xian/
+le-mandarin-de-neuilly,Le Mandarin de Neuilly,东北菜,92 Neuilly-sur-Seine,3.9,1,-2.9,5.37,https://fandan.app/r/le-mandarin-de-neuilly/
+le-jade-royal,Le Jade Royal,粤菜·早茶点心,92 近郊,3.9,1,-2.9,4.97,https://fandan.app/r/le-jade-royal/
+guimi-house,闺蜜甜品 · Guimi House,奶茶·甜品·中式烘焙,10区,4.1,1.35,-2.75,4.58,https://fandan.app/r/guimi-house/
+new-paradis-du-parc,New Paradis du Parc,综合家常中餐,92 近郊,4.7,2,-2.7,8.11,https://fandan.app/r/new-paradis-du-parc/
+lac-de-l-ouest,Lac de l'Ouest,综合家常中餐,5区,4.7,2,-2.7,7.52,https://fandan.app/r/lac-de-l-ouest/
+palais-royal-hong-kong,Palais Royal Hong-Kong,港式烧腊·茶餐厅,1区,4.1,1.5,-2.6,5.34,https://fandan.app/r/palais-royal-hong-kong/
+mr-chow,Mr Chow,面馆·粉面,14区,4.7,2.13,-2.57,7.51,https://fandan.app/r/mr-chow/
+porte-du-bonheur,Porte du Bonheur,综合家常中餐,14区,4.5,1.99,-2.51,6.75,https://fandan.app/r/porte-du-bonheur/
+moma-s-tea,Moma's tea,奶茶·甜品·中式烘焙,13区,4.5,2,-2.5,7.03,https://fandan.app/r/moma-s-tea/
+la-table-du-lamen,La Table du Lamen,川菜,13区,4.1,1.64,-2.46,4.75,https://fandan.app/r/la-table-du-lamen/
+crazy-about-tea,Crazy About Tea,奶茶·甜品·中式烘焙,12区,4.9,2.44,-2.46,7.91,https://fandan.app/r/crazy-about-tea/
+foc-hour,Foc-Hour,综合家常中餐,17区,2.6,5,2.4,3.14,https://fandan.app/r/foc-hour/
+veng-hour,Veng Hour - La Défense,综合家常中餐,92 近郊,3.9,1.5,-2.4,4.4,https://fandan.app/r/veng-hour/
+palais-de-courcelles,Palais de Courcelles,综合家常中餐,8区,4.3,1.92,-2.38,6.07,https://fandan.app/r/palais-de-courcelles/
+bonjour-patisserie,Bonjour Pâtisserie 你好蛋糕,奶茶·甜品·中式烘焙,20区,3.7,1.4,-2.3,3.49,https://fandan.app/r/bonjour-patisserie/
+baboo-tea,Baboo Tea,奶茶·甜品·中式烘焙,1区,4.2,1.92,-2.28,5.01,https://fandan.app/r/baboo-tea/
+lightea,Lightea,奶茶·甜品·中式烘焙,13区,4.6,2.34,-2.26,6.2,https://fandan.app/r/lightea/
+the-alley,The alley,奶茶·甜品·中式烘焙,1区,4.4,2.15,-2.25,4.93,https://fandan.app/r/the-alley/
+chez-huang-75011,Chez Huang,川菜,11区,4.6,2.37,-2.23,7,https://fandan.app/r/chez-huang-75011/
+wang-jiao,Wang Jiao,综合家常中餐,94 Charenton-le-Pont,3.2,1,-2.2,3.76,https://fandan.app/r/wang-jiao/
+besties-bakery-paris-9e,Besties Bakery Paris 9e,奶茶·甜品·中式烘焙,9区,4.2,2,-2.2,6.24,https://fandan.app/r/besties-bakery-paris-9e/
+chez-chung,Chez Chung,综合家常中餐,17区,4.6,2.44,-2.16,6.45,https://fandan.app/r/chez-chung/
+le-lys-d-or,Le Lys d'or,上海·江浙本帮菜,12区,4.4,2.24,-2.16,6.35,https://fandan.app/r/le-lys-d-or/
+gong-cha,Gong cha,奶茶·甜品·中式烘焙,13区,4.8,2.64,-2.16,6.15,https://fandan.app/r/gong-cha/
+supermian,Pont De Sichuan 蜀味 · Supermian,川菜,2区,4.3,2.15,-2.15,5.9,https://fandan.app/r/supermian/
+coco-fresh-tea,CoCo Fresh Tea & Juice,奶茶·甜品·中式烘焙,3区,3.9,1.75,-2.15,4.18,https://fandan.app/r/coco-fresh-tea/
+chez-haki,CHEZ HAKI,粤菜·早茶点心,8区,4.7,2.58,-2.12,7.47,https://fandan.app/r/chez-haki/
+chez-alex-wenzhou,Chez Alex Wenzhou,温州·福建·潮汕菜,20区,4.3,2.18,-2.12,6.02,https://fandan.app/r/chez-alex-wenzhou/
+chez-vong,Chez Vong,综合家常中餐,1区,4.2,2.1,-2.1,5.74,https://fandan.app/r/chez-vong/
+uncle-kang,康喜喜陕西菜 · Uncle Kang 康喜喜,西北·新疆菜,13区,4.7,2.64,-2.06,6.45,https://fandan.app/r/uncle-kang/
+molle-patisserie,甜品工坊(13区) · Mollé Pâtisserie (13e),奶茶·甜品·中式烘焙,13区,4.3,2.3,-2,4.72,https://fandan.app/r/molle-patisserie/
+lotus-bleu,日月星 · Lotus Bleu,综合家常中餐,92 Puteaux,3.4,1.41,-1.99,2.92,https://fandan.app/r/lotus-bleu/
+mandarin-de-paris,Mandarin de Paris,综合家常中餐,16区,4.3,2.32,-1.98,5.93,https://fandan.app/r/mandarin-de-paris/
+tao,Tao,奶茶·甜品·中式烘焙,3区,4.2,2.23,-1.97,5.53,https://fandan.app/r/tao/
+yi-one,Yi One,饺子·包子·生煎小吃,5区,4.6,2.67,-1.93,6.02,https://fandan.app/r/yi-one/
+bonnes-saveurs,Bonnes Saveurs,综合家常中餐,93 Aubervilliers,3.6,1.68,-1.92,4,https://fandan.app/r/bonnes-saveurs/
+bun-s-land,麻辣馍坊 · Bun's Land,川菜,10区,4.5,2.6,-1.9,6.32,https://fandan.app/r/bun-s-land/
+le-chinois-de-bercy,Le Chinois de Bercy,饺子·包子·生煎小吃,12区,3.9,2,-1.9,4.96,https://fandan.app/r/le-chinois-de-bercy/
+mala-boom,麻辣香锅 · Mala Boom,麻辣烫·麻辣香锅,11区,4.6,2.7,-1.9,6.1,https://fandan.app/r/mala-boom/
+chez-shen,万里香中餐馆 · Chez Shen,粤菜·早茶点心,3区,4.2,2.31,-1.89,5.07,https://fandan.app/r/chez-shen/
+tang-gourmet,Tang Gourmet,港式烧腊·茶餐厅,93 Pantin,4.1,2.24,-1.86,3.23,https://fandan.app/r/tang-gourmet/
 bao-nan,Bao nan,饺子·包子·生煎小吃,9区,4.8,3,-1.8,8.69,https://fandan.app/r/bao-nan/
-suzie-wong,Suzie Wong,面馆·粉面,11区,4.8,3,-1.8,8.54,https://fandan.app/r/suzie-wong/
-mamasans,Mamasans,台湾菜,2区,4.8,3,-1.8,7.42,https://fandan.app/r/mamasans/
-yi-one,Yi One,饺子·包子·生煎小吃,5区,4.6,2.8,-1.8,6.09,https://fandan.app/r/yi-one/
-shan-gout,Shan Goût,综合家常中餐,12区,4.6,2.8,-1.8,6.04,https://fandan.app/r/shan-gout/
-paulina-bol-d-or,Paulina BOL D’OR,综合家常中餐,94 Créteil,3.2,5,1.8,4.13,https://fandan.app/r/paulina-bol-d-or/
-gros-bao,割肉丝包 · Gros Bao,饺子·包子·生煎小吃,10区,4.8,3,-1.8,6.1,https://fandan.app/r/gros-bao/
-baboo-tea,Baboo Tea,奶茶·甜品·中式烘焙,1区,4.2,2.4,-1.8,5.34,https://fandan.app/r/baboo-tea/
-chez-haki,CHEZ HAKI,粤菜·早茶点心,8区,4.7,3,-1.7,7.83,https://fandan.app/r/chez-haki/
-lac-de-l-ouest,Lac de l'Ouest,综合家常中餐,5区,4.7,3,-1.7,7.72,https://fandan.app/r/lac-de-l-ouest/
-xiang-piao-piao,Xiang Piao Piao,综合家常中餐,17区,4.6,3,-1.6,6.43,https://fandan.app/r/xiang-piao-piao/
-tocqueville-express,Tocqueville Express,综合家常中餐,17区,3.4,5,1.6,4.47,https://fandan.app/r/tocqueville-express/
-mister-chen,Mister Chen,饺子·包子·生煎小吃,13区,3.4,5,1.6,4.46,https://fandan.app/r/mister-chen/
-maitre-panda,Maitre Panda,综合家常中餐,93 Montreuil,3.4,5,1.6,4.3,https://fandan.app/r/maitre-panda/
-bonnes-saveurs,Bonnes Saveurs,综合家常中餐,93 Aubervilliers,3.6,2,-1.6,4.12,https://fandan.app/r/bonnes-saveurs/
-coin-de-paradis,Coin de Paradis,综合家常中餐,3区,3.6,2,-1.6,3.72,https://fandan.app/r/coin-de-paradis/
-daboba,Daboba,奶茶·甜品·中式烘焙,13区,4.6,3,-1.6,6.98,https://fandan.app/r/daboba/
-koi-the-montorgueil,KOI Thé Montorgueil,奶茶·甜品·中式烘焙,1区,4.6,3,-1.6,5.9,https://fandan.app/r/koi-the-montorgueil/
-incha,INCHÁ,奶茶·甜品·中式烘焙,13区,4.4,2.8,-1.6,5.32,https://fandan.app/r/incha/
-porte-du-bonheur,Porte du Bonheur,综合家常中餐,14区,4.5,3,-1.5,7.07,https://fandan.app/r/porte-du-bonheur/
-red-dragon-laiyiwan,Red Dragon 来一碗 LAIYIWAN,综合家常中餐,92 近郊,4.5,3,-1.5,7.04,https://fandan.app/r/red-dragon-laiyiwan/
-chez-meng,Chez Meng,港式烧腊·茶餐厅,18区,4.5,3,-1.5,6.95,https://fandan.app/r/chez-meng/
-voyage-gourmand,Voyage Gourmand,饺子·包子·生煎小吃,3区,4.7,3.2,-1.5,6.45,https://fandan.app/r/voyage-gourmand/
-chez-alex-wenzhou,Chez Alex Wenzhou,温州·福建·潮汕菜,20区,4.3,2.8,-1.5,6.26,https://fandan.app/r/chez-alex-wenzhou/
-supermian,Pont De Sichuan 蜀味 · Supermian,川菜,2区,4.3,2.8,-1.5,6.15,https://fandan.app/r/supermian/
-le-phenix-75002,风凰 le phenix · Le Phénix,综合家常中餐,2区,4,2.5,-1.5,5.23,https://fandan.app/r/le-phenix-75002/
-chuan-yue,Chuan Yue 川悦,川菜,13区,4.1,2.6,-1.5,5.16,https://fandan.app/r/chuan-yue/
-yun-tian,Yun Tian,综合家常中餐,92 近郊,3.5,2,-1.5,4.51,https://fandan.app/r/yun-tian/
-bubble-house,Bubble House,奶茶·甜品·中式烘焙,13区,4.7,3.22,-1.48,6.2,https://fandan.app/r/bubble-house/
-palais-celeste,Palais Céleste,综合家常中餐,92 Boulogne-Billancourt,4.4,3,-1.4,6.65,https://fandan.app/r/palais-celeste/
-pacifique,Pacifique,综合家常中餐,19区,4,2.6,-1.4,4.97,https://fandan.app/r/pacifique/
-royal-wok,Royal Wok,综合家常中餐,77 Champs-sur-Marne,4,2.6,-1.4,4.61,https://fandan.app/r/royal-wok/
-trantranzai,Trantranzai,面馆·粉面,1区,4.6,3.27,-1.33,6.45,https://fandan.app/r/trantranzai/
-xing-fu-tang,幸福堂,奶茶·甜品·中式烘焙,3区,4.7,3.39,-1.31,7.17,https://fandan.app/r/xing-fu-tang/
-le-palais-du-bonheur,Le Palais du Bonheur,综合家常中餐,16区,4.7,3.4,-1.3,8.08,https://fandan.app/r/le-palais-du-bonheur/
-noodle-food,Noodle Food,面馆·粉面,14区,4.7,3.4,-1.3,7.64,https://fandan.app/r/noodle-food/
-restaurant-du-bonheur,Restaurant du Bonheur,综合家常中餐,92 Courbevoie,4.3,3,-1.3,6.44,https://fandan.app/r/restaurant-du-bonheur/
-les-artistes-du-ravioli,New art du ravioli 北方小馆 · Les Artistes du Ravioli,饺子·包子·生煎小吃,3区,4.3,3,-1.3,6.33,https://fandan.app/r/les-artistes-du-ravioli/
-shaxian-001,shaxian（沙县小吃001号店）,温州·福建·潮汕菜,92 Courbevoie,4.3,3,-1.3,6.2,https://fandan.app/r/shaxian-001/
-mandarin-de-paris,Mandarin de Paris,综合家常中餐,16区,4.3,3,-1.3,6.16,https://fandan.app/r/mandarin-de-paris/
-la-maison-du-delice,La Maison du Délice,综合家常中餐,12区,3.7,5,1.3,4.9,https://fandan.app/r/la-maison-du-delice/
-tiger-sugar,Tiger Sugar,奶茶·甜品·中式烘焙,2区,4.7,3.4,-1.3,7.77,https://fandan.app/r/tiger-sugar/
-little-7-tea,Little 7 Tea,奶茶·甜品·中式烘焙,4区,4.8,3.5,-1.3,7.48,https://fandan.app/r/little-7-tea/
-coco-fresh-tea,CoCo Fresh Tea & Juice,奶茶·甜品·中式烘焙,3区,3.9,2.6,-1.3,4.56,https://fandan.app/r/coco-fresh-tea/
-fu-castella,Fu Castella,奶茶·甜品·中式烘焙,13区,4.4,3.12,-1.28,6.43,https://fandan.app/r/fu-castella/
-chez-chung,Chez Chung,综合家常中餐,17区,4.6,3.33,-1.27,7.35,https://fandan.app/r/chez-chung/
-myumyu,MyuMyu,奶茶·甜品·中式烘焙,13区,4,2.75,-1.25,5.01,https://fandan.app/r/myumyu/
-mitao,Mitao,综合家常中餐,9区,4.9,3.67,-1.23,8.53,https://fandan.app/r/mitao/
-la-maison-des-crepes,La maison des crêpes煎饼小屋,饺子·包子·生煎小吃,9区,4.5,3.29,-1.21,6.42,https://fandan.app/r/la-maison-des-crepes/
-bolo-bolo-restaurant-hongkongais-paris,Bolo Bolo - Restaurant HongKongais Paris,港式烧腊·茶餐厅,2区,4.6,3.4,-1.2,7.78,https://fandan.app/r/bolo-bolo-restaurant-hongkongais-paris/
-uncle-kang,康喜喜陕西菜 · Uncle Kang 康喜喜,西北·新疆菜,13区,4.7,3.5,-1.2,7.74,https://fandan.app/r/uncle-kang/
-nouilles-ban-ban,得闲嗦面 · Nouilles Ban Ban,面馆·粉面,2区,4.6,3.4,-1.2,7.66,https://fandan.app/r/nouilles-ban-ban/
-sensation,现代粤川小馆 · SENsation,粤菜·早茶点心,11区,4.7,3.5,-1.2,7.52,https://fandan.app/r/sensation/
-coco-lafayette,Coco Lafayette,台湾菜,9区,4.6,3.4,-1.2,7.15,https://fandan.app/r/coco-lafayette/
-chez-vong,Chez Vong,综合家常中餐,1区,4.2,3,-1.2,5.96,https://fandan.app/r/chez-vong/
-le-mandarin-de-choisy,财神酒家 · Le Mandarin de Choisy,粤菜·早茶点心,13区,4.3,3.1,-1.2,5.83,https://fandan.app/r/le-mandarin-de-choisy/
-mei-wei-xiang,Mei Wei Xiang,饺子·包子·生煎小吃,3区,4.2,3,-1.2,5.41,https://fandan.app/r/mei-wei-xiang/
-sheng-hua,Sheng Hua,面馆·粉面,14区,3.8,5,1.2,5.09,https://fandan.app/r/sheng-hua/
+dnoodles-republique,DNoodles娣小面 - Republique,面馆·粉面,11区,4.6,2.8,-1.8,6.45,https://fandan.app/r/dnoodles-republique/
+paulina-bol-d-or,Paulina BOL D’OR,综合家常中餐,94 Créteil,3.2,5,1.8,4.1,https://fandan.app/r/paulina-bol-d-or/
+shan-gout,Shan Goût,综合家常中餐,12区,4.6,2.82,-1.78,6.09,https://fandan.app/r/shan-gout/
+chun-yang,Chun Yang,奶茶·甜品·中式烘焙,1区,4.8,3.02,-1.78,6.2,https://fandan.app/r/chun-yang/
+petit-bao,小包 Bastille · Petit Bao,饺子·包子·生煎小吃,11区,4.8,3.02,-1.78,5.97,https://fandan.app/r/petit-bao/
+noodle-food,Noodle Food,面馆·粉面,14区,4.7,2.93,-1.77,6.45,https://fandan.app/r/noodle-food/
+special-restaurant,撚手食堂 GUANGDONG RESTAURANT · Spécial Restaurant,粤菜·早茶点心,11区,4.2,2.44,-1.76,5.49,https://fandan.app/r/special-restaurant/
+gourmet-royal,Gourmet Royal,综合家常中餐,19区,3.6,1.88,-1.72,4.23,https://fandan.app/r/gourmet-royal/
+bonnechance,饺好运BonneChance,饺子·包子·生煎小吃,3区,4.6,2.91,-1.69,5.45,https://fandan.app/r/bonnechance/
+villa-bussy-restaurant-hongkongais,Villa Bussy « Restaurant HongKongais »,港式烧腊·茶餐厅,77 Bussy-Saint-Georges,3.9,2.22,-1.68,4.71,https://fandan.app/r/villa-bussy-restaurant-hongkongais/
+xing-fu-tang,幸福堂,奶茶·甜品·中式烘焙,3区,4.7,3.03,-1.67,6.2,https://fandan.app/r/xing-fu-tang/
+myumyu,MyuMyu,奶茶·甜品·中式烘焙,13区,4,2.33,-1.67,4.82,https://fandan.app/r/myumyu/
+daboba,Daboba,奶茶·甜品·中式烘焙,13区,4.6,2.95,-1.65,6.93,https://fandan.app/r/daboba/
+trantranzai,Trantranzai,面馆·粉面,1区,4.6,2.97,-1.63,6.45,https://fandan.app/r/trantranzai/
+le-restaurant-de-paris-93000-ivcfi,Le Restaurant de Paris,综合家常中餐,93 Bobigny,3,4.62,1.62,3.92,https://fandan.app/r/le-restaurant-de-paris-93000-ivcfi/
+royal-wok,Royal Wok,综合家常中餐,77 Champs-sur-Marne,4,2.39,-1.61,4.49,https://fandan.app/r/royal-wok/
+mister-chen,Mister Chen,饺子·包子·生煎小吃,13区,3.4,5,1.6,4.63,https://fandan.app/r/mister-chen/
+tocqueville-express,Tocqueville Express,综合家常中餐,17区,3.4,5,1.6,4.39,https://fandan.app/r/tocqueville-express/
+maitre-panda,Maitre Panda,综合家常中餐,93 Montreuil,3.4,5,1.6,4.26,https://fandan.app/r/maitre-panda/
+fat-bao,Fat Bao,饺子·包子·生煎小吃,9区,4.8,3.21,-1.59,8.22,https://fandan.app/r/fat-bao/
+le-phenix-75002,风凰 le phenix · Le Phénix,综合家常中餐,2区,4,2.42,-1.58,5.1,https://fandan.app/r/le-phenix-75002/
+jiaozi,Jiaozi,饺子·包子·生煎小吃,11区,4.6,3.04,-1.56,7.19,https://fandan.app/r/jiaozi/
+chez-meng,Chez Meng,港式烧腊·茶餐厅,18区,4.5,2.95,-1.55,6.99,https://fandan.app/r/chez-meng/
+sensation,现代粤川小馆 · SENsation,粤菜·早茶点心,11区,4.7,3.15,-1.55,6.45,https://fandan.app/r/sensation/
+diep,Diep,综合家常中餐,8区,3.7,2.15,-1.55,3.95,https://fandan.app/r/diep/
+yun-tian,Yun Tian,综合家常中餐,92 近郊,3.5,2,-1.5,4.57,https://fandan.app/r/yun-tian/
+le-te,Le Tê,奶茶·甜品·中式烘焙,1区,4.6,3.13,-1.47,7.27,https://fandan.app/r/le-te/
+la-maison-des-crepes,La maison des crêpes煎饼小屋,饺子·包子·生煎小吃,9区,4.5,3.05,-1.45,5.98,https://fandan.app/r/la-maison-des-crepes/
+blue-tea,Blue Tea,奶茶·甜品·中式烘焙,6区,4.9,3.46,-1.44,7.26,https://fandan.app/r/blue-tea/
+yi-fang-tea,一芳水果茶 · Yi Fang Tea,奶茶·甜品·中式烘焙,13区,4.9,3.46,-1.44,7.17,https://fandan.app/r/yi-fang-tea/
+clichy-ravioli-du-sichuan-clichy,龙抄手 Clichy 店Ravioli du Sichuan &clichy,饺子·包子·生煎小吃,9区,4.7,3.28,-1.42,6.1,https://fandan.app/r/clichy-ravioli-du-sichuan-clichy/
+palais-celeste,Palais Céleste,综合家常中餐,92 Boulogne-Billancourt,4.4,3,-1.4,6.64,https://fandan.app/r/palais-celeste/
+zg-biangbiang,ZG Biangbiang,面馆·粉面,3区,4.7,3.3,-1.4,6.45,https://fandan.app/r/zg-biangbiang/
+chuan-yue,Chuan Yue 川悦,川菜,13区,4.1,2.71,-1.39,5.19,https://fandan.app/r/chuan-yue/
+bubble-my-tea,Bubble My Tea,奶茶·甜品·中式烘焙,5区,4.5,3.12,-1.38,7.09,https://fandan.app/r/bubble-my-tea/
+nouille-vivante,Nouille Vivante,面馆·粉面,2区,4.7,3.33,-1.37,7.78,https://fandan.app/r/nouille-vivante/
+sucrepice-5e,椒糖川味(5区) · Sucrépice (5e),川菜,5区,4.2,2.83,-1.37,5.96,https://fandan.app/r/sucrepice-5e/
+le-palais-du-bonheur,Le Palais du Bonheur,综合家常中餐,16区,4.7,3.35,-1.35,7.98,https://fandan.app/r/le-palais-du-bonheur/
+shanghai-express,Shanghai express,上海·江浙本帮菜,92 Issy-les-Moulineaux,3.5,4.85,1.35,4.6,https://fandan.app/r/shanghai-express/
+exquis-paris,Lune de Miel 巴黎国际大酒店 · Exquis Paris,综合家常中餐,20区,4.1,2.76,-1.34,5.39,https://fandan.app/r/exquis-paris/
+koi-the-montorgueil,KOI Thé Montorgueil,奶茶·甜品·中式烘焙,1区,4.6,3.27,-1.33,5.85,https://fandan.app/r/koi-the-montorgueil/
+les-petites-cocottes-de-mian-fan,Les Petites Cocottes de Mian Fan,面馆·粉面,9区,4.8,3.48,-1.32,7.93,https://fandan.app/r/les-petites-cocottes-de-mian-fan/
+saveurs-d-asie-93000-io7t4,Saveurs d'Asie,火锅·串串,93 Bobigny,4.7,3.4,-1.3,7.09,https://fandan.app/r/saveurs-d-asie-93000-io7t4/
+la-maison-du-delice,La Maison du Délice,综合家常中餐,12区,3.7,5,1.3,4.74,https://fandan.app/r/la-maison-du-delice/
+fu-castella,Fu Castella,奶茶·甜品·中式烘焙,13区,4.4,3.12,-1.28,6.39,https://fandan.app/r/fu-castella/
+coin-de-paradis,Coin de Paradis,综合家常中餐,3区,3.6,2.33,-1.27,3.69,https://fandan.app/r/coin-de-paradis/
+new-saveurs-d-asie,New Saveurs d'Asie,港式烧腊·茶餐厅,77 Torcy,4.5,3.24,-1.26,7.14,https://fandan.app/r/new-saveurs-d-asie/
+guo-xin-ravioli,Guo Xin Ravioli,饺子·包子·生煎小吃,19区,4.1,2.84,-1.26,5.6,https://fandan.app/r/guo-xin-ravioli/
+sereni-the-paris-yinlu,Séréni'Thé Paris 隐庐 YinLu,综合家常中餐,8区,4.7,3.45,-1.25,7.33,https://fandan.app/r/sereni-the-paris-yinlu/
+lamian-latian,Lamian Latian,奶茶·甜品·中式烘焙,5区,4.8,3.55,-1.25,7.78,https://fandan.app/r/lamian-latian/
+bubble-house,Bubble House,奶茶·甜品·中式烘焙,13区,4.7,3.45,-1.25,7.56,https://fandan.app/r/bubble-house/
+incha,INCHÁ,奶茶·甜品·中式烘焙,13区,4.4,3.16,-1.24,5.53,https://fandan.app/r/incha/
+la-tour-de-belleville,La tour de Belleville,面馆·粉面,11区,4.4,3.18,-1.22,6.6,https://fandan.app/r/la-tour-de-belleville/
+yibol,Yibol,面馆·粉面,6区,4.8,3.59,-1.21,7.86,https://fandan.app/r/yibol/
+gros-bao,割肉丝包 · Gros Bao,饺子·包子·生煎小吃,10区,4.8,3.59,-1.21,6.1,https://fandan.app/r/gros-bao/
+le-mandarin-de-choisy,财神酒家 · Le Mandarin de Choisy,粤菜·早茶点心,13区,4.3,3.1,-1.2,6.03,https://fandan.app/r/le-mandarin-de-choisy/
+sheng-hua,Sheng Hua,面馆·粉面,14区,3.8,5,1.2,5.04,https://fandan.app/r/sheng-hua/
 cite-imperiale,Cité Impériale,综合家常中餐,14区,3.8,5,1.2,5.03,https://fandan.app/r/cite-imperiale/
-diep,Diep,综合家常中餐,8区,3.7,2.5,-1.2,4.1,https://fandan.app/r/diep/
-le-restaurant-de-paris-93000-ivcfi,Le Restaurant de Paris,综合家常中餐,93 Bobigny,3,4.2,1.2,4.06,https://fandan.app/r/le-restaurant-de-paris-93000-ivcfi/
-lightea,Lightea,奶茶·甜品·中式烘焙,13区,4.6,3.4,-1.2,7.17,https://fandan.app/r/lightea/
 boba-tea-coffee-bubble-tea-olympiades,Boba Tea Coffee - Bubble Tea Olympiades,奶茶·甜品·中式烘焙,13区,4.2,3,-1.2,6.08,https://fandan.app/r/boba-tea-coffee-bubble-tea-olympiades/
-tang-gourmet,Tang Gourmet,港式烧腊·茶餐厅,93 Pantin,4.1,2.94,-1.16,4.2,https://fandan.app/r/tang-gourmet/
-the-alley,The alley,奶茶·甜品·中式烘焙,1区,4.4,3.27,-1.13,6.08,https://fandan.app/r/the-alley/
-nouille-vivante,Nouille Vivante,面馆·粉面,2区,4.7,3.6,-1.1,7.9,https://fandan.app/r/nouille-vivante/
-nouilles-fraiches,Nouilles Fraiches,面馆·粉面,15区,4.6,3.5,-1.1,7.67,https://fandan.app/r/nouilles-fraiches/
-sereni-the-paris-yinlu,Séréni'Thé Paris 隐庐 YinLu,综合家常中餐,8区,4.7,3.6,-1.1,7.39,https://fandan.app/r/sereni-the-paris-yinlu/
-la-benediction,La Bénédiction,综合家常中餐,92 近郊,4.3,3.2,-1.1,6.21,https://fandan.app/r/la-benediction/
-venue-75004,馍面坊,面馆·粉面,4区,4.1,3,-1.1,5.59,https://fandan.app/r/venue-75004/
-new-china,New China,综合家常中餐,92 Issy-les-Moulineaux,3.9,5,1.1,5.48,https://fandan.app/r/new-china/
-bonheur-92800,Bonheur,综合家常中餐,92 Puteaux,3.9,5,1.1,5.42,https://fandan.app/r/bonheur-92800/
-aux-delices-de-grenelle,Aux Délices de Grenelle,综合家常中餐,15区,3.9,5,1.1,5.35,https://fandan.app/r/aux-delices-de-grenelle/
-china-delices,China Delices,综合家常中餐,7区,3.9,5,1.1,5.34,https://fandan.app/r/china-delices/
-new-imperial-monceau,New Impérial Monceau,综合家常中餐,8区,3.9,5,1.1,5.19,https://fandan.app/r/new-imperial-monceau/
-palais-de-bonneuil,Palais de Bonneuil,综合家常中餐,94 近郊,3.9,5,1.1,5.01,https://fandan.app/r/palais-de-bonneuil/
-jie-jia,二姐家 · Jie Jia,饺子·包子·生煎小吃,13区,3.7,2.6,-1.1,4.29,https://fandan.app/r/jie-jia/
-restaurant-china,Restaurant China,综合家常中餐,4区,3.1,2,-1.1,2.61,https://fandan.app/r/restaurant-china/
-yifang-fruit-tea-pyramides,YiFang Fruit Tea Pyramides,奶茶·甜品·中式烘焙,1区,4.7,3.6,-1.1,7.94,https://fandan.app/r/yifang-fruit-tea-pyramides/
-le-panda-express,Le Panda Express,综合家常中餐,93 Saint-Denis,3.9,5,1.1,5.02,https://fandan.app/r/le-panda-express/
-dynasty,Dynasty,综合家常中餐,92 Courbevoie,3.4,2.33,-1.07,3.78,https://fandan.app/r/dynasty/
-yoom,YOOM 6e Arr.,粤菜·早茶点心,6区,4.2,3.13,-1.07,4.11,https://fandan.app/r/yoom/
-les-petites-cocottes-de-mian-fan,Les Petites Cocottes de Mian Fan,面馆·粉面,9区,4.8,3.75,-1.05,8.4,https://fandan.app/r/les-petites-cocottes-de-mian-fan/
-tien-hiang,Tien Hiang,综合家常中餐,10区,4.5,3.5,-1,7.63,https://fandan.app/r/tien-hiang/
-new-saveurs-d-asie,New Saveurs d'Asie,港式烧腊·茶餐厅,77 Torcy,4.5,3.5,-1,7.18,https://fandan.app/r/new-saveurs-d-asie/
-comme-chez-soi,Comme Chez Soi,综合家常中餐,14区,4.4,3.4,-1,7.1,https://fandan.app/r/comme-chez-soi/
-best-tofu,董氏豆腐坊 · Best Tofu,饺子·包子·生煎小吃,10区,4.4,3.4,-1,7.05,https://fandan.app/r/best-tofu/
-village-tao-tao,Village Tao Tao,粤菜·早茶点心,13区,4,5,1,6.83,https://fandan.app/r/village-tao-tao/
-bun-s-land,麻辣馍坊 · Bun's Land,川菜,10区,4.5,3.5,-1,6.78,https://fandan.app/r/bun-s-land/
-royal-dynastie,Royal Dynastie,综合家常中餐,93 Aubervilliers,4.4,3.4,-1,6.47,https://fandan.app/r/royal-dynastie/
-le-jardin,Le Jardin,综合家常中餐,19区,4,5,1,6.27,https://fandan.app/r/le-jardin/
-palais-royal-de-nogent,Palais Royal de Nogent,火锅·串串,94 近郊,4,5,1,5.74,https://fandan.app/r/palais-royal-de-nogent/
-bambou-d-or,Bambou d'Or,综合家常中餐,7区,4,5,1,5.72,https://fandan.app/r/bambou-d-or/
-le-bon-chinois,Le bon chinois,综合家常中餐,20区,4,5,1,5.69,https://fandan.app/r/le-bon-chinois/
+hong-yuan-paris-aubervilliers,Hong Yuan Paris / Aubervilliers,综合家常中餐,93 Aubervilliers,3.9,2.71,-1.19,4.5,https://fandan.app/r/hong-yuan-paris-aubervilliers/
+jie-jia,二姐家 · Jie Jia,饺子·包子·生煎小吃,13区,3.7,2.53,-1.17,3.92,https://fandan.app/r/jie-jia/
+j-suis-la,J'suis là,综合家常中餐,11区,4.6,3.44,-1.16,7.5,https://fandan.app/r/j-suis-la/
+comme-chez-soi,Comme Chez Soi,综合家常中餐,14区,4.4,3.24,-1.16,6.81,https://fandan.app/r/comme-chez-soi/
+mei-wei-xiang,Mei Wei Xiang,饺子·包子·生煎小吃,3区,4.2,3.05,-1.15,5.2,https://fandan.app/r/mei-wei-xiang/
+bolo-bolo-restaurant-hongkongais-paris,Bolo Bolo - Restaurant HongKongais Paris,港式烧腊·茶餐厅,2区,4.6,3.46,-1.14,7.56,https://fandan.app/r/bolo-bolo-restaurant-hongkongais-paris/
+gourmet-tsingtao,巷子深魯菜館 · Gourmet Tsingtao,鲁菜·山东菜,13区,4.6,3.47,-1.13,6.45,https://fandan.app/r/gourmet-tsingtao/
+madame-fan,Madame Fan,综合家常中餐,17区,4.5,3.38,-1.12,7.36,https://fandan.app/r/madame-fan/
+shaxian-001,shaxian（沙县小吃001号店）,温州·福建·潮汕菜,92 Courbevoie,4.3,3.18,-1.12,6.22,https://fandan.app/r/shaxian-001/
+little-7-tea,Little 7 Tea,奶茶·甜品·中式烘焙,4区,4.8,3.68,-1.12,7.51,https://fandan.app/r/little-7-tea/
+laize,laïzé,奶茶·甜品·中式烘焙,3区,4.5,3.38,-1.12,7.13,https://fandan.app/r/laize/
+shifu,Shifu,饺子·包子·生煎小吃,3区,4.4,3.29,-1.11,6.4,https://fandan.app/r/shifu/
+aux-delices-de-grenelle,Aux Délices de Grenelle,综合家常中餐,15区,3.9,5,1.1,5.33,https://fandan.app/r/aux-delices-de-grenelle/
+china-delices,China Delices,综合家常中餐,7区,3.9,5,1.1,5.31,https://fandan.app/r/china-delices/
+bonheur-92800,Bonheur,综合家常中餐,92 Puteaux,3.9,5,1.1,5.28,https://fandan.app/r/bonheur-92800/
+new-china,New China,综合家常中餐,92 Issy-les-Moulineaux,3.9,5,1.1,5.17,https://fandan.app/r/new-china/
+palais-de-bonneuil,Palais de Bonneuil,综合家常中餐,94 近郊,3.9,5,1.1,4.97,https://fandan.app/r/palais-de-bonneuil/
+new-imperial-monceau,New Impérial Monceau,综合家常中餐,8区,3.9,5,1.1,4.96,https://fandan.app/r/new-imperial-monceau/
+le-panda-express,Le Panda Express,综合家常中餐,93 Saint-Denis,3.9,5,1.1,5.19,https://fandan.app/r/le-panda-express/
+yoom,YOOM 6e Arr.,粤菜·早茶点心,6区,4.2,3.13,-1.07,4.24,https://fandan.app/r/yoom/
+nouilles-ban-ban,得闲嗦面 · Nouilles Ban Ban,面馆·粉面,2区,4.6,3.54,-1.06,7.69,https://fandan.app/r/nouilles-ban-ban/
+tang-hu-lu,"Tang, Hu & Lu",川菜,5区,4.5,3.47,-1.03,7.08,https://fandan.app/r/tang-hu-lu/
+quai-des-pecheurs,川江号子 - 渔人码头 · Quai des Pêcheurs,川菜,9区,4,2.98,-1.02,5.37,https://fandan.app/r/quai-des-pecheurs/
+nouilles-ceintures,Nouilles Ceintures Poissonnière,面馆·粉面,9区,4.6,3.59,-1.01,7.64,https://fandan.app/r/nouilles-ceintures/
+chef-ravioli,Chef Ravioli,饺子·包子·生煎小吃,2区,4.6,3.59,-1.01,7.46,https://fandan.app/r/chef-ravioli/
+chez-tante,Chez Tante姨家面馆,面馆·粉面,5区,4.7,3.69,-1.01,7.25,https://fandan.app/r/chez-tante/
+village-tao-tao,Village Tao Tao,粤菜·早茶点心,13区,4,5,1,6.94,https://fandan.app/r/village-tao-tao/
+le-jardin,Le Jardin,综合家常中餐,19区,4,5,1,6.33,https://fandan.app/r/le-jardin/
+bambou-d-or,Bambou d'Or,综合家常中餐,7区,4,5,1,5.88,https://fandan.app/r/bambou-d-or/
+palais-royal-de-nogent,Palais Royal de Nogent,火锅·串串,94 近郊,4,5,1,5.73,https://fandan.app/r/palais-royal-de-nogent/
+diablowok,DiabloWok,综合家常中餐,92 Nanterre,4,5,1,5.7,https://fandan.app/r/diablowok/
+le-bon-chinois,Le bon chinois,综合家常中餐,20区,4,5,1,5.67,https://fandan.app/r/le-bon-chinois/
 hong-yuan,Hong Yuan,综合家常中餐,1区,4,5,1,5.63,https://fandan.app/r/hong-yuan/
-restaurant-dragons-elysees-paris-8,Restaurant Dragons Élysées - Paris 8 龙城酒楼,粤菜·早茶点心,8区,4,5,1,5.62,https://fandan.app/r/restaurant-dragons-elysees-paris-8/
-diablowok,DiabloWok,综合家常中餐,92 Nanterre,4,5,1,5.61,https://fandan.app/r/diablowok/
-jardin-dore,Jardin doré,综合家常中餐,5区,4,5,1,5.58,https://fandan.app/r/jardin-dore/
-bambou-cuisine-asiatique-traditionnelle,Bambou - Cuisine asiatique traditionnelle,综合家常中餐,92 Levallois-Perret,4,5,1,5.57,https://fandan.app/r/bambou-cuisine-asiatique-traditionnelle/
-lao-tseu,Lao Tseu,综合家常中餐,7区,4,3,-1,5.57,https://fandan.app/r/lao-tseu/
-au-bon-accueil-emerainville,Au Bon Accueil Emerainville,综合家常中餐,77 Émerainville,4,5,1,5.54,https://fandan.app/r/au-bon-accueil-emerainville/
-palais-de-clichy,Palais de Clichy,综合家常中餐,92 Clichy,4,5,1,5.52,https://fandan.app/r/palais-de-clichy/
-delice-s-montreuil,DELICE’S Montreuil,火锅·串串,93 Montreuil,4,5,1,5.45,https://fandan.app/r/delice-s-montreuil/
-shanghai-express,Shanghai express,上海·江浙本帮菜,92 Issy-les-Moulineaux,3.5,4.5,1,4.64,https://fandan.app/r/shanghai-express/
-chun-yang,Chun Yang,奶茶·甜品·中式烘焙,1区,4.8,3.8,-1,7.81,https://fandan.app/r/chun-yang/
+restaurant-dragons-elysees-paris-8,Restaurant Dragons Élysées - Paris 8 龙城酒楼,粤菜·早茶点心,8区,4,5,1,5.6,https://fandan.app/r/restaurant-dragons-elysees-paris-8/
+bambou-cuisine-asiatique-traditionnelle,Bambou - Cuisine asiatique traditionnelle,综合家常中餐,92 Levallois-Perret,4,5,1,5.53,https://fandan.app/r/bambou-cuisine-asiatique-traditionnelle/
+palais-de-clichy,Palais de Clichy,综合家常中餐,92 Clichy,4,5,1,5.5,https://fandan.app/r/palais-de-clichy/
+lao-tseu,Lao Tseu,综合家常中餐,7区,4,3,-1,5.4,https://fandan.app/r/lao-tseu/
+au-bon-accueil-emerainville,Au Bon Accueil Emerainville,综合家常中餐,77 Émerainville,4,5,1,5.34,https://fandan.app/r/au-bon-accueil-emerainville/
+jardin-dore,Jardin doré,综合家常中餐,5区,4,5,1,5.27,https://fandan.app/r/jardin-dore/
+delice-s-montreuil,DELICE’S Montreuil,火锅·串串,93 Montreuil,4,5,1,5.19,https://fandan.app/r/delice-s-montreuil/
+hong-bao-cantine-chinoise-la-defense,Hong Bao - Cantine Chinoise - La Défense,面馆·粉面,92 近郊,4.6,3.61,-0.99,7.91,https://fandan.app/r/hong-bao-cantine-chinoise-la-defense/
+la-benediction,La Bénédiction,综合家常中餐,92 近郊,4.3,3.31,-0.99,6.28,https://fandan.app/r/la-benediction/
 biu-biu-mala-tang,BiuBiu麻辣烫 · Biu Biu Mala Tang,麻辣烫·麻辣香锅,1区,4.7,3.71,-0.99,6.1,https://fandan.app/r/biu-biu-mala-tang/
-aux-mandarins-de-belleville,食全食美 · Aux mandarins de Belleville,东北菜,19区,4.6,3.63,-0.97,7.66,https://fandan.app/r/aux-mandarins-de-belleville/
-venue-75013,香天下,火锅·串串,13区,4.4,3.45,-0.95,5.65,https://fandan.app/r/venue-75013/
-hong-bao-cantine-chinoise-la-defense,Hong Bao - Cantine Chinoise - La Défense,面馆·粉面,92 近郊,4.6,3.67,-0.93,8.02,https://fandan.app/r/hong-bao-cantine-chinoise-la-defense/
-bonnechance,饺好运BonneChance,饺子·包子·生煎小吃,3区,4.6,3.67,-0.93,5.69,https://fandan.app/r/bonnechance/
-madame-fan,Madame Fan,综合家常中餐,17区,4.5,3.6,-0.9,7.43,https://fandan.app/r/madame-fan/
-l-empire-du-ravioli,饺子帝国 · L'Empire du ravioli - 饺子帝国,饺子·包子·生煎小吃,13区,4.3,3.4,-0.9,6.52,https://fandan.app/r/l-empire-du-ravioli/
-cn-75013-e3aa31,天天旺,川菜,13区,4.1,5,0.9,6.19,https://fandan.app/r/cn-75013-e3aa31/
-nouvelle-etoile,Nouvelle Etoile,综合家常中餐,92 Neuilly-sur-Seine,4.1,5,0.9,6.02,https://fandan.app/r/nouvelle-etoile/
-la-muraille,La muraille,综合家常中餐,93 Saint-Denis,4.1,5,0.9,5.98,https://fandan.app/r/la-muraille/
-feng-lin,Feng & Lin,综合家常中餐,19区,4.1,5,0.9,5.95,https://fandan.app/r/feng-lin/
-asia-kitchen,Asia Kitchen,综合家常中餐,7区,4.1,5,0.9,5.9,https://fandan.app/r/asia-kitchen/
-table-de-chengdu,TABLE DE CHENGDU (海纳百川重庆火锅鸡）,火锅·串串,9区,4.1,3.2,-0.9,5.82,https://fandan.app/r/table-de-chengdu/
-mifan,MIFAN,川菜,92 Puteaux,4.1,5,0.9,5.8,https://fandan.app/r/mifan/
-delices-d-asie,Délices d'Asie,综合家常中餐,17区,4.1,5,0.9,5.79,https://fandan.app/r/delices-d-asie/
-lys-d-or,Lys d'Or,综合家常中餐,94 Vincennes,4.1,5,0.9,5.77,https://fandan.app/r/lys-d-or/
-opera-mandarin,Opera Mandarin,粤菜·早茶点心,2区,4.1,3.2,-0.9,5.7,https://fandan.app/r/opera-mandarin/
-exquis-paris,Lune de Miel 巴黎国际大酒店 · Exquis Paris,综合家常中餐,20区,4.1,3.2,-0.9,5.58,https://fandan.app/r/exquis-paris/
-bonheur-d-issy,Bonheur d'Issy,综合家常中餐,92 Issy-les-Moulineaux,3.9,3,-0.9,5.24,https://fandan.app/r/bonheur-d-issy/
-venue-93300-fckvc,将军府,粤菜·早茶点心,93 Aubervilliers,4.1,5,0.9,5.03,https://fandan.app/r/venue-93300-fckvc/
-villa-bussy-restaurant-hongkongais,Villa Bussy « Restaurant HongKongais »,港式烧腊·茶餐厅,77 Bussy-Saint-Georges,3.9,3,-0.9,4.93,https://fandan.app/r/villa-bussy-restaurant-hongkongais/
-in-cha,In Cha,奶茶·甜品·中式烘焙,1区,4.5,3.6,-0.9,6.67,https://fandan.app/r/in-cha/
-bo-wok-restaurant,Bô Wok Restaurant,综合家常中餐,93 Noisy-le-Grand,4.1,5,0.9,5.62,https://fandan.app/r/bo-wok-restaurant/
-zg-biangbiang,ZG Biangbiang,面馆·粉面,3区,4.7,3.83,-0.87,8.06,https://fandan.app/r/zg-biangbiang/
-etoile-du-bonheur,Étoile du bonheur,综合家常中餐,92 Vanves,4.2,3.33,-0.87,6.14,https://fandan.app/r/etoile-du-bonheur/
-deux-fois-plus-de-piment,两倍辣 · Deux Fois Plus de Piment,川菜,11区,4.2,3.33,-0.87,6.05,https://fandan.app/r/deux-fois-plus-de-piment/
-tse-yang,正阳大酒楼 · Tsé Yang,粤菜·早茶点心,16区,4,3.13,-0.87,5.14,https://fandan.app/r/tse-yang/
-gourmet-tsingtao,巷子深魯菜館 · Gourmet Tsingtao,鲁菜·山东菜,13区,4.6,3.75,-0.85,6.45,https://fandan.app/r/gourmet-tsingtao/
-nouilles-ceintures,Nouilles Ceintures Poissonnière,面馆·粉面,9区,4.6,3.77,-0.83,7.8,https://fandan.app/r/nouilles-ceintures/
-fleurs-de-mai,美丽邨酒家 · Fleurs de Mai,粤菜·早茶点心,13区,4.1,3.27,-0.83,5.63,https://fandan.app/r/fleurs-de-mai/
-les-abeilles,来一锅 LES ABEILLES,火锅·串串,10区,4,4.83,0.83,5.4,https://fandan.app/r/les-abeilles/
-yi-fang-tea,一芳水果茶 · Yi Fang Tea,奶茶·甜品·中式烘焙,13区,4.9,4.07,-0.83,8.26,https://fandan.app/r/yi-fang-tea/
-fat-bao,Fat Bao,饺子·包子·生煎小吃,9区,4.8,4,-0.8,8.47,https://fandan.app/r/fat-bao/
-yibol,Yibol,面馆·粉面,6区,4.8,4,-0.8,8.34,https://fandan.app/r/yibol/
-pavillon-aux-pivoines,Pavillon aux pivoines,综合家常中餐,20区,4.8,4,-0.8,8.2,https://fandan.app/r/pavillon-aux-pivoines/
-tasty-nouilles,Tasty Nouilles,面馆·粉面,5区,4.6,3.8,-0.8,7.8,https://fandan.app/r/tasty-nouilles/
-ravioli-folie,Ravioli Folie,饺子·包子·生煎小吃,8区,4.2,5,0.8,6.54,https://fandan.app/r/ravioli-folie/
-maison-de-chengdu,古味成都MaisonDeChengdu · Maison de Chengdu,川菜,3区,4.2,5,0.8,6.52,https://fandan.app/r/maison-de-chengdu/
-venue-2,串意无限,火锅·串串,10区,4.2,5,0.8,6.43,https://fandan.app/r/venue-2/
-la-maison-du-bonheur,富城大酒楼 · La Maison du Bonheur,粤菜·早茶点心,15区,4.2,5,0.8,6.41,https://fandan.app/r/la-maison-du-bonheur/
+voyage-gourmand,Voyage Gourmand,饺子·包子·生煎小吃,3区,4.7,3.75,-0.95,6.45,https://fandan.app/r/voyage-gourmand/
+venue-75013,香天下,火锅·串串,13区,4.4,3.45,-0.95,5.57,https://fandan.app/r/venue-75013/
+tai-yien,Tai Yien,综合家常中餐,19区,3.8,2.87,-0.93,4.35,https://fandan.app/r/tai-yien/
+cn-75013-e3aa31,天天旺,川菜,13区,4.1,5,0.9,6.3,https://fandan.app/r/cn-75013-e3aa31/
+feng-lin,Feng & Lin,综合家常中餐,19区,4.1,5,0.9,5.89,https://fandan.app/r/feng-lin/
+asia-kitchen,Asia Kitchen,综合家常中餐,7区,4.1,5,0.9,5.85,https://fandan.app/r/asia-kitchen/
+nouvelle-etoile,Nouvelle Etoile,综合家常中餐,92 Neuilly-sur-Seine,4.1,5,0.9,5.85,https://fandan.app/r/nouvelle-etoile/
+lys-d-or,Lys d'Or,综合家常中餐,94 Vincennes,4.1,5,0.9,5.74,https://fandan.app/r/lys-d-or/
+delices-d-asie,Délices d'Asie,综合家常中餐,17区,4.1,5,0.9,5.71,https://fandan.app/r/delices-d-asie/
+la-muraille,La muraille,综合家常中餐,93 Saint-Denis,4.1,5,0.9,5.65,https://fandan.app/r/la-muraille/
+mifan,MIFAN,川菜,92 Puteaux,4.1,5,0.9,5.43,https://fandan.app/r/mifan/
+venue-93300-fckvc,将军府,粤菜·早茶点心,93 Aubervilliers,4.1,5,0.9,4.99,https://fandan.app/r/venue-93300-fckvc/
+bo-wok-restaurant,Bô Wok Restaurant,综合家常中餐,93 Noisy-le-Grand,4.1,5,0.9,5.65,https://fandan.app/r/bo-wok-restaurant/
+xiang-piao-piao,Xiang Piao Piao,综合家常中餐,17区,4.6,3.71,-0.89,6.45,https://fandan.app/r/xiang-piao-piao/
+venue-9,潮州城大酒楼,粤菜·早茶点心,13区,3.4,4.29,0.89,4.17,https://fandan.app/r/venue-9/
+new-hoa-khoan,New Hoa Khoan,港式烧腊·茶餐厅,13区,4.3,3.42,-0.88,6.57,https://fandan.app/r/new-hoa-khoan/
+restaurant-china,Restaurant China,综合家常中餐,4区,3.1,2.22,-0.88,2.73,https://fandan.app/r/restaurant-china/
+baobar,BAOBAR MARAIS - Restaurant Chinois,饺子·包子·生煎小吃,4区,4.7,3.82,-0.88,8,https://fandan.app/r/baobar/
+table-de-chengdu,TABLE DE CHENGDU (海纳百川重庆火锅鸡）,火锅·串串,9区,4.1,3.23,-0.87,5.79,https://fandan.app/r/table-de-chengdu/
+tse-yang,正阳大酒楼 · Tsé Yang,粤菜·早茶点心,16区,4,3.13,-0.87,5.3,https://fandan.app/r/tse-yang/
+au-jardin-suspendu,鸿云居 · Au Jardin Suspendu,综合家常中餐,92 Puteaux,3,3.87,0.87,3.37,https://fandan.app/r/au-jardin-suspendu/
+le-grand-mandarin-de-montrouge,Le Grand Mandarin de Montrouge,东北菜,92 Montrouge,3.8,4.66,0.86,4.79,https://fandan.app/r/le-grand-mandarin-de-montrouge/
+dynasty,Dynasty,综合家常中餐,92 Courbevoie,3.4,2.54,-0.86,3.79,https://fandan.app/r/dynasty/
+royal-dynastie,Royal Dynastie,综合家常中餐,93 Aubervilliers,4.4,3.55,-0.85,6.53,https://fandan.app/r/royal-dynastie/
+saveurs-d-asie,Saveurs d’Asie,综合家常中餐,7区,4,3.15,-0.85,5.12,https://fandan.app/r/saveurs-d-asie/
+graines-du-jour,Graines du jour,奶茶·甜品·中式烘焙,5区,4.5,3.66,-0.84,6.95,https://fandan.app/r/graines-du-jour/
+tutu,小馆 · Tutu,综合家常中餐,11区,4.6,3.77,-0.83,7.35,https://fandan.app/r/tutu/
+restaurant-laobaiwei-75019-o-k2a,Restaurant LaoBaiWei 老百味餐馆,综合家常中餐,19区,4,4.83,0.83,5.94,https://fandan.app/r/restaurant-laobaiwei-75019-o-k2a/
+fleurs-de-mai,美丽邨酒家 · Fleurs de Mai,粤菜·早茶点心,13区,4.1,3.27,-0.83,5.58,https://fandan.app/r/fleurs-de-mai/
+machi-machi,Machi machi,奶茶·甜品·中式烘焙,1区,4.7,3.87,-0.83,7.58,https://fandan.app/r/machi-machi/
+mamasans,Mamasans,台湾菜,2区,4.8,3.98,-0.82,7.68,https://fandan.app/r/mamasans/
+tiger-sugar,Tiger Sugar,奶茶·甜品·中式烘焙,2区,4.7,3.88,-0.82,7.97,https://fandan.app/r/tiger-sugar/
+yifang-fruit-tea-pyramides,YiFang Fruit Tea Pyramides,奶茶·甜品·中式烘焙,1区,4.7,3.88,-0.82,7.77,https://fandan.app/r/yifang-fruit-tea-pyramides/
+baguettes-royales,人间烟火（16区近香街凯旋门无分店） restaurant chinois · Baguettes royales,综合家常中餐,16区,4.1,4.91,0.81,6.04,https://fandan.app/r/baguettes-royales/
+bubble-t-paris,Bubble T. Paris,奶茶·甜品·中式烘焙,14区,3.7,4.51,0.81,4.7,https://fandan.app/r/bubble-t-paris/
+pavillon-aux-pivoines,Pavillon aux pivoines,综合家常中餐,20区,4.8,4,-0.8,8.21,https://fandan.app/r/pavillon-aux-pivoines/
+ravioli-folie,Ravioli Folie,饺子·包子·生煎小吃,8区,4.2,5,0.8,6.66,https://fandan.app/r/ravioli-folie/
+venue-2,串意无限,火锅·串串,10区,4.2,5,0.8,6.59,https://fandan.app/r/venue-2/
+maison-de-chengdu,古味成都MaisonDeChengdu · Maison de Chengdu,川菜,3区,4.2,5,0.8,6.49,https://fandan.app/r/maison-de-chengdu/
 asia-king,Asia King,综合家常中餐,92 近郊,4.2,5,0.8,6.38,https://fandan.app/r/asia-king/
-le-royal-d-asie,Le Royal d'Asie,综合家常中餐,92 Boulogne-Billancourt,4.2,5,0.8,6.34,https://fandan.app/r/le-royal-d-asie/
-royal-clichy,Royal Clichy,综合家常中餐,92 Clichy,4.2,5,0.8,6.32,https://fandan.app/r/royal-clichy/
+la-maison-du-bonheur,富城大酒楼 · La Maison du Bonheur,粤菜·早茶点心,15区,4.2,5,0.8,6.35,https://fandan.app/r/la-maison-du-bonheur/
+royal-clichy,Royal Clichy,综合家常中餐,92 Clichy,4.2,5,0.8,6.3,https://fandan.app/r/royal-clichy/
+le-royal-d-asie,Le Royal d'Asie,综合家常中餐,92 Boulogne-Billancourt,4.2,5,0.8,6.28,https://fandan.app/r/le-royal-d-asie/
 soleil-d-or,Soleil d'Or,综合家常中餐,8区,4.2,5,0.8,6.16,https://fandan.app/r/soleil-d-or/
-la-nouvelle-couronne-d-orient,La Nouvelle Couronne d'Orient,综合家常中餐,14区,4.2,5,0.8,6.09,https://fandan.app/r/la-nouvelle-couronne-d-orient/
-restaurant-laobaiwei-75019-o-k2a,Restaurant LaoBaiWei 老百味餐馆,综合家常中餐,19区,4,4.8,0.8,5.82,https://fandan.app/r/restaurant-laobaiwei-75019-o-k2a/
-les-saveurs-de-shanghai,Les Saveurs de Shanghai,综合家常中餐,15区,4.2,5,0.8,5.41,https://fandan.app/r/les-saveurs-de-shanghai/
-chez-ming,百和楼 · Chez Ming,综合家常中餐,7区,4,3.2,-0.8,5.2,https://fandan.app/r/chez-ming/
-snack-de-chine,川江号子砂锅居 Snack de chine,川菜,9区,3.6,4.4,0.8,4.74,https://fandan.app/r/snack-de-chine/
-lotus-bleu,日月星 · Lotus Bleu,综合家常中餐,92 Puteaux,3.4,2.6,-0.8,3.86,https://fandan.app/r/lotus-bleu/
+la-nouvelle-couronne-d-orient,La Nouvelle Couronne d'Orient,综合家常中餐,14区,4.2,5,0.8,6.05,https://fandan.app/r/la-nouvelle-couronne-d-orient/
+les-saveurs-de-shanghai,Les Saveurs de Shanghai,综合家常中餐,15区,4.2,5,0.8,5.4,https://fandan.app/r/les-saveurs-de-shanghai/
+venue-11,美丽都酒家,粤菜·早茶点心,13区,3.9,3.1,-0.8,4.97,https://fandan.app/r/venue-11/
 colombe-d-asie,Colombe d'Asie,综合家常中餐,92 Asnières-sur-Seine,1.8,1,-0.8,2.5,https://fandan.app/r/colombe-d-asie/
 ttea,Ttea,奶茶·甜品·中式烘焙,14区,4.8,4,-0.8,7.94,https://fandan.app/r/ttea/
-mala-boom,麻辣香锅 · Mala Boom,麻辣烫·麻辣香锅,11区,4.6,3.8,-0.8,7.58,https://fandan.app/r/mala-boom/

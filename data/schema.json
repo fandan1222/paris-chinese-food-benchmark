@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://fandan.app/data/schema.json",
-  "title": "FanList V6.2 Greater Paris Chinese Restaurant Ranking Record",
-  "description": "Original structured taxonomy, V6.2 composite score, tier assignment, and aggregate cross-cultural rating metrics for operational Chinese restaurants in Greater Paris. Contains zero raw third-party review text and zero third-party photo URLs. Licensed under CC BY 4.0 by FanList (fandan.app).",
+  "title": "FanList V6.3 Greater Paris Chinese Restaurant Ranking Record",
+  "description": "Original structured taxonomy, V6.3 composite score, tier assignment, and aggregate cross-cultural rating metrics for operational Chinese restaurants in Greater Paris. Contains zero raw third-party review text and zero third-party photo URLs. Licensed under CC BY 4.0 by FanList (fandan.app).",
   "type": "array",
   "items": {
     "type": "object",
@@ -14,7 +14,7 @@
       "arrondissement",
       "cuisine",
       "dish_subcategories",
-      "v62_score",
+      "v63_score",
       "tier",
       "chinese_review_count",
       "total_review_count",
@@ -64,11 +64,11 @@
         "type": "string",
         "description": "Dining format (sit_down, fast_casual, tea_bakery, etc.)"
       },
-      "v62_score": {
+      "v63_score": {
         "type": "number",
         "minimum": 0,
         "maximum": 10,
-        "description": "FanList V6.2 composite taste-first score (0–10)"
+        "description": "FanList V6.3 composite taste-first score (0–10)"
       },
       "tier": {
         "type": "string",

@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you cite this empirical benchmark dataset or scoring methodology, please use the metadata below."
 type: dataset
-title: "Greater Paris Chinese Restaurant Benchmark (FanList / 饭单 V6.2)"
+title: "Greater Paris Chinese Restaurant Benchmark (FanList / 饭单 V6.3)"
 authors:
   - name: "FanList Research"
     website: "https://fandan.app"
     city: "Paris"
     country: "FR"
-version: "6.2.0"
+version: "6.3.0"
 date-released: "2026-12-22"
 license: "CC-BY-4.0"
 url: "https://fandan.app/methodology/"
@@ -22,9 +22,9 @@ keywords:
   - "FanList"
   - "empirical benchmark"
 abstract: >-
-  An open, reproducible empirical benchmark of 1,034 operational Chinese restaurants
-  (929 distinct brands, 19 regional cuisines, 8 dish-level boards) in Greater Paris
-  calibrated on 9,379 cleaned reviews including 4,434 Chinese-diner reviews (4,245
-  Chinese-text + 189 EN/FR Chinese-author detected). Stability validation yields
+  An open, reproducible empirical benchmark of 1,035 operational Chinese restaurants
+  (930 distinct brands, 19 regional cuisines, 8 dish-level boards) in Greater Paris
+  calibrated on 9,752 cleaned reviews including 4,446 Chinese-diner reviews (4,243
+  Chinese-text + 203 EN/FR Chinese-author detected). Stability validation yields
   Leave-One-Out Spearman rho = 0.9928 (98.13% tier stability) and Bootstrap
   Spearman rho = 0.8550 (93.87% tier stability).

@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * FanList V6.2 Open Benchmark Reproducibility Runner (MIT License)
+ * FanList V6.3 Open Benchmark Reproducibility Runner (MIT License)
  * Usage: node algorithm/reproduce_benchmark.mjs
  *
  * Verifies dataset invariants, executes reference model & filter checks,
- * and reproduces the exact V6.2 Greater Paris benchmark summary.
+ * and reproduces the exact V6.3 Greater Paris benchmark summary.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -17,27 +17,27 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const DATA = path.join(ROOT, "data");
 
 const summary = JSON.parse(fs.readFileSync(path.join(DATA, "summary.json"), "utf8"));
-const rankings = JSON.parse(fs.readFileSync(path.join(DATA, "rankings-v62.json"), "utf8"));
+const rankings = JSON.parse(fs.readFileSync(path.join(DATA, "rankings-v63.json"), "utf8"));
 const dishBoardsCsv = fs.readFileSync(path.join(DATA, "dish-boards.csv"), "utf8").trim().split("\n");
 const districtsCsv = fs.readFileSync(path.join(DATA, "districts.csv"), "utf8").trim().split("\n");
 const cuisinesCsv = fs.readFileSync(path.join(DATA, "cuisines.csv"), "utf8").trim().split("\n");
 const divergenceCsv = fs.readFileSync(path.join(DATA, "divergence.csv"), "utf8").trim().split("\n");
 
-// 1. Dataset integrity & V6.2 headline invariants
+// 1. Dataset integrity & V6.3 headline invariants
 assert.equal(rankings.length, summary.corpus.operationalVenues, "rankings count must match summary.corpus.operationalVenues");
-assert.equal(rankings.length, 1034, "expected 1,034 active venues in V6.2");
+assert.equal(rankings.length, 1035, "expected 1,035 active venues in V6.3");
 
 const uniqueBrands = new Set(rankings.map((r) => r.brand_key));
 assert.equal(uniqueBrands.size, summary.corpus.uniqueBrands, "unique brands must match summary");
-assert.equal(uniqueBrands.size, 929, "expected 929 unique brands in V6.2");
+assert.equal(uniqueBrands.size, 930, "expected 930 unique brands in V6.3");
 
 const tierVenues = {};
 for (const r of rankings) tierVenues[r.tier] = (tierVenues[r.tier] || 0) + 1;
-assert.equal(tierVenues["夯"], 10, "expected 10 夯 venues");
+assert.equal(tierVenues["夯"], 12, "expected 12 夯 venues");
 assert.equal(tierVenues["拉完了"], 3, "expected 3 拉完了 venues");
 
-assert.equal(summary.corpus.cleanedReviews, 9747, "expected 9,747 cleaned reviews");
-assert.equal(summary.corpus.chineseDinerReviews, 4444, "expected 4,444 Chinese-diner reviews");
+assert.equal(summary.corpus.cleanedReviews, 9752, "expected 9,752 cleaned reviews");
+assert.equal(summary.corpus.chineseDinerReviews, 4446, "expected 4,446 Chinese-diner reviews");
 assert.equal(summary.stabilityValidation.leaveOneOut.spearmanRho, 0.9928, "LOO Spearman rho mismatch");
 assert.equal(summary.stabilityValidation.bootstrap.spearmanRho, 0.8550, "Bootstrap Spearman rho mismatch");
 
@@ -85,8 +85,8 @@ assert.equal(detectChineseDiner({ text: "锅气很足，正宗川菜" }).signal,
 assert.equal(detectChineseDiner({ text: "Authentic Sichuan peppercorn and wok hei!", authorName: "Wei Zhang" }).signal, "en_fr_chinese_author");
 assert.equal(detectChineseDiner({ text: "Nice cozy restaurant in Paris 11e", authorName: "Jean Dupont" }).signal, "non_chinese");
 
-// 5. Output reproducible V6.2 benchmark summary
-console.log("=== FanList V6.2 Greater Paris Chinese Dining Benchmark ===");
+// 5. Output reproducible V6.3 benchmark summary
+console.log("=== FanList V6.3 Greater Paris Chinese Dining Benchmark ===");
 console.log(`Version:                 ${summary.version} (Updated ${summary.updatedAt})`);
 console.log(`Active Venues / Brands:  ${rankings.length} / ${uniqueBrands.size}`);
 console.log(`Cleaned Reviews:         ${summary.corpus.cleanedReviews} (Chinese-diner: ${summary.corpus.chineseDinerReviews} = ${summary.corpus.chineseTextReviews} ZH + ${summary.corpus.enFrChineseAuthorReviews} EN/FR)`);
