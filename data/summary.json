@@ -1,0 +1,232 @@
+{
+  "title": "Greater Paris Chinese Restaurant Benchmark (FanList / 饭单 V6.2)",
+  "version": "6.2.0",
+  "updatedAt": "2026-12-22",
+  "canonicalUrl": "https://fandan.app/",
+  "methodologyUrl": "https://fandan.app/methodology/",
+  "reportUrl": "https://fandan.app/reports/paris-chinese-food-2026/",
+  "license": "CC BY 4.0 — Attribution required to FanList / 饭单 (https://fandan.app)",
+  "corpus": {
+    "operationalVenues": 1034,
+    "uniqueBrands": 929,
+    "cleanedReviews": 9379,
+    "chineseDinerReviews": 4434,
+    "chineseTextReviews": 4245,
+    "enFrChineseAuthorReviews": 189,
+    "cuisineCategories": 19,
+    "publishedDishBoards": 8,
+    "pairedBrandsBothRatings": 756,
+    "westernizedFlaggedBrands": 17,
+    "hiddenGemsCount": 47,
+    "pendingChineseVerificationCount": 45,
+    "needsVerificationCount": 13
+  },
+  "stabilityValidation": {
+    "leaveOneOut": {
+      "spearmanRho": 0.9928,
+      "tierStabilityPct": 98.13,
+      "description": "Leave-One-Out (LOO) review perturbation across active venues"
+    },
+    "bootstrap": {
+      "spearmanRho": 0.855,
+      "tierStabilityPct": 93.87,
+      "description": "Non-parametric review bootstrap resampling across active venues"
+    }
+  },
+  "ratingSummary": {
+    "medianGoogleRating": 4.5,
+    "meanGoogleRating": 4.43,
+    "medianChineseDinerRating": 4.6,
+    "meanChineseDinerRating": 4.31,
+    "medianV62Score": 7.35,
+    "meanV62Score": 7.04,
+    "tierDistributionBrands": {
+      "夯": 10,
+      "顶级": 156,
+      "人上人": 271,
+      "待观察": 11,
+      "NPC": 474,
+      "拉完了": 2,
+      "数据不足": 5
+    },
+    "tierDistributionVenues": {
+      "夯": 10,
+      "顶级": 193,
+      "人上人": 285,
+      "待观察": 11,
+      "NPC": 527,
+      "拉完了": 3,
+      "数据不足": 5
+    }
+  },
+  "hangTierBrands": [
+    {
+      "rank": 1,
+      "brand_key": "xiaolongkan",
+      "name": "小龙坎老火锅 · XiaoLongKan",
+      "cuisine": "火锅·串串",
+      "arrondissement": "2区",
+      "v62_score": 9.46,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/xiaolongkan/"
+    },
+    {
+      "rank": 2,
+      "brand_key": "artist-noodle",
+      "name": "艺术家的面 · ARTIST NOODLE",
+      "cuisine": "面馆·粉面",
+      "arrondissement": "11区",
+      "v62_score": 9.27,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/artist-noodle/"
+    },
+    {
+      "rank": 3,
+      "brand_key": "chaotianmen",
+      "name": "朝天门火锅 · Chaotianmen",
+      "cuisine": "火锅·串串",
+      "arrondissement": "10区",
+      "v62_score": 9.21,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/chaotianmen/"
+    },
+    {
+      "rank": 4,
+      "brand_key": "chez-qin",
+      "name": "Chez Qin",
+      "cuisine": "川菜",
+      "arrondissement": "16区",
+      "v62_score": 9.21,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/chez-qin/"
+    },
+    {
+      "rank": 5,
+      "brand_key": "tangji-chuan-chuan",
+      "name": "唐记串串香 · Tangji Chuan Chuan",
+      "cuisine": "火锅·串串",
+      "arrondissement": "11区",
+      "v62_score": 9.06,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/tangji-chuan-chuan/"
+    },
+    {
+      "rank": 6,
+      "brand_key": "890-restaurant-11",
+      "name": "890餐厅（11区） · 890 Restaurant 11",
+      "cuisine": "中式烧烤·烤串",
+      "arrondissement": "11区",
+      "v62_score": 9.05,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/890-restaurant-11/"
+    },
+    {
+      "rank": 7,
+      "brand_key": "le-bourgeon",
+      "name": "花杞厨 · Le Bourgeon",
+      "cuisine": "云贵·广西菜",
+      "arrondissement": "3区",
+      "v62_score": 9.04,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/le-bourgeon/"
+    },
+    {
+      "rank": 8,
+      "brand_key": "yuxiangting",
+      "name": "御香亭旋转小火锅 · Yuxiangting",
+      "cuisine": "火锅·串串",
+      "arrondissement": "2区",
+      "v62_score": 9.04,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/yuxiangting/"
+    },
+    {
+      "rank": 9,
+      "brand_key": "liuyishou",
+      "name": "刘一手重庆火锅 · Chongqing Liuyishou Hotpot",
+      "cuisine": "火锅·串串",
+      "arrondissement": "10区",
+      "v62_score": 9.02,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/liuyishou/"
+    },
+    {
+      "rank": 10,
+      "brand_key": "hao-ke-shandong",
+      "name": "好客山东 · Hao Ke Shandong",
+      "cuisine": "鲁菜·山东菜",
+      "arrondissement": "10区",
+      "v62_score": 9.01,
+      "tier": "夯",
+      "fandan_url": "https://fandan.app/r/hao-ke-shandong/"
+    }
+  ],
+  "dishBoards": [
+    {
+      "slug": "kaoyu",
+      "name": "烤鱼",
+      "parent_cuisine_slug": null,
+      "brand_count": 6,
+      "url": "https://fandan.app/dish/kaoyu/"
+    },
+    {
+      "slug": "shuizhuyu",
+      "name": "水煮鱼·酸菜鱼",
+      "parent_cuisine_slug": null,
+      "brand_count": 5,
+      "url": "https://fandan.app/dish/shuizhuyu/"
+    },
+    {
+      "slug": "maocai-chuanchuan",
+      "name": "冒菜·串串",
+      "parent_cuisine_slug": null,
+      "brand_count": 5,
+      "url": "https://fandan.app/dish/maocai-chuanchuan/"
+    },
+    {
+      "slug": "peking-duck",
+      "name": "北京烤鸭",
+      "parent_cuisine_slug": null,
+      "brand_count": 6,
+      "url": "https://fandan.app/dish/peking-duck/"
+    },
+    {
+      "slug": "xiaolongbao",
+      "name": "小笼包",
+      "parent_cuisine_slug": null,
+      "brand_count": 20,
+      "url": "https://fandan.app/dish/xiaolongbao/"
+    },
+    {
+      "slug": "beef-noodle",
+      "name": "牛肉面",
+      "parent_cuisine_slug": null,
+      "brand_count": 37,
+      "url": "https://fandan.app/dish/beef-noodle/"
+    },
+    {
+      "slug": "guobaorou",
+      "name": "锅包肉·溜肉段",
+      "parent_cuisine_slug": null,
+      "brand_count": 13,
+      "url": "https://fandan.app/dish/guobaorou/"
+    },
+    {
+      "slug": "ganguo",
+      "name": "干锅",
+      "parent_cuisine_slug": null,
+      "brand_count": 7,
+      "url": "https://fandan.app/dish/ganguo/"
+    }
+  ],
+  "dataFiles": {
+    "summary": "https://fandan.app/data/summary.json",
+    "rankingsJson": "https://fandan.app/data/rankings-v62.json",
+    "rankingsCsv": "https://fandan.app/data/rankings-v62.csv",
+    "dishBoardsCsv": "https://fandan.app/data/dish-boards.csv",
+    "districtsCsv": "https://fandan.app/data/districts.csv",
+    "cuisinesCsv": "https://fandan.app/data/cuisines.csv",
+    "divergenceCsv": "https://fandan.app/data/divergence.csv",
+    "schemaJson": "https://fandan.app/data/schema.json"
+  }
+}

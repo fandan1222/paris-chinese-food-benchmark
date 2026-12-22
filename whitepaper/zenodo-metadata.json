@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Cross-Cultural Rating Divergence in Urban Ethnic Dining: An Empirical Audit of 1,129 Chinese Restaurants in Greater Paris (2026)",
+    "title": "Cross-Cultural Rating Divergence in Urban Ethnic Dining: An Empirical Audit of 1,122 Chinese Restaurants in Greater Paris (2026)",
     "upload_type": "publication",
     "publication_type": "workingpaper",
     "publication_date": "2026-12-21",
@@ -10,7 +10,7 @@
         "affiliation": "FanList (fandan.app), Paris, France"
       }
     ],
-    "description": "<p>Full-universe empirical audit of <strong>1,129 operational Chinese restaurants</strong> (1,021 deduplicated brands across 12 cuisine tracks) in Greater Paris as of December 2026, comparing mainstream Google Maps star ratings against native Chinese-diner consensus scores.</p><p><strong>Key Findings:</strong> Across 791 paired brands, Pearson <em>r</em> = 0.348 (<em>R</em><sup>2</sup> = 12.1%) and Spearman &rho; = 0.366 (<em>p</em> &lt; 10<sup>-25</sup>). Chinese-diner scores display 2.19&times; wider standard deviation (0.871 vs. 0.398). Every 10&times; increase in Google review volume predicts a +0.30&#9733; widening of the Google-over-Chinese rating gap (<em>p</em> = 8.9 &times; 10<sup>-8</sup>); 24.0% of high-volume 4.5&#9733;+ venues (&ge;1,000 Google reviews) score below 3.8&#9733; among Chinese diners. Spatially, Paris 9e (94 venues) surpasses historic 13e Chinatown (84 venues), while the Right Bank commercial core (9e, 11e, 3e, 2e, 10e) accounts for 40.1% of intra-muros supply.</p><p>Interactive report and machine-readable benchmark: <a href=\"https://fandan.app/reports/paris-chinese-food-2026/\">https://fandan.app/reports/paris-chinese-food-2026/</a></p>",
+    "description": "<p>Full-universe empirical audit of <strong>1,122 operational Chinese restaurants</strong> (1,016 deduplicated brands across 20 cuisine categories and 8 dish sub-boards) in Greater Paris as of December 2026, comparing mainstream Google Maps star ratings against native Chinese-diner consensus scores.</p><p><strong>Key Findings:</strong> Across 791 paired brands, Pearson <em>r</em> = 0.348 (<em>R</em><sup>2</sup> = 12.1%) and Spearman &rho; = 0.366 (<em>p</em> &lt; 10<sup>-25</sup>). Chinese-diner scores display 2.19&times; wider standard deviation (0.871 vs. 0.398). Every 10&times; increase in Google review volume predicts a +0.30&#9733; widening of the Google-over-Chinese rating gap (<em>p</em> = 8.9 &times; 10<sup>-8</sup>); 24.0% of high-volume 4.5&#9733;+ venues (&ge;1,000 Google reviews) score below 3.8&#9733; among Chinese diners. Spatially, Paris 9e (94 venues) surpasses historic 13e Chinatown (84 venues), while the Right Bank commercial core (9e, 11e, 3e, 2e, 10e) accounts for 40.1% of intra-muros supply.</p><p>Interactive report and machine-readable benchmark: <a href=\"https://fandan.app/reports/paris-chinese-food-2026/\">https://fandan.app/reports/paris-chinese-food-2026/</a></p>",
     "access_right": "open",
     "license": "cc-by-4.0",
     "version": "1.0.0",

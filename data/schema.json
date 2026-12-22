@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fandan.app/data/schema.json",
+  "title": "FanList V6.2 Greater Paris Chinese Restaurant Ranking Record",
+  "description": "Original structured taxonomy, V6.2 composite score, tier assignment, and aggregate cross-cultural rating metrics for operational Chinese restaurants in Greater Paris. Contains zero raw third-party review text and zero third-party photo URLs. Licensed under CC BY 4.0 by FanList (fandan.app).",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "rank",
+      "slug",
+      "brand_key",
+      "name",
+      "arrondissement",
+      "cuisine",
+      "dish_subcategories",
+      "v62_score",
+      "tier",
+      "chinese_review_count",
+      "total_review_count",
+      "fandan_url"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "rank": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "slug": {
+        "type": "string",
+        "description": "Unique venue identifier"
+      },
+      "brand_key": {
+        "type": "string",
+        "description": "Canonical brand slug linking multi-branch outlets"
+      },
+      "name": {
+        "type": "string",
+        "description": "Public restaurant name"
+      },
+      "name_zh": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Chinese name if applicable"
+      },
+      "arrondissement": {
+        "type": "string",
+        "description": "Paris arrondissement (1区–20区) or Greater Paris suburb"
+      },
+      "cuisine": {
+        "type": "string",
+        "description": "One of 19 regional Chinese cuisine categories"
+      },
+      "dish_subcategories": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Dish-level specialty tags"
+      },
+      "dining_format": {
+        "type": "string",
+        "description": "Dining format (sit_down, fast_casual, tea_bakery, etc.)"
+      },
+      "v62_score": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 10,
+        "description": "FanList V6.2 composite taste-first score (0–10)"
+      },
+      "tier": {
+        "type": "string",
+        "enum": [
+          "夯",
+          "顶级",
+          "人上人",
+          "NPC",
+          "待观察",
+          "拉完了",
+          "数据不足"
+        ]
+      },
+      "google_rating": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 1,
+        "maximum": 5
+      },
+      "chinese_diner_rating": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 1,
+        "maximum": 5
+      },
+      "chinese_review_count": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Combined Chinese-community + Chinese-diner review volume"
+      },
+      "total_review_count": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "divergence_index": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Chinese-diner rating minus Google Maps rating (negative = Westernized/tourist inflation)"
+      },
+      "westernized_flag": {
+        "type": "boolean"
+      },
+      "is_hidden_gem": {
+        "type": "boolean"
+      },
+      "pending_chinese_verification": {
+        "type": "boolean"
+      },
+      "fandan_url": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  }
+}

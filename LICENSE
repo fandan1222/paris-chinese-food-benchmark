@@ -1,9 +1,39 @@
-Creative Commons Attribution 4.0 International (CC BY 4.0)
+Dual License — FanList / 饭单 (https://fandan.app)
 
-Copyright (c) 2026 FanList (饭单) — https://fandan.app
+========================================================================
+1. CODE LICENSE (algorithm/*): MIT License
+========================================================================
 
-This dataset and accompanying benchmark tables are licensed under the
-Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Copyright (c) 2026 FanList / 饭单 (https://fandan.app)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+2. DATASET & DOCUMENTATION LICENSE (data/*, *.md, whitepaper/*):
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+========================================================================
+
+Copyright (c) 2026 FanList / 饭单 (https://fandan.app)
+
+The original structured datasets, taxonomy, composite scores, tier assignments,
+and documentation in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
 
 You are free to:
 - Share — copy and redistribute the material in any medium or format
@@ -11,9 +41,7 @@ You are free to:
   even commercially.
 
 Under the following terms:
-- Attribution — You must give appropriate credit to FanList (饭单),
-  provide a link to https://fandan.app/reports/paris-chinese-food-2026/
-  and to the license (https://creativecommons.org/licenses/by/4.0/),
-  and indicate if changes were made.
+- Attribution — You must give appropriate credit to FanList / 饭单, provide a
+  link to https://fandan.app/methodology/, and indicate if changes were made.
 
-Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode

@@ -1,13 +1,20 @@
-slug,zh_track,fr_track,en_track,venue_count,brand_count,avg_google_rating,avg_chinese_diner_rating,avg_fanlist_score,top_1,top_2,top_3,track_url
-home-style,综合家常中餐,Meilleurs Restaurants Chinois Familiaux à Paris,Best Home-Style Chinese Restaurants in Paris,492,466,4.32,4.33,7.73,Chez Zhong,五谷丰登 Restaurant X Lagrange,888 NIGHT MARKET | 一村夜话 · Night Market,https://fandan.app/track/home-style/
-bubble-tea-bakery,奶茶·甜品·烘焙,Meilleur Bubble Tea & Pâtisserie Chinoise à Paris,Best Bubble Tea & Chinese Bakery in Paris,178,148,4.57,4.28,8.25,好吃的书店 · DACCORD,Yithé 以茶烘焙,Yi Fang Tea 一芳水果茶,https://fandan.app/track/bubble-tea-bakery/
-noodles,面馆·粉面,Meilleures Nouilles Chinoises à Paris,Best Chinese Noodle Shops in Paris,107,97,4.61,4.48,8.4,艺术家的面 · ARTIST NOODLE,Ô Grand Bol,Les Nouilles Dansantes,https://fandan.app/track/noodles/
-hotpot,火锅·串串,Meilleur Hot Pot & Fondue Chinoise à Paris,Best Chinese Hot Pot in Paris,64,58,4.55,4.63,8.29,Xiaolongkan 小龙坎老火锅,Chaotianmen 朝天门火锅,Zhangliang Malatang 张亮麻辣烫,https://fandan.app/track/hotpot/
-dumplings-baos,包子·饺子·生煎小吃,"Meilleurs Raviolis Chinois, Baozi & Shengjian à Paris",Best Chinese Dumplings & Street Food in Paris,71,55,4.6,4.26,8.08,好客山东 · Hao Ke Shandong,Ravioli Nord-Est 东北饺子馆,BAOBAR,https://fandan.app/track/dumplings-baos/
-sichuan-hunan,川菜·湘菜,Meilleur Restaurant Sichuan & Hunan à Paris,Best Sichuan & Hunan Restaurants in Paris,55,51,4.38,4.32,8.22,Le Bourgeon 花杞厨,这里 · L'auberge de Chine,Saveurs de Hunan,https://fandan.app/track/sichuan-hunan/
-cantonese-dimsum,粤菜·点心·烧腊,Meilleur Dim Sum & Restaurant Cantonais à Paris,Best Cantonese & Dim Sum in Paris,54,49,4.3,4.1,7.9,旺角茶餐厅 · Mongkok Resto,Le Diamant Rose,香宫 · Shang Palace,https://fandan.app/track/cantonese-dimsum/
-northwest-xinjiang,西北·新疆菜,"Cuisine du Shaanxi, Xi'an & Xinjiang à Paris",Best Xi'an & Xinjiang Food in Paris,32,22,4.57,4.16,8.21,La Taverne de Zhao 赵家酒馆,Bises Nouilles兰州拉面,木卡姆新疆餐厅 · Muqam,https://fandan.app/track/northwest-xinjiang/
-taiwan-yungui,台湾·云贵·地方菜,Cuisine Taïwanaise & du Yunnan à Paris,Best Taiwanese & Yunnan Food in Paris,21,21,4.62,4.29,8.33,Hainan Chicken Rice,Mu à table,Momo,https://fandan.app/track/taiwan-yungui/
-dongbei-northern,东北·北方菜,Cuisine du Nord-Est Chinois (Dongbei) à Paris,Best Northeastern Chinese Food in Paris,19,19,4.3,4.39,7.93,京品堂北京烤鸭 · Canard Doré,Mandarin de Ming,AU PAYS TSINGTAO 小山东 Restaurant Bastille · Au Pays Tsingtao,https://fandan.app/track/dongbei-northern/
-bbq-grilled-fish,烤鱼·烧烤·香锅,"Barbecue Chinois, Poisson Grillé & Mala Xiangguo à Paris",Best Chinese BBQ & Grilled Fish in Paris,19,19,4.31,4.38,8.46,约吧巴黎烧烤 · Le Régal,毛大爷撸小串 · TonTon Mao,面对面鲜味鱼羊馆 · Tête à tête,https://fandan.app/track/bbq-grilled-fish/
-jiangzhe-shanghai,江浙·上海·温州菜,"Cuisine de Shanghai, Zhejiang & Wenzhou à Paris",Best Shanghai & Wenzhou Restaurants in Paris,17,16,4.26,3.95,7.76,大碗江南海鲜 · Le Grand Bol,Wenzhou,江南·南京盐水鸭,https://fandan.app/track/jiangzhe-shanghai/
+track,brands,top1_brand,top1_score
+综合家常中餐,347,面对面鲜味鱼羊馆,8.89
+奶茶·甜品·中式烘焙,134,以茶,8.65
+面馆·粉面,102,艺术家的面,9.27
+饺子·包子·生煎小吃,78,HuTong Paris,8.93
+川菜,64,Chez Qin,9.21
+粤菜·早茶点心,47,Etoile Gourmet 聚福楼,8.49
+火锅·串串,42,小龙坎老火锅,9.46
+港式烧腊·茶餐厅,19,旺角茶餐厅,8.94
+东北菜,16,这里东北菜,8.75
+台湾菜,15,Yansai,9.00
+中式烧烤·烤串,11,890餐厅（11区）,9.05
+温州·福建·潮汕菜,10,Hua Resto,8.87
+麻辣烫·麻辣香锅,9,俏厨娘麻辣烫,8.55
+云贵·广西菜,7,花杞厨,9.04
+湘菜,6,Saveurs de Hunan,8.81
+京菜·北京烤鸭,6,匠鸭传奇,8.46
+西北·新疆菜,6,火焱山,8.41
+上海·江浙本帮菜,6,大碗江南海鲜,7.99
+鲁菜·山东菜,4,好客山东,9.01

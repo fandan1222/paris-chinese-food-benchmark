@@ -1,25 +1,65 @@
-slug,zh_label,fr_label,venue_count,brand_count,avg_google_rating,avg_chinese_diner_rating,avg_fanlist_score,top_brand,top_brand_score,district_url
-1e,巴黎1区,Paris 1er,49,45,4.51,4.08,8.21,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/1e/
-2e,巴黎2区,Paris 2e,57,56,4.57,4.19,8.16,Xiaolongkan 小龙坎老火锅,9.6,https://fandan.app/paris/2e/
-3e,巴黎3区,Paris 3e,65,64,4.53,4.23,8.3,Yithé 以茶烘焙,9.3,https://fandan.app/paris/3e/
-4e,巴黎4区,Paris 4e,23,23,4.38,4.37,8,BAOBAR,9.1,https://fandan.app/paris/4e/
-5e,巴黎5区,Paris 5e,54,54,4.61,4.41,8.34,好吃的书店 · DACCORD,9.4,https://fandan.app/paris/5e/
-6e,巴黎6区,Paris 6e,35,35,4.62,4.45,8.47,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/6e/
-7e,巴黎7区,Paris 7e,15,15,4.42,4.31,7.84,Ravioli Queen 苗姐家手工饺子馆,9,https://fandan.app/paris/7e/
-8e,巴黎8区,Paris 8e,38,37,4.45,4.25,8.16,Yithé 以茶烘焙,9.3,https://fandan.app/paris/8e/
-9e,巴黎9区,Paris 9e,94,92,4.55,4.44,8.43,Zhangliang Malatang 张亮麻辣烫,9.2,https://fandan.app/paris/9e/
-10e,巴黎10区,Paris 10e,56,55,4.55,4.38,8.28,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/10e/
-11e,巴黎11区,Paris 11e,77,77,4.58,4.36,8.24,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/11e/
-12e,巴黎12区,Paris 12e,31,31,4.49,4.29,8.04,那家小馆 · Quatre Amis,8.9,https://fandan.app/paris/12e/
-13e,巴黎13区,Paris 13e,84,82,4.38,4.13,7.99,Yi Fang Tea 一芳水果茶,9.2,https://fandan.app/paris/13e/
-14e,巴黎14区,Paris 14e,35,35,4.45,4.13,8.04,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/14e/
-15e,巴黎15区,Paris 15e,40,40,4.5,4.7,8.29,旺角茶餐厅 · Mongkok Resto,9.4,https://fandan.app/paris/15e/
-16e,巴黎16区,Paris 16e,21,21,4.37,4.42,8.09,Chez Zhong,9.2,https://fandan.app/paris/16e/
-17e,巴黎17区,Paris 17e,31,31,4.32,4.27,7.97,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/17e/
-18e,巴黎18区,Paris 18e,14,14,4.4,4.43,8.06,Raviolis du Sichuan 龙抄手,9,https://fandan.app/paris/18e/
-19e,巴黎19区,Paris 19e,29,29,4.26,4.22,7.67,流口水 · Hot Pot Nouilles,9.1,https://fandan.app/paris/19e/
-20e,巴黎20区,Paris 20e,23,23,4.33,3.96,7.75,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/20e/
-92,大巴黎 92 省（Hauts-de-Seine）,Hauts-de-Seine (92),115,110,4.24,4.13,7.61,La Taverne de Zhao 赵家酒馆,9.5,https://fandan.app/paris/92/
-93,大巴黎 93 省（Seine-Saint-Denis）,Seine-Saint-Denis (93),60,59,4.17,4.33,7.49,Luc Lac - Montreuil,8.9,https://fandan.app/paris/93/
-94,大巴黎 94 省（Val-de-Marne）,Val-de-Marne (94),57,57,4.25,4.51,7.44,My Best Tea - Bubble Tea,8.8,https://fandan.app/paris/94/
-77,大巴黎 77 省（Seine-et-Marne）,Seine-et-Marne (77 · Lognes / Bussy),24,24,4.27,4.23,7.5,Manylann Tea,8.7,https://fandan.app/paris/77/
+arrondissement,venue_count,brand_count,avg_google_rating,avg_fanlist_score,top_1
+9区,89,87,4.54,7.63,Les Nouilles Dansantes
+13区,80,79,4.37,6.83,Hua Resto
+11区,71,71,4.59,7.58,艺术家的面 · ARTIST NOODLE
+3区,61,59,4.53,7.38,花杞厨 · Le Bourgeon
+2区,53,52,4.59,7.72,小龙坎老火锅 · XiaoLongKan
+10区,53,53,4.55,7.46,朝天门火锅 · Chaotianmen
+5区,52,52,4.63,7.53,HuTong Paris
+1区,47,43,4.50,7.24,La Seine湖南米粉 · GuLi
+15区,37,36,4.51,7.30,旺角茶餐厅
+8区,35,34,4.48,7.21,Les Nouilles Dansantes
+6区,33,33,4.64,7.58,大碗面 · Ô Grand Bol
+14区,30,30,4.48,6.96,Royal Dragon
+17区,29,29,4.33,6.78,Yansai
+12区,29,29,4.49,7.09,那家小馆 · Quatre Amis
+92 近郊,27,27,4.30,6.64,New Paradis du Parc
+19区,26,26,4.32,6.66,LIM SEPT
+4区,23,23,4.38,7.03,面对面鲜味鱼羊馆 · Tête à tête
+20区,21,21,4.30,6.65,赵家酒馆 · Opéra · La Taverne de Zhao
+16区,20,20,4.35,6.98,Chez Qin
+92 Boulogne-Billancourt,16,16,4.32,6.63,赵家酒馆 · Opéra · La taverne de Zhao
+7区,15,15,4.42,6.69,苗姐家手工饺子馆 · Ravioli Queen (7e)
+94 近郊,13,13,4.14,6.00,Chez Yang 878
+92 Issy-les-Moulineaux,12,12,4.22,6.34,Aurore Asian Food
+93 Aubervilliers,12,12,3.94,5.47,Cam Ly 49
+93 Montreuil,11,11,4.22,6.25,Bamboo & Sum
+18区,11,11,4.39,6.86,龙抄手Ravioli du Sichuan Châtelet · Raviolis du Sichuan 18
+92 Levallois-Perret,9,9,4.39,6.37,赵家酒馆 · Opéra · La Taverne De ZHAO_Levallois
+92 Courbevoie,7,7,4.06,5.95,Kelbol
+92 Clichy,6,6,4.40,6.93,Hao noodle
+94 Vitry-sur-Seine,6,6,4.50,7.22,京品堂 Le Bol Gourmand
+94 Vincennes,6,6,4.12,6.26,Fei Fei
+93 近郊,6,6,4.22,6.48,Royal Plaisance
+92 Puteaux,6,6,3.90,4.94,Boieldieu de Chine
+92 Montrouge,5,5,4.42,6.78,Yum
+93 Saint-Ouen,5,5,4.28,6.44,Wok Cantine
+94 Créteil,5,5,4.28,5.74,Hong Foc
+94 Charenton-le-Pont,5,5,4.06,6.10,Le Pavillon Céleste
+93 Bobigny,4,4,4.28,6.87,"风闻有你, Nouilles dans le vent"
+77 Lognes,4,4,4.22,6.23,Wing Heng
+92 Neuilly-sur-Seine,4,4,4.27,6.63,Le Lotus Imperial
+77 近郊,4,4,4.40,6.69,JIA 2 TEA
+77 Bussy-Saint-Georges,4,4,4.27,6.34,Restaurant Hibar (嗨锅) Bar brasserie
+92 Levallois,3,3,4.63,7.30,Ravi Ravioli
+92 Nanterre,3,3,4.17,6.81,PANDA
+93 Noisy-le-Grand,3,3,4.07,6.04,Chez Guo
+94 Saint-Mandé,3,3,4.17,5.95,Au Bol de Riz
+94 Ivry-sur-Seine,3,3,4.30,6.44,Shinjuku
+93 Saint-Denis,3,3,3.97,5.46,La muraille
+94 Gentilly,2,2,4.60,6.86,TIAN XIANG GE Saveurs WUthentiques
+77 Noisiel,2,2,4.30,6.70,Villa de Noisiel
+77 Torcy,2,2,4.30,6.59,New Saveurs d'Asie
+93 Les Lilas,2,2,4.65,6.83,Lucky des lilas
+92 Boulogne,2,2,4.60,6.56,L'atelier de nouilles Boulogne Billancourt
+92 Asnières-sur-Seine,2,2,3.05,4.60,Nouilles 92
+92 Vanves,2,2,4.05,5.64,Étoile du bonheur
+93 Pantin,2,2,4.05,4.89,Délices de Pantin
+94 Arcueil,1,1,4.60,7.48,PANDA BOWLS La Vache Noire
+93 Le Blanc-Mesnil,1,1,4.20,6.38,Palais du bourget
+94 Fontenay-sous-Bois,1,1,4.30,6.19,Song Hoa
+94 Villejuif,1,1,4.10,6.00,Chez Lili-闽都
+94 Alfortville,1,1,3.80,5.95,华天中国城酒店 · Hua Tian Chinagora
+77 Émerainville,1,1,4.00,5.54,Au Bon Accueil Emerainville
+77 Serris,1,1,4.00,5.26,bb.TEA
+77 Champs-sur-Marne,1,1,4.00,4.61,Royal Wok
