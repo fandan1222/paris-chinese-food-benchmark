@@ -9,16 +9,16 @@
   "corpus": {
     "operationalVenues": 1034,
     "uniqueBrands": 929,
-    "cleanedReviews": 9379,
-    "chineseDinerReviews": 4434,
-    "chineseTextReviews": 4245,
-    "enFrChineseAuthorReviews": 189,
+    "cleanedReviews": 9747,
+    "chineseDinerReviews": 4444,
+    "chineseTextReviews": 4241,
+    "enFrChineseAuthorReviews": 203,
     "cuisineCategories": 19,
     "publishedDishBoards": 8,
-    "pairedBrandsBothRatings": 756,
+    "pairedBrandsBothRatings": 758,
     "westernizedFlaggedBrands": 17,
-    "hiddenGemsCount": 47,
-    "pendingChineseVerificationCount": 45,
+    "hiddenGemsCount": 46,
+    "pendingChineseVerificationCount": 46,
     "needsVerificationCount": 13
   },
   "stabilityValidation": {
@@ -43,18 +43,18 @@
     "tierDistributionBrands": {
       "夯": 10,
       "顶级": 156,
-      "人上人": 271,
+      "人上人": 272,
       "待观察": 11,
-      "NPC": 474,
+      "NPC": 473,
       "拉完了": 2,
       "数据不足": 5
     },
     "tierDistributionVenues": {
       "夯": 10,
       "顶级": 193,
-      "人上人": 285,
+      "人上人": 286,
       "待观察": 11,
-      "NPC": 527,
+      "NPC": 526,
       "拉完了": 3,
       "数据不足": 5
     }

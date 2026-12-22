@@ -11,10 +11,10 @@
     "uniqueBrands": 929,
     "cuisineCategories": 19,
     "dishSubBoards": 8,
-    "brandsWithBothRatings": 756,
+    "brandsWithBothRatings": 758,
     "westernizedFlaggedBrands": 17,
-    "hiddenGemsCount": 47,
-    "pendingChineseVerificationCount": 45,
+    "hiddenGemsCount": 46,
+    "pendingChineseVerificationCount": 46,
     "needsVerificationCount": 13
   },
   "executiveFindings": {
@@ -28,8 +28,8 @@
     "tierDistributionBrands": {
       "夯": 10,
       "顶级": 156,
-      "人上人": 271,
-      "NPC": 474,
+      "人上人": 272,
+      "NPC": 473,
       "待观察": 11,
       "拉完了": 2,
       "数据不足": 5

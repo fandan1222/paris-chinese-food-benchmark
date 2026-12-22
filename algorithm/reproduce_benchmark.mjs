@@ -36,8 +36,8 @@ for (const r of rankings) tierVenues[r.tier] = (tierVenues[r.tier] || 0) + 1;
 assert.equal(tierVenues["夯"], 10, "expected 10 夯 venues");
 assert.equal(tierVenues["拉完了"], 3, "expected 3 拉完了 venues");
 
-assert.equal(summary.corpus.cleanedReviews, 9379, "expected 9,379 cleaned reviews");
-assert.equal(summary.corpus.chineseDinerReviews, 4434, "expected 4,434 Chinese-diner reviews");
+assert.equal(summary.corpus.cleanedReviews, 9747, "expected 9,747 cleaned reviews");
+assert.equal(summary.corpus.chineseDinerReviews, 4444, "expected 4,444 Chinese-diner reviews");
 assert.equal(summary.stabilityValidation.leaveOneOut.spearmanRho, 0.9928, "LOO Spearman rho mismatch");
 assert.equal(summary.stabilityValidation.bootstrap.spearmanRho, 0.8550, "Bootstrap Spearman rho mismatch");
 
