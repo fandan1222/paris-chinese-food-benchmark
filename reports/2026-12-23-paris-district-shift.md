@@ -2,16 +2,16 @@
 
 **Live report (ZH):** https://fandan.app/reports/13e-vs-belleville-paris-chinese-food-map/  
 **Archive:** https://fandan.app/reports/  
-**Benchmark version:** FanList V6.3 (1,035 active venues / 930 distinct brands, CC BY 4.0)  
-**Data policy:** Original taxonomy, V6.3 scores, and aggregate statistics only. Zero third-party raw review text or photo URLs.
+**Benchmark version:** FanList (1,035 active venues / 930 distinct brands, CC BY 4.0)  
+**Data policy:** Original taxonomy, scores, and aggregate statistics only. Zero third-party raw review text or photo URLs.
 
 ## Headline Finding
 
-**Paris 13e (Chinatown) ranks #2 in venue count (80) but #15 of 20 arrondissements in average FanList V6.3 score (6.74), with zero `夯`-tier restaurants.** Meanwhile, four Right Bank arrondissements (**2e, 3e, 10e, 11e**) hold **10 of 12 `夯`-tier restaurants (83.3%)**.
+**Paris 13e (Chinatown) ranks #2 in venue count (80) but #15 of 20 arrondissements in average FanList score (6.74), with zero `夯`-tier restaurants.** Meanwhile, four Right Bank arrondissements (**2e, 3e, 10e, 11e**) hold **10 of 12 `夯`-tier restaurants (83.3%)**.
 
-## Key District Aggregates (V6.3)
+## Key District Aggregates ( )
 
-| Area | Active Venues | Avg V6.3 | Avg Google | Avg Chinese-Diner | Gap (G − ZH) | `夯` | `顶级` | Tea/Bakery Share |
+| Area | Active Venues | Avg | Avg Google | Avg Chinese-Diner | Gap (G − ZH) | `夯` | `顶级` | Tea/Bakery Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | **2e** (Opéra) | 53 | **7.70** | 4.59★ | 4.26★ | +0.33★ | 2 | 18 | 17.0% |
 | **9e** | 89 | **7.58** | 4.54★ | 4.43★ | +0.11★ | 0 | 26 | 13.5% |
