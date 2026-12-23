@@ -98,6 +98,12 @@ See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for full field definitions and [MET
 
 ---
 
+## Weekly Data & Culture Reports
+
+- **Issue #01 (2026-12-23):** [13e Chinatown vs. Belleville vs. Right Bank (2e/3e/10e/11e)](reports/2026-12-23-paris-district-shift.md) · [Live ZH Report](https://fandan.app/reports/13e-vs-belleville-paris-chinese-food-map/) · [Reports Archive](https://fandan.app/reports/)
+
+---
+
 ## How to Cite
 
 ```bibtex
