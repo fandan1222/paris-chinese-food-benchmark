@@ -1,7 +1,7 @@
 {
   "title": "Greater Paris Chinese Restaurant Benchmark (FanList / 饭单 V6.3)",
   "version": "6.3.0",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-25",
   "canonicalUrl": "https://fandan.app/",
   "methodologyUrl": "https://fandan.app/methodology/",
   "reportUrl": "https://fandan.app/reports/paris-chinese-food-2026/",
@@ -19,7 +19,7 @@
     "westernizedFlaggedBrands": 17,
     "hiddenGemsCount": 46,
     "pendingChineseVerificationCount": 44,
-    "needsVerificationCount": 15
+    "needsVerificationCount": 16
   },
   "stabilityValidation": {
     "leaveOneOut": {
@@ -51,8 +51,8 @@
     },
     "tierDistributionVenues": {
       "夯": 12,
-      "顶级": 172,
-      "人上人": 287,
+      "顶级": 171,
+      "人上人": 288,
       "待观察": 11,
       "NPC": 545,
       "拉完了": 3,
