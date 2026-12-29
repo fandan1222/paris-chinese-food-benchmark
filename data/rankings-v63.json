@@ -3908,6 +3908,31 @@
   },
   {
     "rank": 156,
+    "slug": "chez-orange",
+    "brand_key": "chez-orange",
+    "name": "Chez Orange",
+    "name_zh": "橙都 Chez Orange",
+    "arrondissement": "9区",
+    "cuisine": "川菜",
+    "dish_subcategories": [
+      "经典川菜",
+      "火锅"
+    ],
+    "dining_format": "sit_down",
+    "v63_score": 8.34,
+    "tier": "顶级",
+    "google_rating": 4.6,
+    "chinese_diner_rating": 4.98,
+    "chinese_review_count": 13,
+    "total_review_count": 420,
+    "divergence_index": 0.38,
+    "westernized_flag": false,
+    "is_hidden_gem": false,
+    "pending_chinese_verification": false,
+    "fandan_url": "https://fandan.app/r/chez-orange/"
+  },
+  {
+    "rank": 157,
     "slug": "mei-xi",
     "brand_key": "mei-xi",
     "name": "Mei Xi",
@@ -3931,7 +3956,7 @@
     "fandan_url": "https://fandan.app/r/mei-xi/"
   },
   {
-    "rank": 157,
+    "rank": 158,
     "slug": "fuchill",
     "brand_key": "fuchill",
     "name": "FUCHILL",
@@ -3955,7 +3980,7 @@
     "fandan_url": "https://fandan.app/r/fuchill/"
   },
   {
-    "rank": 158,
+    "rank": 159,
     "slug": "tran-tran-zai",
     "brand_key": "tran-tran-zai",
     "name": "Tran Tran Zai",
@@ -3979,7 +4004,7 @@
     "fandan_url": "https://fandan.app/r/tran-tran-zai/"
   },
   {
-    "rank": 159,
+    "rank": 160,
     "slug": "j-ai-pain-patissiere-salon-de-the",
     "brand_key": "j-ai-pain-patissiere-salon-de-the",
     "name": "J’ai pain 呷胖 Pâtissière & Salon de thé",
@@ -4004,7 +4029,7 @@
     "fandan_url": "https://fandan.app/r/j-ai-pain-patissiere-salon-de-the/"
   },
   {
-    "rank": 160,
+    "rank": 161,
     "slug": "ca-roule",
     "brand_key": "ca-roule",
     "name": "Ça Roule !! 強強滾",
@@ -4028,7 +4053,7 @@
     "fandan_url": "https://fandan.app/r/ca-roule/"
   },
   {
-    "rank": 161,
+    "rank": 162,
     "slug": "asia-room",
     "brand_key": "asia-room",
     "name": "Asia Room 川香阁",
@@ -4054,7 +4079,7 @@
     "fandan_url": "https://fandan.app/r/asia-room/"
   },
   {
-    "rank": 162,
+    "rank": 163,
     "slug": "venue-4",
     "brand_key": "venue-4",
     "name": "巴山蜀水中餐馆",
@@ -4080,7 +4105,7 @@
     "fandan_url": "https://fandan.app/r/venue-4/"
   },
   {
-    "rank": 163,
+    "rank": 164,
     "slug": "hot-pot-noodle-pantheon",
     "brand_key": "hot-pot-noodle-pantheon",
     "name": "Hot Pot Noodle Pantheon",
@@ -4106,7 +4131,7 @@
     "fandan_url": "https://fandan.app/r/hot-pot-noodle-pantheon/"
   },
   {
-    "rank": 164,
+    "rank": 165,
     "slug": "maison-nouilles-12",
     "brand_key": "maison-nouilles-12",
     "name": "Maison nouilles 12",
@@ -4132,7 +4157,7 @@
     "fandan_url": "https://fandan.app/r/maison-nouilles-12/"
   },
   {
-    "rank": 165,
+    "rank": 166,
     "slug": "lucky",
     "brand_key": "lucky",
     "name": "Lucky",
@@ -4154,31 +4179,6 @@
     "is_hidden_gem": false,
     "pending_chinese_verification": true,
     "fandan_url": "https://fandan.app/r/lucky/"
-  },
-  {
-    "rank": 166,
-    "slug": "chez-orange",
-    "brand_key": "chez-orange",
-    "name": "Chez Orange",
-    "name_zh": "橙都 Chez Orange",
-    "arrondissement": "9区",
-    "cuisine": "川菜",
-    "dish_subcategories": [
-      "经典川菜",
-      "火锅"
-    ],
-    "dining_format": "sit_down",
-    "v63_score": 8.3,
-    "tier": "顶级",
-    "google_rating": 4.6,
-    "chinese_diner_rating": 4.98,
-    "chinese_review_count": 13,
-    "total_review_count": 420,
-    "divergence_index": 0.38,
-    "westernized_flag": false,
-    "is_hidden_gem": false,
-    "pending_chinese_verification": false,
-    "fandan_url": "https://fandan.app/r/chez-orange/"
   },
   {
     "rank": 167,
@@ -8036,33 +8036,6 @@
   },
   {
     "rank": 322,
-    "slug": "liziba-chongqing-chicken-pot",
-    "brand_key": "liziba-liangshanji",
-    "name": "Liziba Chongqing Chicken Pot",
-    "name_zh": "李子坝梁山鸡（老店）ChongQing Chicken Pot",
-    "arrondissement": "9区",
-    "cuisine": "川菜",
-    "dish_subcategories": [
-      "万州·炭火烤鱼",
-      "香辣干锅",
-      "烤鱼",
-      "火锅"
-    ],
-    "dining_format": "sit_down",
-    "v63_score": 7.9,
-    "tier": "人上人",
-    "google_rating": 4.5,
-    "chinese_diner_rating": 5,
-    "chinese_review_count": 7,
-    "total_review_count": 767,
-    "divergence_index": 0.5,
-    "westernized_flag": false,
-    "is_hidden_gem": false,
-    "pending_chinese_verification": false,
-    "fandan_url": "https://fandan.app/r/liziba-liangshanji/"
-  },
-  {
-    "rank": 323,
     "slug": "bubble-tea-bar",
     "brand_key": "bubble-tea-bar",
     "name": "Bubble tea bar",
@@ -8086,7 +8059,7 @@
     "fandan_url": "https://fandan.app/r/bubble-tea-bar/"
   },
   {
-    "rank": 324,
+    "rank": 323,
     "slug": "china-lee-levallois",
     "brand_key": "china-lee-levallois",
     "name": "China lee Levallois",
@@ -8110,7 +8083,7 @@
     "fandan_url": "https://fandan.app/r/china-lee-levallois/"
   },
   {
-    "rank": 325,
+    "rank": 324,
     "slug": "chao-patisserie",
     "brand_key": "chao-patisserie",
     "name": "Chāo Pâtisserie 巴黎超.甜坊",
@@ -8135,7 +8108,7 @@
     "fandan_url": "https://fandan.app/r/chao-patisserie/"
   },
   {
-    "rank": 326,
+    "rank": 325,
     "slug": "l-infini",
     "brand_key": "l-infini",
     "name": "L'INFINI 无限车轮饼",
@@ -8160,7 +8133,7 @@
     "fandan_url": "https://fandan.app/r/l-infini/"
   },
   {
-    "rank": 327,
+    "rank": 326,
     "slug": "atelier-mala",
     "brand_key": "atelier-mala",
     "name": "Atelier Mala",
@@ -8184,7 +8157,7 @@
     "fandan_url": "https://fandan.app/r/atelier-mala/"
   },
   {
-    "rank": 328,
+    "rank": 327,
     "slug": "freres-zhou",
     "brand_key": "freres-zhou",
     "name": "Frères Zhou",
@@ -8208,7 +8181,7 @@
     "fandan_url": "https://fandan.app/r/freres-zhou/"
   },
   {
-    "rank": 329,
+    "rank": 328,
     "slug": "kungfu-nouilles",
     "brand_key": "kungfu-nouilles",
     "name": "Kungfu Nouilles",
@@ -8232,7 +8205,7 @@
     "fandan_url": "https://fandan.app/r/kungfu-nouilles/"
   },
   {
-    "rank": 330,
+    "rank": 329,
     "slug": "miaou-mian",
     "brand_key": "miaou-mian",
     "name": "有面儿 Miaou Mian",
@@ -8258,7 +8231,7 @@
     "fandan_url": "https://fandan.app/r/miaou-mian/"
   },
   {
-    "rank": 331,
+    "rank": 330,
     "slug": "bund",
     "brand_key": "bund",
     "name": "BUND",
@@ -8282,7 +8255,7 @@
     "fandan_url": "https://fandan.app/r/bund/"
   },
   {
-    "rank": 332,
+    "rank": 331,
     "slug": "duang-duang-75002-_h2j0",
     "brand_key": "duang-duang-75002-_h2j0",
     "name": "Duang Duang 陳李記",
@@ -8304,7 +8277,7 @@
     "fandan_url": "https://fandan.app/r/duang-duang-75002-_h2j0/"
   },
   {
-    "rank": 333,
+    "rank": 332,
     "slug": "mwok-nouilles-chinoises",
     "brand_key": "mwok-nouilles-chinoises",
     "name": "MWOK-Nouilles Chinoises",
@@ -8329,7 +8302,7 @@
     "fandan_url": "https://fandan.app/r/mwok-nouilles-chinoises/"
   },
   {
-    "rank": 334,
+    "rank": 333,
     "slug": "nouilles-yaoji",
     "brand_key": "nouilles-yaoji",
     "name": "Nouilles Yaoji",
@@ -8354,7 +8327,7 @@
     "fandan_url": "https://fandan.app/r/nouilles-yaoji/"
   },
   {
-    "rank": 335,
+    "rank": 334,
     "slug": "yibol",
     "brand_key": "yibol",
     "name": "Yibol",
@@ -8379,7 +8352,7 @@
     "fandan_url": "https://fandan.app/r/yibol/"
   },
   {
-    "rank": 336,
+    "rank": 335,
     "slug": "yumie-yumie",
     "brand_key": "yumie-yumie",
     "name": "Yumie-Yumie",
@@ -8403,7 +8376,7 @@
     "fandan_url": "https://fandan.app/r/yumie-yumie/"
   },
   {
-    "rank": 337,
+    "rank": 336,
     "slug": "ke-tea",
     "brand_key": "ke-tea",
     "name": "Ke Tea",
@@ -8427,7 +8400,7 @@
     "fandan_url": "https://fandan.app/r/ke-tea/"
   },
   {
-    "rank": 338,
+    "rank": 337,
     "slug": "totoro-bubble-house",
     "brand_key": "totoro-bubble-house",
     "name": "Totoro Bubble House",
@@ -8451,7 +8424,7 @@
     "fandan_url": "https://fandan.app/r/totoro-bubble-house/"
   },
   {
-    "rank": 339,
+    "rank": 338,
     "slug": "canting",
     "brand_key": "canting",
     "name": "Canting",
@@ -8475,7 +8448,7 @@
     "fandan_url": "https://fandan.app/r/canting/"
   },
   {
-    "rank": 340,
+    "rank": 339,
     "slug": "luthe-salon-de-the-bien-etre",
     "brand_key": "luthe-salon-de-the-bien-etre",
     "name": "LUTHÉ 陸茶 | Salon de thé bien-être",
@@ -8499,7 +8472,7 @@
     "fandan_url": "https://fandan.app/r/luthe-salon-de-the-bien-etre/"
   },
   {
-    "rank": 341,
+    "rank": 340,
     "slug": "madame-guan",
     "brand_key": "madame-guan",
     "name": "Madame Guan 关太•一家煎饼果子 奶茶店",
@@ -8523,7 +8496,7 @@
     "fandan_url": "https://fandan.app/r/madame-guan/"
   },
   {
-    "rank": 342,
+    "rank": 341,
     "slug": "mala-town-paris",
     "brand_key": "mala-town",
     "name": "Mala Town Paris",
@@ -8549,7 +8522,7 @@
     "fandan_url": "https://fandan.app/r/mala-town/"
   },
   {
-    "rank": 343,
+    "rank": 342,
     "slug": "mala-town",
     "brand_key": "mala-town",
     "name": "Mala Town",
@@ -8575,7 +8548,7 @@
     "fandan_url": "https://fandan.app/r/mala-town/"
   },
   {
-    "rank": 344,
+    "rank": 343,
     "slug": "au-bonheur",
     "brand_key": "au-bonheur",
     "name": "Au Bonheur",
@@ -8599,7 +8572,7 @@
     "fandan_url": "https://fandan.app/r/au-bonheur/"
   },
   {
-    "rank": 345,
+    "rank": 344,
     "slug": "tea-fans",
     "brand_key": "tea-fans",
     "name": "Tea Fans",
@@ -8625,7 +8598,7 @@
     "fandan_url": "https://fandan.app/r/tea-fans/"
   },
   {
-    "rank": 346,
+    "rank": 345,
     "slug": "mandarin-courcelles",
     "brand_key": "mandarin-courcelles",
     "name": "Mandarin Courcelles",
@@ -8649,7 +8622,7 @@
     "fandan_url": "https://fandan.app/r/mandarin-courcelles/"
   },
   {
-    "rank": 347,
+    "rank": 346,
     "slug": "la-cuisine-d-eva",
     "brand_key": "la-cuisine-d-eva",
     "name": "LA CUISINE D'EVA - 龙江手工饺子面",
@@ -8673,7 +8646,7 @@
     "fandan_url": "https://fandan.app/r/la-cuisine-d-eva/"
   },
   {
-    "rank": 348,
+    "rank": 347,
     "slug": "sevenbus",
     "brand_key": "sevenbus",
     "name": "Sevenbus",
@@ -8697,7 +8670,7 @@
     "fandan_url": "https://fandan.app/r/sevenbus/"
   },
   {
-    "rank": 349,
+    "rank": 348,
     "slug": "gutea",
     "brand_key": "gutea",
     "name": "GuTea",
@@ -8721,7 +8694,7 @@
     "fandan_url": "https://fandan.app/r/gutea/"
   },
   {
-    "rank": 350,
+    "rank": 349,
     "slug": "fouxing",
     "brand_key": "fouxing",
     "name": "Fouxing",
@@ -8747,7 +8720,7 @@
     "fandan_url": "https://fandan.app/r/fouxing/"
   },
   {
-    "rank": 351,
+    "rank": 350,
     "slug": "ma-cuisine-privee",
     "brand_key": "ma-cuisine-privee",
     "name": "Ma Cuisine Privée",
@@ -8773,7 +8746,7 @@
     "fandan_url": "https://fandan.app/r/ma-cuisine-privee/"
   },
   {
-    "rank": 352,
+    "rank": 351,
     "slug": "venue-75010",
     "brand_key": "venue-75010",
     "name": "东北铁锅炖",
@@ -8800,7 +8773,7 @@
     "fandan_url": "https://fandan.app/r/venue-75010/"
   },
   {
-    "rank": 353,
+    "rank": 352,
     "slug": "little-shao",
     "brand_key": "little-shao",
     "name": "Little Shao",
@@ -8824,7 +8797,7 @@
     "fandan_url": "https://fandan.app/r/little-shao/"
   },
   {
-    "rank": 354,
+    "rank": 353,
     "slug": "salabao",
     "brand_key": "salabao",
     "name": "salabao - 老潼关肉夹馍 牛肉拉面",
@@ -8851,7 +8824,7 @@
     "fandan_url": "https://fandan.app/r/salabao/"
   },
   {
-    "rank": 355,
+    "rank": 354,
     "slug": "l-orient-d-or",
     "brand_key": "l-orient-d-or",
     "name": "L'Orient d'Or",
@@ -8878,7 +8851,7 @@
     "fandan_url": "https://fandan.app/r/l-orient-d-or/"
   },
   {
-    "rank": 356,
+    "rank": 355,
     "slug": "la-ruelle-de-peipei",
     "brand_key": "la-ruelle-de-peipei",
     "name": "La Ruelle de PeïPeï",
@@ -8904,7 +8877,7 @@
     "fandan_url": "https://fandan.app/r/la-ruelle-de-peipei/"
   },
   {
-    "rank": 357,
+    "rank": 356,
     "slug": "guchai",
     "brand_key": "guchai",
     "name": "Guchaï",
@@ -8928,7 +8901,7 @@
     "fandan_url": "https://fandan.app/r/guchai/"
   },
   {
-    "rank": 358,
+    "rank": 357,
     "slug": "le-royal-china",
     "brand_key": "le-royal-china",
     "name": "Le Royal China",
@@ -8955,7 +8928,7 @@
     "fandan_url": "https://fandan.app/r/le-royal-china/"
   },
   {
-    "rank": 359,
+    "rank": 358,
     "slug": "le-37m2",
     "brand_key": "le-37m2",
     "name": "Le 37m²",
@@ -8979,7 +8952,7 @@
     "fandan_url": "https://fandan.app/r/le-37m2/"
   },
   {
-    "rank": 360,
+    "rank": 359,
     "slug": "l-art-du-hot-pot",
     "brand_key": "l-art-du-hot-pot",
     "name": "L'art du Hot Pot",
@@ -9004,7 +8977,7 @@
     "fandan_url": "https://fandan.app/r/l-art-du-hot-pot/"
   },
   {
-    "rank": 361,
+    "rank": 360,
     "slug": "h-h-bubble-tea",
     "brand_key": "h-h-bubble-tea",
     "name": "H&H bubble tea",
@@ -9026,6 +8999,33 @@
     "is_hidden_gem": false,
     "pending_chinese_verification": false,
     "fandan_url": "https://fandan.app/r/h-h-bubble-tea/"
+  },
+  {
+    "rank": 361,
+    "slug": "liziba-chongqing-chicken-pot",
+    "brand_key": "liziba-liangshanji",
+    "name": "Liziba Chongqing Chicken Pot",
+    "name_zh": "李子坝梁山鸡（老店）ChongQing Chicken Pot",
+    "arrondissement": "9区",
+    "cuisine": "川菜",
+    "dish_subcategories": [
+      "万州·炭火烤鱼",
+      "香辣干锅",
+      "烤鱼",
+      "火锅"
+    ],
+    "dining_format": "sit_down",
+    "v63_score": 7.79,
+    "tier": "人上人",
+    "google_rating": 4.5,
+    "chinese_diner_rating": 5,
+    "chinese_review_count": 7,
+    "total_review_count": 767,
+    "divergence_index": 0.5,
+    "westernized_flag": false,
+    "is_hidden_gem": false,
+    "pending_chinese_verification": false,
+    "fandan_url": "https://fandan.app/r/liziba-liangshanji/"
   },
   {
     "rank": 362,
