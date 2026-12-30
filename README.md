@@ -100,6 +100,7 @@ See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for full field definitions and [MET
 
 ## Weekly Data & Culture Reports
 
+- **Issue #02 (2026-12-30):** [Hot pot vs. malatang in Greater Paris](reports/2026-12-30-paris-hotpot-malatang.md) · [Live ZH Report](https://fandan.app/reports/paris-hotpot-malatang-deep-dive/)
 - **Issue #01 (2026-12-23):** [13e Chinatown vs. Belleville vs. Right Bank (2e/3e/10e/11e)](reports/2026-12-23-paris-district-shift.md) · [Live ZH Report](https://fandan.app/reports/13e-vs-belleville-paris-chinese-food-map/) · [Reports Archive](https://fandan.app/reports/)
 
 ---
