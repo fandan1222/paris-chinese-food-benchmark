@@ -1982,6 +1982,30 @@
   },
   {
     "rank": 80,
+    "slug": "fat-belly",
+    "brand_key": "fat-belly",
+    "name": "Fat Belly",
+    "name_zh": null,
+    "arrondissement": "3区",
+    "cuisine": "综合家常中餐",
+    "dish_subcategories": [
+      "家常中餐"
+    ],
+    "dining_format": "sit_down",
+    "v63_score": 8.57,
+    "tier": "顶级",
+    "google_rating": 4.7,
+    "chinese_diner_rating": 4.47,
+    "chinese_review_count": 5,
+    "total_review_count": 923,
+    "divergence_index": -0.23,
+    "westernized_flag": false,
+    "is_hidden_gem": false,
+    "pending_chinese_verification": false,
+    "fandan_url": "https://fandan.app/r/fat-belly/"
+  },
+  {
+    "rank": 81,
     "slug": "hao-noodle",
     "brand_key": "hao-noodle",
     "name": "Hao noodle",
@@ -2006,7 +2030,7 @@
     "fandan_url": "https://fandan.app/r/hao-noodle/"
   },
   {
-    "rank": 81,
+    "rank": 82,
     "slug": "la-taverne-de-zhao-louvre",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao - Louvre",
@@ -2033,7 +2057,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 82,
+    "rank": 83,
     "slug": "la-taverne-de-zhao-6e",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao",
@@ -2060,7 +2084,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 83,
+    "rank": 84,
     "slug": "mala-mala",
     "brand_key": "li-er-jia-mala",
     "name": "MALA MALA",
@@ -2087,7 +2111,7 @@
     "fandan_url": "https://fandan.app/r/li-er-jia-mala/"
   },
   {
-    "rank": 84,
+    "rank": 85,
     "slug": "la-taverne-de-zhao-1e",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao",
@@ -2114,7 +2138,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 85,
+    "rank": 86,
     "slug": "la-taverne-de-zhao",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao",
@@ -2141,7 +2165,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 86,
+    "rank": 87,
     "slug": "la-taverne-de-zhao-10e",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao",
@@ -2168,7 +2192,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 87,
+    "rank": 88,
     "slug": "la-taverne-de-zhao-bastille",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne De ZHAO_Bastille",
@@ -2195,7 +2219,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 88,
+    "rank": 89,
     "slug": "raviolis-nord-est",
     "brand_key": "ravioli-nord-est",
     "name": "Raviolis Nord Est",
@@ -2221,7 +2245,7 @@
     "fandan_url": "https://fandan.app/r/ravioli-nord-est/"
   },
   {
-    "rank": 89,
+    "rank": 90,
     "slug": "la-taverne-de-zhao-14e",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao",
@@ -2248,7 +2272,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 90,
+    "rank": 91,
     "slug": "panda-panda",
     "brand_key": "panda-panda",
     "name": "Panda Panda",
@@ -2274,7 +2298,7 @@
     "fandan_url": "https://fandan.app/r/panda-panda/"
   },
   {
-    "rank": 91,
+    "rank": 92,
     "slug": "la-taverne-de-zhao-20e",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao",
@@ -2301,7 +2325,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 92,
+    "rank": 93,
     "slug": "zhangliang-malatang",
     "brand_key": "zhangliang-malatang",
     "name": "Zhangliang Malatang",
@@ -2328,7 +2352,7 @@
     "fandan_url": "https://fandan.app/r/zhangliang-malatang/"
   },
   {
-    "rank": 93,
+    "rank": 94,
     "slug": "la-taverne-de-zhao-idf",
     "brand_key": "la-taverne-de-zhao",
     "name": "La taverne de Zhao",
@@ -2355,7 +2379,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 94,
+    "rank": 95,
     "slug": "la-taverne-de-zhao-17e",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne de Zhao",
@@ -2382,7 +2406,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 95,
+    "rank": 96,
     "slug": "ravioli-nord-est-9e",
     "brand_key": "ravioli-nord-est",
     "name": "Ravioli Nord-Est (9e)",
@@ -2408,7 +2432,7 @@
     "fandan_url": "https://fandan.app/r/ravioli-nord-est/"
   },
   {
-    "rank": 96,
+    "rank": 97,
     "slug": "13-mala-mala",
     "brand_key": "li-er-jia-mala",
     "name": "13 MALA MALA",
@@ -2435,7 +2459,7 @@
     "fandan_url": "https://fandan.app/r/li-er-jia-mala/"
   },
   {
-    "rank": 97,
+    "rank": 98,
     "slug": "ravioli-nord-est-10e",
     "brand_key": "ravioli-nord-est",
     "name": "Ravioli Nord-Est (10e)",
@@ -2461,7 +2485,7 @@
     "fandan_url": "https://fandan.app/r/ravioli-nord-est/"
   },
   {
-    "rank": 98,
+    "rank": 99,
     "slug": "la-taverne-de-zhao-levallois",
     "brand_key": "la-taverne-de-zhao",
     "name": "La Taverne De ZHAO_Levallois",
@@ -2488,7 +2512,7 @@
     "fandan_url": "https://fandan.app/r/la-taverne-de-zhao/"
   },
   {
-    "rank": 99,
+    "rank": 100,
     "slug": "ravioli-nord-est-14e",
     "brand_key": "ravioli-nord-est",
     "name": "Ravioli Nord-Est",
@@ -2514,7 +2538,7 @@
     "fandan_url": "https://fandan.app/r/ravioli-nord-est/"
   },
   {
-    "rank": 100,
+    "rank": 101,
     "slug": "mala-xiangguo-mala-mala",
     "brand_key": "li-er-jia-mala",
     "name": "Mala Xiangguo Mala Mala",
@@ -2541,7 +2565,7 @@
     "fandan_url": "https://fandan.app/r/li-er-jia-mala/"
   },
   {
-    "rank": 101,
+    "rank": 102,
     "slug": "baby-gam",
     "brand_key": "baby-gam",
     "name": "Baby Gam",
@@ -2567,7 +2591,7 @@
     "fandan_url": "https://fandan.app/r/baby-gam/"
   },
   {
-    "rank": 102,
+    "rank": 103,
     "slug": "niuniu-hot-pot",
     "brand_key": "niuniu-hot-pot",
     "name": "NiuNiu Hot Pot 洪记",
@@ -2592,7 +2616,7 @@
     "fandan_url": "https://fandan.app/r/niuniu-hot-pot/"
   },
   {
-    "rank": 103,
+    "rank": 104,
     "slug": "zhangliang-malatang-paris",
     "brand_key": "zhangliang-malatang",
     "name": "Zhangliang Malatang Paris",
@@ -2619,7 +2643,7 @@
     "fandan_url": "https://fandan.app/r/zhangliang-malatang/"
   },
   {
-    "rank": 104,
+    "rank": 105,
     "slug": "ravioli-nord-est",
     "brand_key": "ravioli-nord-est",
     "name": "Ravioli nord est",
@@ -2645,7 +2669,7 @@
     "fandan_url": "https://fandan.app/r/ravioli-nord-est/"
   },
   {
-    "rank": 105,
+    "rank": 106,
     "slug": "chez-ann",
     "brand_key": "chez-ann",
     "name": "Chez Ann",
@@ -2670,7 +2694,7 @@
     "fandan_url": "https://fandan.app/r/chez-ann/"
   },
   {
-    "rank": 106,
+    "rank": 107,
     "slug": "nouilles-raviolis-bar",
     "brand_key": "nouilles-raviolis-bar",
     "name": "Nouilles Raviolis Bar",
@@ -2696,7 +2720,7 @@
     "fandan_url": "https://fandan.app/r/nouilles-raviolis-bar/"
   },
   {
-    "rank": 107,
+    "rank": 108,
     "slug": "delice-des-milles-saveurs",
     "brand_key": "delice-des-milles-saveurs",
     "name": "Délice des Milles Saveurs 味之缘",
@@ -2721,7 +2745,7 @@
     "fandan_url": "https://fandan.app/r/delice-des-milles-saveurs/"
   },
   {
-    "rank": 108,
+    "rank": 109,
     "slug": "le-831",
     "brand_key": "le-831",
     "name": "Le 831",
@@ -2746,7 +2770,7 @@
     "fandan_url": "https://fandan.app/r/le-831/"
   },
   {
-    "rank": 109,
+    "rank": 110,
     "slug": "chez-ann-paradis",
     "brand_key": "chez-ann-paradis",
     "name": "Chez Ann Paradis",
@@ -2772,7 +2796,7 @@
     "fandan_url": "https://fandan.app/r/chez-ann-paradis/"
   },
   {
-    "rank": 110,
+    "rank": 111,
     "slug": "le-diamant-rose",
     "brand_key": "le-diamant-rose",
     "name": "Le Diamant Rose",
@@ -2798,7 +2822,7 @@
     "fandan_url": "https://fandan.app/r/le-diamant-rose/"
   },
   {
-    "rank": 111,
+    "rank": 112,
     "slug": "bobun-210",
     "brand_key": "bobun-210",
     "name": "Bobun 210&巴蜀韵味",
@@ -2824,7 +2848,7 @@
     "fandan_url": "https://fandan.app/r/bobun-210/"
   },
   {
-    "rank": 112,
+    "rank": 113,
     "slug": "chez-ravioli-chen-chen",
     "brand_key": "chez-ravioli-chen-chen",
     "name": "Chez Ravioli Chen Chen",
@@ -2848,7 +2872,7 @@
     "fandan_url": "https://fandan.app/r/chez-ravioli-chen-chen/"
   },
   {
-    "rank": 113,
+    "rank": 114,
     "slug": "mama-lin",
     "brand_key": "mama-lin",
     "name": "Mama Lin",
@@ -2874,7 +2898,7 @@
     "fandan_url": "https://fandan.app/r/mama-lin/"
   },
   {
-    "rank": 114,
+    "rank": 115,
     "slug": "black-sweet",
     "brand_key": "black-sweet",
     "name": "Black Sweet",
@@ -2897,30 +2921,6 @@
     "is_hidden_gem": false,
     "pending_chinese_verification": false,
     "fandan_url": "https://fandan.app/r/black-sweet/"
-  },
-  {
-    "rank": 115,
-    "slug": "fat-belly",
-    "brand_key": "fat-belly",
-    "name": "Fat Belly",
-    "name_zh": null,
-    "arrondissement": "3区",
-    "cuisine": "综合家常中餐",
-    "dish_subcategories": [
-      "家常中餐"
-    ],
-    "dining_format": "sit_down",
-    "v63_score": 8.49,
-    "tier": "顶级",
-    "google_rating": 4.7,
-    "chinese_diner_rating": 4.47,
-    "chinese_review_count": 5,
-    "total_review_count": 923,
-    "divergence_index": -0.23,
-    "westernized_flag": false,
-    "is_hidden_gem": false,
-    "pending_chinese_verification": false,
-    "fandan_url": "https://fandan.app/r/fat-belly/"
   },
   {
     "rank": 116,
@@ -14062,30 +14062,6 @@
   },
   {
     "rank": 568,
-    "slug": "force",
-    "brand_key": "force",
-    "name": "Force",
-    "name_zh": "强记私厨",
-    "arrondissement": "13区",
-    "cuisine": "粤菜·早茶点心",
-    "dish_subcategories": [
-      "家常中餐"
-    ],
-    "dining_format": "sit_down",
-    "v63_score": 7.09,
-    "tier": "NPC",
-    "google_rating": 4.3,
-    "chinese_diner_rating": 5,
-    "chinese_review_count": 7,
-    "total_review_count": 138,
-    "divergence_index": 0.7,
-    "westernized_flag": false,
-    "is_hidden_gem": false,
-    "pending_chinese_verification": false,
-    "fandan_url": "https://fandan.app/r/force/"
-  },
-  {
-    "rank": 569,
     "slug": "saveurs-d-asie-93000-io7t4",
     "brand_key": "saveurs-d-asie-93000-io7t4",
     "name": "Saveurs d'Asie",
@@ -14107,7 +14083,7 @@
     "fandan_url": "https://fandan.app/r/saveurs-d-asie-93000-io7t4/"
   },
   {
-    "rank": 570,
+    "rank": 569,
     "slug": "hong-kong",
     "brand_key": "hong-kong",
     "name": "Hong Kong",
@@ -14131,7 +14107,7 @@
     "fandan_url": "https://fandan.app/r/hong-kong/"
   },
   {
-    "rank": 571,
+    "rank": 570,
     "slug": "t-xuan",
     "brand_key": "t-xuan",
     "name": "T'Xuan",
@@ -14156,7 +14132,7 @@
     "fandan_url": "https://fandan.app/r/t-xuan/"
   },
   {
-    "rank": 572,
+    "rank": 571,
     "slug": "tang-hu-lu",
     "brand_key": "tang-hu-lu",
     "name": "Tang, Hu & Lu",
@@ -14181,7 +14157,7 @@
     "fandan_url": "https://fandan.app/r/tang-hu-lu/"
   },
   {
-    "rank": 573,
+    "rank": 572,
     "slug": "chez-wong",
     "brand_key": "chez-wong",
     "name": "Chez Wong",
@@ -14205,7 +14181,7 @@
     "fandan_url": "https://fandan.app/r/chez-wong/"
   },
   {
-    "rank": 574,
+    "rank": 573,
     "slug": "hai-fa",
     "brand_key": "hai-fa",
     "name": "Hai Fa",
@@ -14229,7 +14205,7 @@
     "fandan_url": "https://fandan.app/r/hai-fa/"
   },
   {
-    "rank": 575,
+    "rank": 574,
     "slug": "chez-lola",
     "brand_key": "chez-lola",
     "name": "Chez Lola",
@@ -14253,7 +14229,7 @@
     "fandan_url": "https://fandan.app/r/chez-lola/"
   },
   {
-    "rank": 576,
+    "rank": 575,
     "slug": "venue-18",
     "brand_key": "venue-18",
     "name": "川里川外—担担面",
@@ -14277,7 +14253,7 @@
     "fandan_url": "https://fandan.app/r/venue-18/"
   },
   {
-    "rank": 577,
+    "rank": 576,
     "slug": "fresh-noodles-restaurant",
     "brand_key": "fresh-noodles-restaurant",
     "name": "FRESH NOODLES RESTAURANT",
@@ -14303,7 +14279,7 @@
     "fandan_url": "https://fandan.app/r/fresh-noodles-restaurant/"
   },
   {
-    "rank": 578,
+    "rank": 577,
     "slug": "saiko-restaurant-casher-asiatique-paris-19",
     "brand_key": "saiko-restaurant-casher-asiatique-paris-19",
     "name": "Saïko Restaurant Casher Asiatique Paris 19",
@@ -14327,7 +14303,7 @@
     "fandan_url": "https://fandan.app/r/saiko-restaurant-casher-asiatique-paris-19/"
   },
   {
-    "rank": 579,
+    "rank": 578,
     "slug": "koi-s",
     "brand_key": "koi-s",
     "name": "KOÏ’S",
@@ -14351,7 +14327,7 @@
     "fandan_url": "https://fandan.app/r/koi-s/"
   },
   {
-    "rank": 580,
+    "rank": 579,
     "slug": "restaurant-jiangxi",
     "brand_key": "restaurant-jiangxi",
     "name": "豫章：江西小炒 restaurant jiangxi",
@@ -14375,7 +14351,7 @@
     "fandan_url": "https://fandan.app/r/restaurant-jiangxi/"
   },
   {
-    "rank": 581,
+    "rank": 580,
     "slug": "moma-s-tea",
     "brand_key": "moma-s-tea",
     "name": "Moma's tea",
@@ -14399,7 +14375,7 @@
     "fandan_url": "https://fandan.app/r/moma-s-tea/"
   },
   {
-    "rank": 582,
+    "rank": 581,
     "slug": "baobao-cantine",
     "brand_key": "baobao-cantine",
     "name": "BAOBAO CANTINE饱饱食堂",
@@ -14425,7 +14401,7 @@
     "fandan_url": "https://fandan.app/r/baobao-cantine/"
   },
   {
-    "rank": 583,
+    "rank": 582,
     "slug": "in-cha",
     "brand_key": "in-cha",
     "name": "In Cha",
@@ -14449,7 +14425,7 @@
     "fandan_url": "https://fandan.app/r/in-cha/"
   },
   {
-    "rank": 584,
+    "rank": 583,
     "slug": "teameet",
     "brand_key": "teameet",
     "name": "TEAMEET",
@@ -14473,7 +14449,7 @@
     "fandan_url": "https://fandan.app/r/teameet/"
   },
   {
-    "rank": 585,
+    "rank": 584,
     "slug": "q-75009-wjqea",
     "brand_key": "q-75009-wjqea",
     "name": "星巴Q",
@@ -14498,7 +14474,7 @@
     "fandan_url": "https://fandan.app/r/q-75009-wjqea/"
   },
   {
-    "rank": 586,
+    "rank": 585,
     "slug": "venue-6",
     "brand_key": "venue-6",
     "name": "龙抄手",
@@ -14522,7 +14498,7 @@
     "fandan_url": "https://fandan.app/r/venue-6/"
   },
   {
-    "rank": 587,
+    "rank": 586,
     "slug": "la-marmite-de-boeuf",
     "brand_key": "la-marmite-de-boeuf",
     "name": "La Marmite de Boeuf",
@@ -14546,7 +14522,7 @@
     "fandan_url": "https://fandan.app/r/la-marmite-de-boeuf/"
   },
   {
-    "rank": 588,
+    "rank": 587,
     "slug": "elysees-hong-kong",
     "brand_key": "elysees-hong-kong",
     "name": "Elysées Hong-Kong",
@@ -14572,7 +14548,7 @@
     "fandan_url": "https://fandan.app/r/elysees-hong-kong/"
   },
   {
-    "rank": 589,
+    "rank": 588,
     "slug": "chez-huang-75011",
     "brand_key": "chez-huang-75011",
     "name": "Chez Huang",
@@ -14596,7 +14572,7 @@
     "fandan_url": "https://fandan.app/r/chez-huang-75011/"
   },
   {
-    "rank": 590,
+    "rank": 589,
     "slug": "poulet-champion",
     "brand_key": "poulet-champion",
     "name": "POULET CHAMPION",
@@ -14620,7 +14596,7 @@
     "fandan_url": "https://fandan.app/r/poulet-champion/"
   },
   {
-    "rank": 591,
+    "rank": 590,
     "slug": "chez-meng",
     "brand_key": "chez-meng",
     "name": "Chez Meng",
@@ -14644,7 +14620,7 @@
     "fandan_url": "https://fandan.app/r/chez-meng/"
   },
   {
-    "rank": 592,
+    "rank": 591,
     "slug": "trois-fois-plus-de-piment",
     "brand_key": "trois-fois-plus-de-piment",
     "name": "Trois Fois Plus de Piment",
@@ -14668,7 +14644,7 @@
     "fandan_url": "https://fandan.app/r/trois-fois-plus-de-piment/"
   },
   {
-    "rank": 593,
+    "rank": 592,
     "slug": "trois-fois-plus-de-piment-14e",
     "brand_key": "trois-fois-plus-de-piment",
     "name": "Trois Fois Plus de Piment",
@@ -14692,7 +14668,7 @@
     "fandan_url": "https://fandan.app/r/trois-fois-plus-de-piment/"
   },
   {
-    "rank": 594,
+    "rank": 593,
     "slug": "trois-fois-plus-de-piment-75008",
     "brand_key": "trois-fois-plus-de-piment",
     "name": "Trois Fois Plus de Piment",
@@ -14716,7 +14692,7 @@
     "fandan_url": "https://fandan.app/r/trois-fois-plus-de-piment/"
   },
   {
-    "rank": 595,
+    "rank": 594,
     "slug": "trois-fois-plus-de-piment-9e",
     "brand_key": "trois-fois-plus-de-piment",
     "name": "Trois Fois Plus de Piment",
@@ -14740,7 +14716,7 @@
     "fandan_url": "https://fandan.app/r/trois-fois-plus-de-piment/"
   },
   {
-    "rank": 596,
+    "rank": 595,
     "slug": "trois-fois-plus-de-piment-levallois",
     "brand_key": "trois-fois-plus-de-piment",
     "name": "Trois fois plus de piment - Levallois",
@@ -14764,34 +14740,7 @@
     "fandan_url": "https://fandan.app/r/trois-fois-plus-de-piment/"
   },
   {
-    "rank": 597,
-    "slug": "carnet-de-bord",
-    "brand_key": "carnet-de-bord",
-    "name": "Carnet de Bord",
-    "name_zh": "小四川",
-    "arrondissement": "9区",
-    "cuisine": "川菜",
-    "dish_subcategories": [
-      "江湖水煮·酸菜鱼",
-      "经典川菜",
-      "烤鱼",
-      "麻辣香锅"
-    ],
-    "dining_format": "sit_down",
-    "v63_score": 6.96,
-    "tier": "NPC",
-    "google_rating": 4.3,
-    "chinese_diner_rating": 4.77,
-    "chinese_review_count": 7,
-    "total_review_count": 920,
-    "divergence_index": 0.47,
-    "westernized_flag": false,
-    "is_hidden_gem": false,
-    "pending_chinese_verification": false,
-    "fandan_url": "https://fandan.app/r/carnet-de-bord/"
-  },
-  {
-    "rank": 598,
+    "rank": 596,
     "slug": "qiang-ji-cha-canting",
     "brand_key": "qiang-ji-cha-canting",
     "name": "Qiang Ji Cha Canting",
@@ -14816,7 +14765,7 @@
     "fandan_url": "https://fandan.app/r/qiang-ji-cha-canting/"
   },
   {
-    "rank": 599,
+    "rank": 597,
     "slug": "graines-du-jour",
     "brand_key": "graines-du-jour",
     "name": "Graines du jour",
@@ -14841,7 +14790,7 @@
     "fandan_url": "https://fandan.app/r/graines-du-jour/"
   },
   {
-    "rank": 600,
+    "rank": 598,
     "slug": "ossek-garden",
     "brand_key": "ossek-garden",
     "name": "Ossek Garden",
@@ -14865,7 +14814,7 @@
     "fandan_url": "https://fandan.app/r/ossek-garden/"
   },
   {
-    "rank": 601,
+    "rank": 599,
     "slug": "village-tao-tao",
     "brand_key": "village-tao-tao",
     "name": "Village Tao Tao",
@@ -14890,7 +14839,7 @@
     "fandan_url": "https://fandan.app/r/village-tao-tao/"
   },
   {
-    "rank": 602,
+    "rank": 600,
     "slug": "village-tao-tao-92500",
     "brand_key": "village-tao-tao",
     "name": "Village Tao Tao",
@@ -14915,7 +14864,7 @@
     "fandan_url": "https://fandan.app/r/village-tao-tao/"
   },
   {
-    "rank": 603,
+    "rank": 601,
     "slug": "venue-20",
     "brand_key": "venue-20",
     "name": "味轩熟食",
@@ -14939,33 +14888,7 @@
     "fandan_url": "https://fandan.app/r/venue-20/"
   },
   {
-    "rank": 604,
-    "slug": "nouille2-75009-ljh4m",
-    "brand_key": "nouille2-75009-ljh4m",
-    "name": "成都厨房醉鱼Nouille2",
-    "name_zh": "成都厨房醉鱼Nouille2",
-    "arrondissement": "9区",
-    "cuisine": "川菜",
-    "dish_subcategories": [
-      "江湖水煮·酸菜鱼",
-      "经典川菜",
-      "川渝江湖菜"
-    ],
-    "dining_format": "casual_dining",
-    "v63_score": 6.93,
-    "tier": "NPC",
-    "google_rating": 4.3,
-    "chinese_diner_rating": 5,
-    "chinese_review_count": 5,
-    "total_review_count": 874,
-    "divergence_index": 0.7,
-    "westernized_flag": false,
-    "is_hidden_gem": false,
-    "pending_chinese_verification": false,
-    "fandan_url": "https://fandan.app/r/nouille2-75009-ljh4m/"
-  },
-  {
-    "rank": 605,
+    "rank": 602,
     "slug": "gongfu-nouilles",
     "brand_key": "gongfu-nouilles",
     "name": "Gongfu nouilles",
@@ -14989,7 +14912,7 @@
     "fandan_url": "https://fandan.app/r/gongfu-nouilles/"
   },
   {
-    "rank": 606,
+    "rank": 603,
     "slug": "daboba",
     "brand_key": "daboba",
     "name": "Daboba",
@@ -15013,7 +14936,7 @@
     "fandan_url": "https://fandan.app/r/daboba/"
   },
   {
-    "rank": 607,
+    "rank": 604,
     "slug": "o-bubble",
     "brand_key": "o-bubble",
     "name": "Ô Bubble",
@@ -15037,7 +14960,7 @@
     "fandan_url": "https://fandan.app/r/o-bubble/"
   },
   {
-    "rank": 608,
+    "rank": 605,
     "slug": "dupo",
     "brand_key": "dupo",
     "name": "Dupo",
@@ -15061,7 +14984,7 @@
     "fandan_url": "https://fandan.app/r/dupo/"
   },
   {
-    "rank": 609,
+    "rank": 606,
     "slug": "chez-wang-75015",
     "brand_key": "chez-wang-75015",
     "name": "Chez Wang",
@@ -15085,7 +15008,7 @@
     "fandan_url": "https://fandan.app/r/chez-wang-75015/"
   },
   {
-    "rank": 610,
+    "rank": 607,
     "slug": "lucky-des-lilas-93260-j1j9o",
     "brand_key": "lucky-des-lilas-93260-j1j9o",
     "name": "Lucky des lilas",
@@ -15107,7 +15030,31 @@
     "fandan_url": "https://fandan.app/r/lucky-des-lilas-93260-j1j9o/"
   },
   {
-    "rank": 611,
+    "rank": 608,
+    "slug": "force",
+    "brand_key": "force",
+    "name": "Force",
+    "name_zh": "强记私厨",
+    "arrondissement": "13区",
+    "cuisine": "粤菜·早茶点心",
+    "dish_subcategories": [
+      "家常中餐"
+    ],
+    "dining_format": "sit_down",
+    "v63_score": 6.91,
+    "tier": "NPC",
+    "google_rating": 4.3,
+    "chinese_diner_rating": 5,
+    "chinese_review_count": 7,
+    "total_review_count": 138,
+    "divergence_index": 0.7,
+    "westernized_flag": false,
+    "is_hidden_gem": false,
+    "pending_chinese_verification": false,
+    "fandan_url": "https://fandan.app/r/force/"
+  },
+  {
+    "rank": 609,
     "slug": "dr-chili",
     "brand_key": "dr-chili",
     "name": "DR CHILI 陈记花溪牛肉粉",
@@ -15131,7 +15078,7 @@
     "fandan_url": "https://fandan.app/r/dr-chili/"
   },
   {
-    "rank": 612,
+    "rank": 610,
     "slug": "lili-the-peninsula-paris",
     "brand_key": "lili-the-peninsula-paris",
     "name": "LiLi, The Peninsula Paris",
@@ -15155,7 +15102,7 @@
     "fandan_url": "https://fandan.app/r/lili-the-peninsula-paris/"
   },
   {
-    "rank": 613,
+    "rank": 611,
     "slug": "mei-shi-lin",
     "brand_key": "mei-shi-lin",
     "name": "Mei Shi Lin",
@@ -15179,7 +15126,7 @@
     "fandan_url": "https://fandan.app/r/mei-shi-lin/"
   },
   {
-    "rank": 614,
+    "rank": 612,
     "slug": "gastronome-orient",
     "brand_key": "gastronome-orient",
     "name": "Gastronome Orient",
@@ -15203,7 +15150,34 @@
     "fandan_url": "https://fandan.app/r/gastronome-orient/"
   },
   {
-    "rank": 615,
+    "rank": 613,
+    "slug": "carnet-de-bord",
+    "brand_key": "carnet-de-bord",
+    "name": "Carnet de Bord",
+    "name_zh": "小四川",
+    "arrondissement": "9区",
+    "cuisine": "川菜",
+    "dish_subcategories": [
+      "江湖水煮·酸菜鱼",
+      "经典川菜",
+      "烤鱼",
+      "麻辣香锅"
+    ],
+    "dining_format": "sit_down",
+    "v63_score": 6.88,
+    "tier": "NPC",
+    "google_rating": 4.3,
+    "chinese_diner_rating": 4.77,
+    "chinese_review_count": 7,
+    "total_review_count": 920,
+    "divergence_index": 0.47,
+    "westernized_flag": false,
+    "is_hidden_gem": false,
+    "pending_chinese_verification": false,
+    "fandan_url": "https://fandan.app/r/carnet-de-bord/"
+  },
+  {
+    "rank": 614,
     "slug": "asie-express",
     "brand_key": "asie-express",
     "name": "Asie Express",
@@ -15227,7 +15201,7 @@
     "fandan_url": "https://fandan.app/r/asie-express/"
   },
   {
-    "rank": 616,
+    "rank": 615,
     "slug": "l-imperial",
     "brand_key": "l-imperial",
     "name": "L'impérial",
@@ -15251,7 +15225,7 @@
     "fandan_url": "https://fandan.app/r/l-imperial/"
   },
   {
-    "rank": 617,
+    "rank": 616,
     "slug": "chez-mimi",
     "brand_key": "chez-mimi",
     "name": "Chez Mimi",
@@ -15273,6 +15247,32 @@
     "is_hidden_gem": false,
     "pending_chinese_verification": false,
     "fandan_url": "https://fandan.app/r/chez-mimi/"
+  },
+  {
+    "rank": 617,
+    "slug": "nouille2-75009-ljh4m",
+    "brand_key": "nouille2-75009-ljh4m",
+    "name": "成都厨房醉鱼Nouille2",
+    "name_zh": "成都厨房醉鱼Nouille2",
+    "arrondissement": "9区",
+    "cuisine": "川菜",
+    "dish_subcategories": [
+      "江湖水煮·酸菜鱼",
+      "经典川菜",
+      "川渝江湖菜"
+    ],
+    "dining_format": "casual_dining",
+    "v63_score": 6.83,
+    "tier": "NPC",
+    "google_rating": 4.3,
+    "chinese_diner_rating": 5,
+    "chinese_review_count": 5,
+    "total_review_count": 874,
+    "divergence_index": 0.7,
+    "westernized_flag": false,
+    "is_hidden_gem": false,
+    "pending_chinese_verification": false,
+    "fandan_url": "https://fandan.app/r/nouille2-75009-ljh4m/"
   },
   {
     "rank": 618,
